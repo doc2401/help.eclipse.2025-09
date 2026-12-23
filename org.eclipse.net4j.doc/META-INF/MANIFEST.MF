@@ -1,0 +1,1390 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.2
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.net4j.doc; singleton:=true
+Bundle-Version: 4.2.11.v20250901-1302
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Bundle-ClassPath: .
+Require-Bundle: org.eclipse.help;bundle-version="[3.3.0,4.0.0)";resoluti
+ on:=optional,org.eclipse.ui.intro;bundle-version="[3.4.0,4.0.0)";resolu
+ tion:=optional,org.eclipse.ui.intro.universal;bundle-version="[3.2.0,4.
+ 0.0)";resolution:=optional,org.eclipse.net4j.util.doc;bundle-version="[
+ 4.0.0,5.0.0)";resolution:=optional;visibility:=reexport,org.eclipse.net
+ 4j;bundle-version="[4.0.0,5.0.0)";resolution:=optional;visibility:=reex
+ port,org.eclipse.net4j.debug;bundle-version="[3.0.0,4.0.0)";resolution:
+ =optional;visibility:=reexport,org.eclipse.net4j.ws;bundle-version="[1.
+ 1.0,2.0.0)";resolution:=optional;visibility:=reexport,org.eclipse.net4j
+ .jvm;bundle-version="[4.0.0,5.0.0)";resolution:=optional;visibility:=re
+ export,org.eclipse.net4j.tcp;bundle-version="[4.0.0,5.0.0)";resolution:
+ =optional;visibility:=reexport,org.eclipse.net4j.ui;bundle-version="[4.
+ 0.0,5.0.0)";resolution:=optional;visibility:=reexport
+Export-Package: org.eclipse.net4j.doc;version="4.2.11",org.eclipse.net4j
+ .doc.online;version="4.2.11",org.eclipse.net4j.doc.reference;version="4
+ .2.11",org.eclipse.net4j.doc.reference.api;version="4.2.11",org.eclipse
+ .net4j.doc.reference.product;version="4.2.11",org.eclipse.net4j.doc.ref
+ erence.schema;version="4.2.11"
+Automatic-Module-Name: org.eclipse.net4j.doc
+Eclipse-SourceReferences: scm:git:https://git.eclipse.org/r/p/cdo/cdo.gi
+ t;path="plugins/org.eclipse.net4j.doc";commitId=fafe2916547597768b22d1d
+ 8da7af68d14230a30
+
+Name: javadoc/org/eclipse/net4j/tcp/TCPUtil.AcceptorData.html
+SHA-256-Digest: lmH2rbn7DyRxqEqhZXGjgbdz7zFKnCoY+tiyNYIolco=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannelMultiplexer
+ .BufferMultiplexer.html
+SHA-256-Digest: uDNMGbHNP4CJRLA01odbIL77iQOB5NR3LDIycqbpKjY=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalProtocol.html
+SHA-256-Digest: 0Agz//SdJxtsteHhaHkxc4J745InyAFxgyiWOaodyUw=
+
+Name: javadoc/org/eclipse/net4j/ws/class-use/IWSNegotiationContext.html
+SHA-256-Digest: MDxLYCevtx7Inz9Kd3NCJVlbCX/WADlwba/1jaRXgfs=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannelMultiplexer.BufferMul
+ tiplexer.html
+SHA-256-Digest: ylQaItdPpsqYltLyOeEvEuHrNFCKSbEOPtAJBBFCKwc=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalProtocol.TimeoutC
+ hangedEvent.html
+SHA-256-Digest: fFg2nCDapTTI/mS1vofYMYJ5hgOCTfT4WaV2n6DzOhs=
+
+Name: javadoc/org/eclipse/spi/net4j/ServerProtocolFactory.html
+SHA-256-Digest: QRvfqOqgCsnA4oaaVoBhI7dB7/hPcb3Eyfta04HO/eA=
+
+Name: images/callout-7.png
+SHA-256-Digest: 5LKy771kabe/nNIa0jRq0g+OtqXaBBv53zBKAPbLUJI=
+
+Name: javadoc/org/eclipse/net4j/class-use/TransportConfigurator.Acceptor
+ DescriptionParser.Factory.html
+SHA-256-Digest: VyBEXT2anyZMZtFDX7k862hOD/0DAxBEQiuv5UglAwM=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBuffer.html
+SHA-256-Digest: 9eQtlG6x0GRpKZsOXS7Nv2osuVQ6m58qOyjHQWhYRF4=
+
+Name: javadoc/org/eclipse/net4j/signal/security/class-use/Authenticating
+ SignalProtocol.html
+SHA-256-Digest: nHu7YlYQtWswBtUyxV7Gnu7ALEgiHeOgassu2/Q2MV4=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalBuffer.html
+SHA-256-Digest: PzcLoCZP4BxAnCGXsDK044vbvcOJrRlIyFPwE1t6jk0=
+
+Name: javadoc/org/eclipse/spi/net4j/Channel.ReceiverWork.html
+SHA-256-Digest: sk8/5z94WRR5wfGF+5Wis3CH+wDodtIMXgSvqZnHyrg=
+
+Name: javadoc/org/eclipse/net4j/channel/class-use/IChannelMultiplexer.ht
+ ml
+SHA-256-Digest: t0RwV/DlaFx0e7+vHbNftyxtNkMuVBgr1ZBXf8XshzA=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/ConfirmationPrompt.h
+ tml
+SHA-256-Digest: sAhC58Rf6UNm1CBZHaA4kjPm8h8KRuAl1YderKRAAsk=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalCounter.html
+SHA-256-Digest: /bYGF5rJzft7RdMbPgrdN4AM5trgdNlyFoUBfkfn6qw=
+
+Name: javadoc/org/eclipse/net4j/connector/IConnectorEvent.html
+SHA-256-Digest: E12ii7rNd85HWBDi8YmoRsqVLV3zr9ELE8JArtHIvAM=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/Signal.html
+SHA-256-Digest: 7rRPxVfFuJvNtHZiTQFGSV2i9kAM9hs3SFFIqqv2I2c=
+
+Name: META-INF/maven/org.eclipse.emf.cdo/org.eclipse.net4j.doc/pom.xml
+SHA-256-Digest: LebZe6JdbXYGSHRCQs6KTx5d/StKUgcR3hx/6GBfwNk=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPActiveSelectorListener.html
+SHA-256-Digest: 3qEKl9XVUBimwSQY3rhGJoLY4FTiqmUE2XsD4f1ndfI=
+
+Name: javadoc/package-search-index.js
+SHA-256-Digest: whmchfY7jG3ANCV8MHibm51cUYdO/zoSo2M3zk7Efa8=
+
+Name: javadoc/tag-search-index.js
+SHA-256-Digest: zza8c/rQ10ti0fuoSaK3IMcLp1+tnT1uYlu/5om9aFw=
+
+Name: javadoc/org/eclipse/net4j/FactoriesProtocolProvider.html
+SHA-256-Digest: 2O7x0equos72KnLWMEuQxlnlpUirBALhDQ4Tn3exHzg=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/ClientProtocolFactory.html
+SHA-256-Digest: 0Orzm4sYLoos296qO5NyTH+yXZHsQg7iode6uuSuBHg=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/TCPUtil.html
+SHA-256-Digest: GlzNgDsST+uQOtRT12Yll+JavtMX2ggWHyO/yzT2CaQ=
+
+Name: javadoc/org/eclipse/net4j/ws/class-use/IWSAcceptorManager.html
+SHA-256-Digest: OMztwsIztmUhFn1YqfYKlQozEzPckaMh9J2tQE7qw/k=
+
+Name: about.mappings
+SHA-256-Digest: fc94IjsVXImyVcyRdwoBMrdx7j0GP7xAWA9m+gEdgqM=
+
+Name: javadoc/org/eclipse/net4j/acceptor/IAcceptor.html
+SHA-256-Digest: BiH7Mxxln5mRXBqvp8N71+FNcQt0s2wLOtx7L0m0ItI=
+
+Name: javadoc/org/eclipse/net4j/ws/IWSAcceptorManager.html
+SHA-256-Digest: 3yJu4EeMtNbAJvRyod3DEEwBn1babbhFdXTIYMI19+Q=
+
+Name: javadoc/org/eclipse/net4j/connector/ConnectorState.html
+SHA-256-Digest: DR8/qTsIsdBXTHZ3LxGoKVu9kG/vxmQw2JiE7/1Ygxk=
+
+Name: javadoc/org/eclipse/net4j/package-summary.html
+SHA-256-Digest: rpqU/2GFpuQnZqAaYbp62OjB0xOygFPCr8Sp/Yt4Nxw=
+
+Name: javadoc/org/eclipse/spi/net4j/AcceptorFactory.html
+SHA-256-Digest: m/s/eKsD7BGsuzcug1SlEF3vJFSzklbQis1RO5rK8y8=
+
+Name: javadoc/org/eclipse/net4j/buffer/package-summary.html
+SHA-256-Digest: bbLPrRzzVhYJw7ZjCS5QDmrxekoclYTZ4p3ZBoFD6Ps=
+
+Name: javadoc/org/eclipse/net4j/protocol/IProtocolProvider.html
+SHA-256-Digest: AHmi8KrhsSMbay+djXBWGyoVNP1apoCQIIbnOzna1qg=
+
+Name: html/schema/index.html
+SHA-256-Digest: roGsubIv+2Xe4syiynjnDMq8yaAXUT7Zex1tV3cUPSg=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/package-summary.html
+SHA-256-Digest: TuVv2+9++v3h6CxyNkn4Nlz6cO75Zsf6WMMdQT+62MU=
+
+Name: productdoc/org.eclipse.net4j.selectors.html
+SHA-256-Digest: ZZUWCEvWlWhn8oM8j2z4mL2ZRWQDufmSEep9uffABto=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPSelector.html
+SHA-256-Digest: w6k9HdnUEJA6Ylqmpig9hmB7xdLcw8coPWqDa+mVysM=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Acceptor.html
+SHA-256-Digest: 9PlL4HvLFswhmjgJPF92ynywxshCWxJksg0aBoK4scU=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/package-use.html
+SHA-256-Digest: CVr5cxrL64wVwUCbPRZhRDb14m4xErAHGvGJ3biSQXk=
+
+Name: images/editor-3.png
+SHA-256-Digest: iOgMM2r8lCk2UBDaz+KNFNqvzUK+1c1OrRTfO+UgFx4=
+
+Name: javadoc/org/eclipse/net4j/tcp/ssl/package-use.html
+SHA-256-Digest: yNA/CXlsIz7702vqMxpV2nHG+j63BGr7sJKfaMKBfcA=
+
+Name: productdoc/org.eclipse.net4j.acceptors.html
+SHA-256-Digest: VrNLGq9Q3n87r6DG7JlXuDfhblHftfVaBS5CmdxRZ3I=
+
+Name: javadoc/org/eclipse/net4j/class-use/TransportConfigurator.html
+SHA-256-Digest: 8jKAP8IUut7GaYfRtAZTkmV7ePYQLqMIgzpYXYIuCik=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/class-use/Net4jWebSocketServlet
+ .html
+SHA-256-Digest: sg7R8HcGr5B1xx2k87FNajlUzdWw7qxGNqtIzANxUwY=
+
+Name: images/editor-4.png
+SHA-256-Digest: avRb7VaJJWwGEuvSi/gNdh/ZLNS8T+loarbat5egHa0=
+
+Name: javadoc/org/eclipse/net4j/ws/IWSConnector.html
+SHA-256-Digest: 3j7xs47WsOKmzFMk7VlpizFjn3wFYdKBCDTsGGAHr0c=
+
+Name: javadoc/org/eclipse/net4j/signal/RemoteException.html
+SHA-256-Digest: bpFIhpA2yzqEqiJfA9SqZ7w5PE0IlYtbayfwGBqiy4Y=
+
+Name: images/callout-8.png
+SHA-256-Digest: aL4Y4Q5fnwSM02fZ4dInsaGrn/BrxIj/MzclzHR4sTE=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/StreamWrapperInjector.ht
+ ml
+SHA-256-Digest: X6ABb4ulXDinqfXMwJhnDwWUpI/ZdaliWoIwNgzgUmc=
+
+Name: javadoc/org/eclipse/net4j/ILocationAware.Location.html
+SHA-256-Digest: LzQytCdb9AfjRCQrBbafOsqmCw/xaN6kOj1C+f5t51w=
+
+Name: html/tree.css
+SHA-256-Digest: 11wh+F/Rq/+KMgGN6JXP2HJW7LmtmS55/dTWFjM1UcY=
+
+Name: images/editor-left.png
+SHA-256-Digest: xLb0O6ah96fc2pB28JD2FXXoxkERMjATxgekc7tca3k=
+
+Name: javadoc/org/eclipse/net4j/protocol/class-use/IProtocol3.html
+SHA-256-Digest: N3l/fYKShcWpVottzkilpySwsfl3qEMY1+7mj5BO7I0=
+
+Name: javadoc/org/eclipse/net4j/jvm/package-use.html
+SHA-256-Digest: 9VnpU1GW+1rY5Q+8GORfFKKR7t/1KojrJ+aXDYyz/4Q=
+
+Name: javadoc/org/eclipse/net4j/ws/package-summary.html
+SHA-256-Digest: c+1IbhdDcOIPa/ed8XbYNRlXZpUaUV0lV0Fb29s6F4E=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/IConnectorEvent.html
+SHA-256-Digest: HcI1e5LNrtStSTyKBixkMADRR3ItTa3oLg738VqNRNw=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/RequestWithMonitoring.h
+ tml
+SHA-256-Digest: wWA2XUfSmuZ+0M7Un5+lsYsdKsYXZU46WmaYRQ0bTxg=
+
+Name: images/editor-top-left-java.png
+SHA-256-Digest: BDNBGoBDL9EyoDc/ZY6N3GI52ap0H5v/KORO1w9L24Y=
+
+Name: javadoc/org/eclipse/net4j/signal/EntityRequest.html
+SHA-256-Digest: 6qHLQv1V8LNAHSF1hwCVle6wusTD33aXUTpWtKK3oo4=
+
+Name: javadoc/overview-summary.html
+SHA-256-Digest: Wixp4AfkiRYsv4gi/DqL4zLgSICcaupuplAwQ1S/Cpk=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Channel.ReceiverWork.html
+SHA-256-Digest: YkSw5mynAYk7/OIynh4FPsH0iJPQqffGM+JcZDK+XOw=
+
+Name: images/editor-right.png
+SHA-256-Digest: FO5JL1S/FnKvd+uCOBCOayLnG24fqdoB7YCGf+Kqf+s=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/package-summary.html
+SHA-256-Digest: TnvSd02Aun2jLNv24vra4+poyzat6ZPCr7q/7UjAznk=
+
+Name: javadoc/org/eclipse/net4j/jvm/IJVMAcceptorManager.html
+SHA-256-Digest: 5EMzGx8WoQxlxTFVePDBfrZP32a2sQFOIIzPXFDHCHI=
+
+Name: javadoc/resources/background.gif
+SHA-256-Digest: tB7Yzvm2yPD5JDE1TIFOk9FIVBx/K3XBfKms42P9ZwA=
+
+Name: javadoc/org/eclipse/net4j/buffer/BufferState.html
+SHA-256-Digest: GRa+VaNrjjJLXv65N/Puge4xULiJIprfxXxrttWsTrk=
+
+Name: javadoc/org/eclipse/net4j/ws/class-use/WSUtil.html
+SHA-256-Digest: A7ixQW9FlAYR+sLLTL3juOf61dzXX8iPPY8FKaEPXaA=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/GZIPStreamWrapperInjecto
+ r.html
+SHA-256-Digest: d9aSU8tvl3y6feSfDeXtoMXHjq8KfI/seuaHupn2NIE=
+
+Name: javadoc/org/eclipse/net4j/protocol/class-use/IProtocolProvider.htm
+ l
+SHA-256-Digest: LYxD8wnCwwdsl4X1FdPCLJaUWk4FrtptUotlNlAlMe4=
+
+Name: javadoc/org/eclipse/net4j/connector/package-use.html
+SHA-256-Digest: CPbSkvEp9qN2p4Ve37uOqRzsu0JFlxBfSW/fkuXtChI=
+
+Name: javadoc/org/eclipse/net4j/ui/class-use/Net4jItemProvider.RemoveAct
+ ion.html
+SHA-256-Digest: p+iQ6rUtGuhW7WyYNDk6kb64hBhvA+G1L6mP7G3VvNs=
+
+Name: javadoc/org/eclipse/net4j/TransportConfigurator.AcceptorDescriptio
+ nParser.Factory.html
+SHA-256-Digest: 72ykVekvzTPNEXI6Zr1fOvsSQIvx8d+KRvHlyd5EBNU=
+
+Name: javadoc/org/eclipse/net4j/class-use/ContainerProtocolProvider.Serv
+ er.html
+SHA-256-Digest: OSI2xztfI2rueM5qeiy/Y8DjGBVppqeGIem49wpYv2o=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferProvider.Introspection.htm
+ l
+SHA-256-Digest: EzxhDko2FCBL2R2di2bnaiGno4JQlPCQCaTyObPdxj4=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPSelector.html
+SHA-256-Digest: JyHYzyVANG2naxbntlm+RRsWg5OceMmXnALG3LF+0dE=
+
+Name: javadoc/org/eclipse/net4j/channel/ChannelInputStream.html
+SHA-256-Digest: 5gXHnu/ONHi04yva9YvoD55FF9UpmVw1q7eLKLc2xKM=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/IConnectorStateEvent
+ .html
+SHA-256-Digest: /BJDqrPA5da5DYOUPf2QNXFhvR58bqoBMr5e+so6ncE=
+
+Name: javadoc/org/eclipse/net4j/protocol/package-use.html
+SHA-256-Digest: vEGRnAGd7O1I4tR+yAWFMkpa38xPs4kmW9TeLGwCuHo=
+
+Name: javadoc/org/eclipse/net4j/buffer/BufferInputStream.html
+SHA-256-Digest: hdAlmFtOmf6vYVfphtdpbbks0uAO/owFbmv9aOALtb4=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/Request.html
+SHA-256-Digest: 5S/FeESaRydmFUJQuasuYzcEGDeL1G+krK+mwdII6a0=
+
+Name: javadoc/org/eclipse/net4j/connector/IConnectorStateEvent.html
+SHA-256-Digest: DgTAtO+QOoDcvwh/XBc9YjceOi8uFViWDX8rJod4pAk=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferHandler.html
+SHA-256-Digest: sOJMMY9F95KmHAOgtKwUQrEmcfnl+1Damc0gtO+TufU=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/class-use/Net4jWebSocket.html
+SHA-256-Digest: hV7Nf9MySjKwEpQClfcgLiNdPQ/evcDIupeXlSe+zPE=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Acceptor.ConnectorPreparer
+ .html
+SHA-256-Digest: 6+Kkza7MvHpdUgHkpzvwUkWRWCuazliOPxw/3aNbsZU=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/BufferState.html
+SHA-256-Digest: PS7sMb6i9Ghn9DVmLlt9ppa+cnVEGhwMJc3KtLqbBxI=
+
+Name: images/editor-top-right.png
+SHA-256-Digest: 63u59qmagN0OMzc3dyquN7g4zJdUn1NSWNr6KCl+yhY=
+
+Name: javadoc/org/eclipse/net4j/TransportInjector.html
+SHA-256-Digest: q477Nx5SNctAEZzXm1A5iAe+FQiC1YvxuNLEjaVNo1Q=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalReactor.html
+SHA-256-Digest: aarSKJBgZhqrYZvEoDERQ99YuyxiZ0ZwiLVkpB67/EE=
+
+Name: images/formatter-tree.gif
+SHA-256-Digest: YbEKYq1OM2+ZJ6fY86vbVGYRWUJmh7lD0vdRbbe+G+A=
+
+Name: javadoc/org/eclipse/net4j/signal/security/AuthenticationIndication
+ .html
+SHA-256-Digest: D7pFE98jR3CpFZe6zp6Iqh6l0L3ovJXZmezn8ynrBx4=
+
+Name: productdoc/org.eclipse.net4j.acceptorDescriptionParsers.html
+SHA-256-Digest: IT9GwAM45TT4P1/GvCJ66M3E9HnlgOSHH2kRPb+AwSE=
+
+Name: javadoc/org/eclipse/net4j/channel/IChannel.html
+SHA-256-Digest: gdYJNa542okbEFlPV3fh+9MnO9l3cwgwTbFjeCfV3iY=
+
+Name: javadoc/org/eclipse/net4j/protocol/class-use/IProtocol2.html
+SHA-256-Digest: mVDx7x/cjEZ1zAxRPWmAztvZVbniO5tT3I3KhTMuwKA=
+
+Name: productdoc/org.eclipse.net4j.xml
+SHA-256-Digest: 4cMkasneT6MtkEoLQltuPyoZONNuhpElsDPqhkm9H9U=
+
+Name: javadoc/resources/glass.png
+SHA-256-Digest: YNXwWfEcX2H3f2EqLILSqJ628lsZ1oxRrj4dROrXwco=
+
+Name: images/plugin.gif
+SHA-256-Digest: ZsOwYc4ZMigs5KViOkp50rrZ53fxeEmt0UDx86Pc/rk=
+
+Name: javadoc/org/eclipse/net4j/signal/MonitorCanceledIndication.html
+SHA-256-Digest: RnQFb8mj8VNJ3cPs//YPPOIDKuZhhW2OBv9uLiPG0Mk=
+
+Name: javadoc/org/eclipse/net4j/channel/class-use/ChannelException.html
+SHA-256-Digest: zlRhE7PtfYZeKKHgQdDxA1taZV/VawfnhyYlIvvsf/I=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPPassiveSelectorListener.html
+SHA-256-Digest: pVTN4RajlqtdTPMuJMp59vbx5QhPF6t8PT6mnNJ/0I0=
+
+Name: images/editor-5.png
+SHA-256-Digest: 6qUQIAkwwgsVgS5TVBobK9AuDOf95NDJxdkOhYLQjKU=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferProvider.html
+SHA-256-Digest: 5nkESMviuh+xipOASYtVpCI1JCsZx8SYVhdAY5rWHlk=
+
+Name: javadoc/allpackages-index.html
+SHA-256-Digest: T6H2t0Xun4T717GFwjKSEbRAYSOOS7PmesjPdkW+gDc=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/package-use.html
+SHA-256-Digest: T36An3uawWpze/2cZwvbEm22vpfgMABS5sp7u0iWs7A=
+
+Name: javadoc/org/eclipse/net4j/channel/package-use.html
+SHA-256-Digest: SiXMkIdnKQ63kpCoPqRT2Fly/1K+u7xXqYnMn1xL8Cg=
+
+Name: javadoc/search-page.js
+SHA-256-Digest: w/x8l0uBb2v5uuYFAZkG1xY1R313ZBjOESY5IwjXrgw=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalBuffer.html
+SHA-256-Digest: akCl9fjMJFyatcjjAyBzj4M0QsI520pp+oEHtlivvJk=
+
+Name: intro/overview.xml
+SHA-256-Digest: IHSuiYwc4DPt22ml02edJbdudC0rgvWBqf9zKbznsJ0=
+
+Name: javadoc/script-dir/jquery-ui.min.css
+SHA-256-Digest: osOjZL0tvwubBUT0GJGJmd4Et25AOcEvfUj+l60k4dg=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferProvider.html
+SHA-256-Digest: oehBSvslpR+rUKFQ3UXYXgTX5MvH5CUGeF5Pu/rkmFA=
+
+Name: javadoc/org/eclipse/net4j/signal/Request.html
+SHA-256-Digest: 1+GrI6Hu7ymreWLVpTZ7kslxGjS0qcsCAGYWj0hlkj0=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Channel.SendQueue.html
+SHA-256-Digest: WugcbOCJeHMBrou36vB1hHGByDd0vTKyhN6teAqphL0=
+
+Name: toc.xmi
+SHA-256-Digest: 34qLSCuoBxbtFprf7l+UcGKPTvlJLYBw0KBH9oIuViA=
+
+Name: javadoc/legal/jqueryUI.md
+SHA-256-Digest: uwoOievYJN9xRRa/ZLkQHGIIHks3bwD5KaWMCVVb8RE=
+
+Name: javadoc/org/eclipse/net4j/signal/IndicationWithResponse.html
+SHA-256-Digest: 5LIu99DWjZvAtXbkpvRf2sPELKLF4HFnh8wChQrLfJo=
+
+Name: javadoc/org/eclipse/net4j/ui/class-use/Net4jItemProvider.html
+SHA-256-Digest: CLMRIEUw40npTN/yhIkEuPsHrSJnZdnCba2WNH+ZzIA=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferProvider.Notific
+ ation.BufferProvidedEvent.html
+SHA-256-Digest: HWX7CSAUuyrIGmWYoUc29qoxm7kA839ff4kMra/JLC8=
+
+Name: toc.xml
+SHA-256-Digest: ZzKb5g8ATRNYpaKzk/zZAfnMrMNwLfXPXZuAP484Jbc=
+
+Name: images/callout-5.png
+SHA-256-Digest: +Dr1+W0AOlIYXNEtPgXIOlOIGimUni0z/gPd8XWu/Wg=
+
+Name: javadoc/org/eclipse/net4j/protocol/ProtocolVersionException.html
+SHA-256-Digest: UgnoZ4saeodelRn/3n4AxHwAbhk72a3r+sQ+vdz34wI=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalFinishedEvent.html
+SHA-256-Digest: N4CSxukqzURa1Lpm+7RZ63n5RYVPLBMmtmMLzDIPGvk=
+
+Name: javadoc/org/eclipse/net4j/ContainerProtocolProvider.html
+SHA-256-Digest: CQ1ODMtNqIc8ObKlmfLuT1qF9rz7TWyklr1LeX/cWRc=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannel.html
+SHA-256-Digest: YUEK6upxqutb3lNJ/1SKaI6BNCFMKey59G7DdzfSkws=
+
+Name: javadoc/org/eclipse/net4j/ContainerProtocolProvider.Server.html
+SHA-256-Digest: FwXOeSasF3bHGHSANh5kMn+860Wijg5kLHL1bDNKV9s=
+
+Name: javadoc/org/eclipse/net4j/jvm/class-use/IJVMConnector.html
+SHA-256-Digest: G/uNAoKDSz6BmQYSf5Lj3I9xmS41SaRuF8kBq0hhIsE=
+
+Name: javadoc/element-list
+SHA-256-Digest: HD3UIHyMPm7J7x/Yst9Fb2lR/wadsT5cQNdWBeCUjE8=
+
+Name: javadoc/org/eclipse/net4j/tcp/TCPUtil.ConnectorData.html
+SHA-256-Digest: lPJfB5qtk3QMy7pYMq/Y3smgF4tvVQPZpF5mLE5dG1k=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/RequestWithConfirmation
+ .html
+SHA-256-Digest: yLjXuO7sj+oXgbTns6eSzvZHpAYiju5JwDIE2FcEYWM=
+
+Name: javadoc/org/eclipse/net4j/ui/Net4jItemProvider.html
+SHA-256-Digest: 1ZbFs3uEVOavTOg1vdb6cED6U7v+ngRUX3q3AJhlTu8=
+
+Name: javadoc/org/eclipse/spi/net4j/Protocol.html
+SHA-256-Digest: 0rU9xHFTnSGpfTbnckmZWgZuyDAI7e7oI6LOQfDjOwE=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/ConfirmationRequest.
+ html
+SHA-256-Digest: 2dBJPQzUpm7t/NKSVqkTnKanqllx7G8j6x1pUGK5BvQ=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalFinishedEvent.htm
+ l
+SHA-256-Digest: Fdm/NYwxA3btjUe+OapOUh2OzFdvoayPx1Z7xEUkXfE=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferHandler.html
+SHA-256-Digest: EP5dJEB/R6Ad1CKbtfGoKcsOYVeRoIGUN5x55H18NwY=
+
+Name: javadoc/resources/x.png
+SHA-256-Digest: An8O0oMpY0vmRZMuGrfDIb8nuM+vmu0w8sv17kR4lSs=
+
+Name: javadoc/org/eclipse/spi/net4j/InverseCloseable.html
+SHA-256-Digest: qIHgfkXjsg+m9O4IxjCpZ6wYs8h7YEGzb3geG7yhVJo=
+
+Name: javadoc/org/eclipse/net4j/ws/IWSNegotiationContext.html
+SHA-256-Digest: V1dAmIcpe6tuTyqzw1jaGLiwXNMzr6rvHgrGvevTlP0=
+
+Name: html/online/index.html
+SHA-256-Digest: DO2fW3mR+C5YQI33M85jxrrcHkD3bl1rE87TuMd/DVs=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPPassiveSelectorListene
+ r.html
+SHA-256-Digest: UPZ+cj/DSoOxKXBz1BlyVxkp3wyuIuWq9Rvqw7Ialzs=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+
+Name: html/editor.css
+SHA-256-Digest: ufH2Z3UXkQN0wRP52V69ohzPkONPSkkN8KLjCOTIZ54=
+
+Name: javadoc/org/eclipse/net4j/signal/MonitorProgressRequest.html
+SHA-256-Digest: eYSgkJlBOKhdGRlXXEBYMD7mlkY35YWAVcrQhzw1r0g=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/class-use/GZIPStreamWrap
+ perInjector.html
+SHA-256-Digest: ej9E5WIvu3vT/+2cslLwzwL8Jfc1qh+urUF/IO5raog=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Channel.ReceiveSerializer.
+ html
+SHA-256-Digest: /z+8tghZEMcINa05JgoBpZYuwpB+ObpgyQXplvAPcc4=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/class-use/Confirmati
+ onRequest.html
+SHA-256-Digest: As5fwmvplbx5SX+jjq+XT3U6IwJRG34eQ7xYrGuPm7s=
+
+Name: javadoc/org/eclipse/net4j/connector/IConnector.html
+SHA-256-Digest: 9W4ph1wYbjZUTV0+RHsloFHpJhfnryrklqqgtwi542E=
+
+Name: html/book.css
+SHA-256-Digest: J3+csJkTn2zNq1ObDjYFEdwe5W4BuuZjtYcWSsHekpg=
+
+Name: javadoc/org/eclipse/net4j/protocol/class-use/IProtocol.html
+SHA-256-Digest: 0Jwzdo7JodCt4A4k4iFmfXAn3/RD9SMfjW1ovNZVZLA=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferProvider.Notification.Buff
+ erRetainingEvent.html
+SHA-256-Digest: eRZ2hNFDMtvD08eWKZBvN+ZlgXu5+mvK9sWMIRgZBu0=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/ChannelMultiplexer.html
+SHA-256-Digest: MtJQT86DBzC82qfPTzBqvkZ/slO/ekE65Q0hPzb5mu0=
+
+Name: javadoc/org/eclipse/net4j/class-use/FactoriesProtocolProvider.html
+SHA-256-Digest: lXqPrcBR0hp4gc60YmVr2eaE7lq7ogbVzSi4peobaNI=
+
+Name: javadoc/org/eclipse/net4j/ui/class-use/AcceptorContentProvider.htm
+ l
+SHA-256-Digest: qn33/lqgH5vbzXPJOGcHjVaq7YxjI5gue7MwIjZfI3I=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/Net4jWebSocketServlet.html
+SHA-256-Digest: B2akrgD53Vv2xTc5XB8+Bvaw+54ftotvi63wjBKowyc=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/TCPUtil.AcceptorData.html
+SHA-256-Digest: 1/x1Z3zVIqUCG09o2PiN7pJsYC/sq/bSGfXJnEm8K+I=
+
+Name: javadoc/org/eclipse/net4j/TransportConfigurator.AcceptorDescriptio
+ nParser.html
+SHA-256-Digest: VKYo0f3FZmSACcemY5VNUYfYb78GOkE//QSF55FmtVU=
+
+Name: images/extpoint.gif
+SHA-256-Digest: iat6lRiGVTvoNzT6BewepyrD6l3BKHp6kT4RQolfC70=
+
+Name: javadoc/org/eclipse/net4j/buffer/BufferOutputStream.html
+SHA-256-Digest: FMLkNVr9XeMwLpQ6dvhQ9Bz2KlRYu9QzNvxxIq4UmXQ=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/class-use/HeartBeatProt
+ ocol.Server.html
+SHA-256-Digest: 3v8WtvYVfL/Lk+PDZohB+5omSphqYyVyL+qQ494V9GA=
+
+Name: javadoc/org/eclipse/spi/net4j/package-use.html
+SHA-256-Digest: g47/FKRHlx5LPZ9dtM/4n3tppTX6C2DfTBVsWnS5OK8=
+
+Name: javadoc/org/eclipse/net4j/class-use/ContainerProtocolProvider.html
+SHA-256-Digest: yl6BJzEC9zHu/C0XV/29bxqFNmgmtNZ1PBIobt4NuCw=
+
+Name: javadoc/module-search-index.js
+SHA-256-Digest: gUoFmD4yZ9WRx+YrMU646wUE7uhEyKcNSU9u26oPTxg=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/class-use/HeartBeatProt
+ ocol.html
+SHA-256-Digest: PSGFlkV/7Cfz+pvrMBtcAkhpByl7CQ7sdGuIIWdvVj0=
+
+Name: images/callout-6.png
+SHA-256-Digest: LjNc5Pu0gQs1V8wyc8KupCdChZ7EMEgcsbG4NjL0mMY=
+
+Name: images/category.gif
+SHA-256-Digest: cBt5h1QpT3QywZmZrBzxdRRPzCGBQsD8pGWQYE7DItg=
+
+Name: javadoc/org/eclipse/net4j/class-use/ContainerProtocolProvider.Clie
+ nt.html
+SHA-256-Digest: Gp3P12D3rmI3shB0NWapJNQz7CLIWGkjbivdUtv2pBc=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/MonitorCanceledRequest.
+ html
+SHA-256-Digest: dypnOTRA4vgovByfjxL5J2s/Q4InzgXW84b9+VDlEcY=
+
+Name: javadoc/org/eclipse/net4j/channel/class-use/IChannel.html
+SHA-256-Digest: o+tLIwk+mCswS7i6IiqwfQBuK/HgOt4HdhVWNz4hIPM=
+
+Name: javadoc/org/eclipse/net4j/signal/security/package-summary.html
+SHA-256-Digest: 47KkVqcWqcO8FB+6hXjc4H68oYXBYW0yjbSuog7vm1Y=
+
+Name: javadoc/org/eclipse/net4j/channel/ChannelException.html
+SHA-256-Digest: 1CgTk2PNFXLaZYKBAOvi+fQaHjk6Ey4vP49b5vgywSU=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferPool.Introspecti
+ on.html
+SHA-256-Digest: o2IGOvnOiKBJVWKQzE6zf6yybFLG/SEaCLDgTqDG8Bw=
+
+Name: javadoc/org/eclipse/net4j/jvm/class-use/IJVMAcceptorManager.html
+SHA-256-Digest: A6WgxcuBcUXQgp7BtR9SKgcr2hgqlHMyUONmDTxj2kM=
+
+Name: javadoc/org/eclipse/net4j/Net4jUtil.html
+SHA-256-Digest: OHW0hxW4p5A0guoI2UtS1IK2jHnpP0n+lqiwqMw9AYs=
+
+Name: javadoc/org/eclipse/net4j/protocol/IProtocol3.html
+SHA-256-Digest: mEX8NOofebMDLj8L6sZCSMq2OMhBNajaQS4WhZivMZA=
+
+Name: javadoc/org/eclipse/net4j/channel/package-summary.html
+SHA-256-Digest: flgiC5uGJ8xO4qBHhFIBh/crhXg4Iql4rrcoNbpYPQ0=
+
+Name: javadoc/org/eclipse/net4j/connector/package-summary.html
+SHA-256-Digest: /toQYUJ4AJ7uwGtMTP5rxm05iDOjQmjVfuobsXzDX/o=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Connector.html
+SHA-256-Digest: m8yeX0oitIJKLYLd5qlew2nx3TkKJ1XeZym9amTkWEY=
+
+Name: images/empty-icon.gif
+SHA-256-Digest: nZm2rEx8czvQ/LHIXLYIMRS6ZpTkiuoXwqmPQhVSE7k=
+
+Name: images/package.gif
+SHA-256-Digest: EZPZadqTzMYVqSnpvt1ksENpA6RZ+UefMr7MiGwUO2c=
+
+Name: javadoc/search.html
+SHA-256-Digest: H5DZLfLbaCogYCrV1CkHzTthQUd0M+ClJmhrsi4wV6Y=
+
+Name: javadoc/org/eclipse/net4j/jvm/class-use/IJVMAcceptor.html
+SHA-256-Digest: OjrtkPpJFOuDo4FpTcOBFx0RJRRhoGrYQXey8F+Oy7k=
+
+Name: javadoc/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: Mc+daOkfADsdMy8qdRfDQ54aZXH/ncS3QBIqU83NT10=
+
+Name: images/backward.png
+SHA-256-Digest: rZGGYCmb0kjy1mX4xvs2zXHFHErxkADBMMQFdaKb8Fc=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferProvider.Notific
+ ation.html
+SHA-256-Digest: eJao1vsfKNEzwDwjn3NYw6gr0T9tPUFTnCs2gWIooZs=
+
+Name: productdoc/org.eclipse.net4j.clientProtocols.html
+SHA-256-Digest: Hmewvty4vXiXxftpUy/R6a2DxbK5GhiN0mVciQPoj2U=
+
+Name: productdoc/org.eclipse.net4j.bufferProviders.html
+SHA-256-Digest: yvI53K1GruVcESaWm0MvpIIK05DShMyYjK84XsrHb0E=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalProtocol.html
+SHA-256-Digest: 3kRJMTvXhGMwvALmBz/UuH9w6dBlXFfMuHZ9GLpaxKI=
+
+Name: javadoc/org/eclipse/net4j/ui/AcceptorContentProvider.html
+SHA-256-Digest: HnfeBOJQRTOQBUR7NHR7FuYqNgY8o9FcAlciTaJWb+U=
+
+Name: javadoc/member-search-index.js
+SHA-256-Digest: yimh+0mD8p+nOA3Hr9Ca/qflrWRpiTfhMVFhoPzAZ7M=
+
+Name: javadoc/org/eclipse/net4j/class-use/TransportInjector.html
+SHA-256-Digest: T7gSVoUCxxKYi4hY1wflyYkiahhwYAnRyQOHMazZKsI=
+
+Name: javadoc/org/eclipse/net4j/ContainerProtocolProvider.Client.html
+SHA-256-Digest: IaK50f5D7v1dzUygpKxn+JvPj+g9Z0v999l3/GuJL1k=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPConnector.html
+SHA-256-Digest: 3Qi639zfPFHoqZTd8qfKO2u0E5k4ltj3LXUdgIhW1gQ=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/ChannelContainer.html
+SHA-256-Digest: mr3NyYoCoWSED+fpGW575CAaRbTsvc3urO2Zi+Pyqws=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/class-use/Confirmati
+ onIndication.html
+SHA-256-Digest: JRQqJ05WqRdjh1A8mPElLLJoBfqKVBJNcm9+QnJdF6Q=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/BufferInputStream.html
+SHA-256-Digest: X2FCW2DM6+/CUkZEK59ytmhQVTureH+YrKzfRXTAW9Q=
+
+Name: javadoc/org/eclipse/net4j/signal/security/package-use.html
+SHA-256-Digest: AijPTE1uIHKjP717sLLPLPKBMIMVhbDmLoLOcheuZK8=
+
+Name: images/external.gif
+SHA-256-Digest: dOBdLrZafBGpu/MMX/LLlLLCpIpqIlhp3p2yyY8gACg=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Channel.html
+SHA-256-Digest: y+i2GnNd5gv7AGYvuUlktIHun0kEwJ+ki0WfytwTnQk=
+
+Name: javadoc/org/eclipse/spi/net4j/Acceptor.ConnectorPreparer.html
+SHA-256-Digest: 82teEOjmhyzslzjLEnpjD1+Zk6OFemY9QCgT27wgZpE=
+
+Name: javadoc/org/eclipse/net4j/class-use/Net4jUtil.html
+SHA-256-Digest: oMQzhROFFrKjOfboZi4nLlKA9piYWpzdAW65Fxsr5NE=
+
+Name: javadoc/org/eclipse/net4j/class-use/ILocationAware.Location.html
+SHA-256-Digest: 5DnPaechePG28HnqaLO5qifU5mhb7NQUR9DLvJXJkIA=
+
+Name: javadoc/deprecated-list.html
+SHA-256-Digest: uAUIfZbDTTUKb8RFAMEu1K+p/BvGeA7a7QQUJdDDRMQ=
+
+Name: javadoc/org/eclipse/net4j/jvm/class-use/JVMUtil.html
+SHA-256-Digest: 18q2CQwvZR6O0lpU95epnazxoZF2ixh6xpBTTdqbBvk=
+
+Name: javadoc/org/eclipse/net4j/class-use/ITransportConfig.html
+SHA-256-Digest: uIRtmPVG5VvuV/lBiV3FknvZSyZAYEiuP7Bsu2xOYSM=
+
+Name: plugin.xml
+SHA-256-Digest: FGsWgrNiasK6lrXrqx77biS08TqgGwyhilz33hVIxIU=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/MonitorProgressIndicati
+ on.html
+SHA-256-Digest: kBsK5uaqW1dPa4UqFOBLQYcHAs2lZkq0Kpc/Fz1imlo=
+
+Name: images/editor-bottom.png
+SHA-256-Digest: XZbs17G9yXHztnBiOTl70kT1uLxRIqVpReAYexNBeVs=
+
+Name: images/formatter-tree-properties.gif
+SHA-256-Digest: bMYkavZR3mQJofvnpNdpMmDCzP3gruV/KmzXVNDcZ/M=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/ServerProtocolFactory.html
+SHA-256-Digest: 0OBcv3ywHzsog6embDZov1U74iR4BFn4xKhPFtA0TuU=
+
+Name: javadoc/org/eclipse/net4j/buffer/package-use.html
+SHA-256-Digest: 5fY+M+DjxsOwLXwubs2LY35bjMNq+euk0RYwpdelplY=
+
+Name: about.ini
+SHA-256-Digest: eHHHTqN7Y2eiBZGYdFDZeacrMj29Mm7niUh+P3i42Ao=
+
+Name: images/editor-top1.png
+SHA-256-Digest: LsAS0nk0PPKVVhkt55nHEtEe7nGN6pQsWsYkZf3vuhA=
+
+Name: javadoc/org/eclipse/spi/net4j/Acceptor.html
+SHA-256-Digest: oGwWvbbxZBr/wrDxzON08P3sluZXi3FLtp6yF43TRzo=
+
+Name: javadoc/org/eclipse/net4j/ILocationAware.html
+SHA-256-Digest: w6aprIY2huhRAZrZiZ/LLMSeE8Xw+J+vTUTgxI0Nuk0=
+
+Name: javadoc/org/eclipse/spi/net4j/ConnectorFactory.html
+SHA-256-Digest: edLq21O8nWOSMQundtCBXFxc4BZROckaHk4lbViSWjA=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalActor.html
+SHA-256-Digest: 1F8Y7Ki71Dly62nzZBztCb0HmBDIJVubIJz9k6WkMhI=
+
+Name: javadoc/org/eclipse/net4j/signal/MonitorProgressIndication.html
+SHA-256-Digest: 0k26b1RkZx9Hf0y6NHnvd0wI4Trat1Cw843VwLqBSLM=
+
+Name: javadoc/org/eclipse/net4j/channel/ChannelOutputStream.html
+SHA-256-Digest: wj+HDYoXDXPGk8OX3SDSDi+1YeMW7pbeyHW/KmwCYMs=
+
+Name: javadoc/org/eclipse/net4j/signal/security/AuthenticationRequest.ht
+ ml
+SHA-256-Digest: mgECq+dFXAjIUtF0HmqKD2D6d57+8eO4GRyXT0ak1AM=
+
+Name: javadoc/org/eclipse/net4j/wss/package-summary.html
+SHA-256-Digest: mVFO5v1NyXcfhM1y3odqKp/zgCI4hQQztzBJ1DenQ4I=
+
+Name: images/editor-max-hover.png
+SHA-256-Digest: 3NhxGkmBil8CggIK8btPEZrTgiNF3BiJxm93ALa8R2s=
+
+Name: javadoc/index.html
+SHA-256-Digest: pKJllFhG0KYr+tNJpWsH3aBFGsFsnVuUk+oYiN2dagg=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferPool.html
+SHA-256-Digest: 4x3L1yXWbWhWEfHyc8qdU9wf4ldvLlVnW3nNzX00Dcw=
+
+Name: javadoc/org/eclipse/net4j/jvm/IJVMChannel.html
+SHA-256-Digest: hMr5IolHLgzCsH0im5z5hux12+TzGTwNAc3n4ZB2v3k=
+
+Name: javadoc/org/eclipse/net4j/jvm/JVMUtil.html
+SHA-256-Digest: yo6C9DINQ64UKZ+ouKm4kZSOCthLGkA87V3FEbWT4eQ=
+
+Name: images/callout-4.png
+SHA-256-Digest: i7Za/Q3WIfFAvGYpMZfPgoFtN5BgFSjngjlhQ+pHvls=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPConnector.html
+SHA-256-Digest: VtdVACUlpxD1exC9vSdQuX4txK72+ARKUnWBWzjRNXM=
+
+Name: productdoc/org.eclipse.net4j.serverProtocols.html
+SHA-256-Digest: aHGh40DaHnkfK0pGDlvQ8v8hgm8VVpXt/3NbmgM+dmM=
+
+Name: javadoc/org/eclipse/spi/net4j/ClientProtocolFactory.html
+SHA-256-Digest: CdKGuCEfX8ojA0EDn5hwTNIYcV1Fq633VFAIvHdWH5Y=
+
+Name: javadoc/allclasses-index.html
+SHA-256-Digest: qS3l2gzs8NFiBXOEW9an7+RB1MFhsIEhI2q2UjaibTc=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannel.SendQueueE
+ vent.Type.html
+SHA-256-Digest: Dg2WZH0MPLQtgfa1iE/VpkhF77ansTZ7Iq8t87jAKwI=
+
+Name: javadoc/org/eclipse/net4j/signal/security/class-use/Authentication
+ Indication.html
+SHA-256-Digest: s3S1xWxsmZmE5IAX5iqkwpSzr4/2e2yiaVktZISBDTM=
+
+Name: javadoc/org/eclipse/net4j/signal/AcknowledgeCompressedStringsIndic
+ ation.html
+SHA-256-Digest: T20y+9Q4+uIfxH2hmYxNl1dVng7E8WRmP6dupc3J928=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/XORStreamWrapperInjector
+ .html
+SHA-256-Digest: nTRkZlpSoxbNC9gcB0KTqXK6YFGBN/Wep9Ulof6i5Bg=
+
+Name: images/editor-close.png
+SHA-256-Digest: iOgMM2r8lCk2UBDaz+KNFNqvzUK+1c1OrRTfO+UgFx4=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferPool.html
+SHA-256-Digest: F9rVdyn8pghKSkBkMisiFmbBDaIJVFZrcsWRq0iBIaE=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/Net4jWebSocket.html
+SHA-256-Digest: M/DVXUuFftDFU6ULUq8mTijvsEfzw+IXRiKtCN0N4EI=
+
+Name: javadoc/org/eclipse/net4j/signal/EntityIndication.html
+SHA-256-Digest: ZmMV4bnUQydZKM4dw5AedCTWxi73A4fXk+YYs+aUdJ4=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalAcceptor.html
+SHA-256-Digest: MMkIfy39DzYgM/XhorxeRIRWK+RmtAvX3dLGItQutyI=
+
+Name: images/background-1.gif
+SHA-256-Digest: 0JNVqqFa4wQsCV3dTczjHOUdpn4ePEHfS97qc37joW0=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalConnector.html
+SHA-256-Digest: tefzynLXh+hbvIxN8ZrnfFVGvrMTyFVas+oq5ggBLpM=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalProtocol.InvalidSignalIDExc
+ eption.html
+SHA-256-Digest: CeEvE57I06DNfGeoPCSoBZ/ULKfnXlQyupTemraPTTY=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/class-use/XORStreamWrapp
+ erInjector.html
+SHA-256-Digest: vHIXPo8QQewT5nGAzIlJ8/wru6ZlxV0ytjXUMtrv/kY=
+
+Name: html/product/index.html
+SHA-256-Digest: Mg/18mILF2OmYxHR9ukWsuz3xo+r30JJW4x0vealwdI=
+
+Name: images/formatter-xml.gif
+SHA-256-Digest: 9M/U7mn24+olvbiAdaiS3aJo6iHZ/l8E9GIiTy+hm5o=
+
+Name: javadoc/org/eclipse/net4j/signal/security/AuthenticatingSignalProt
+ ocol.html
+SHA-256-Digest: STxBNG/ZPxK76o/IyJ+R4ki+5Rak5zCECSeYdMuUurA=
+
+Name: javadoc/org/eclipse/net4j/ws/class-use/IWSConnector.html
+SHA-256-Digest: tuONc1IvD7Us+tVmOE0Ze8RchwQwfYH4EyH8Y4tAYEs=
+
+Name: javadoc/index-all.html
+SHA-256-Digest: DWm/yI72bX/kIwKk2y+zl3TsrI9Y3EmBwY4fb8OKWtc=
+
+Name: images/editor-top-left-xml.png
+SHA-256-Digest: lXTpf9ZTGCk+Ue5C0RK+R2Ylw4NRazLqEed5SZhjCDw=
+
+Name: intro/css/graphics/net4j_hov.gif
+SHA-256-Digest: OTA/BDvRe+GUd4cOMZSo9D8d+ym5Q3wrp0KGUDIqUwM=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalReactor.html
+SHA-256-Digest: jQfAy9dJWt62O8MrgBWQcrHdglH3f/k5/GxtTExzLUI=
+
+Name: javadoc/org/eclipse/spi/net4j/package-summary.html
+SHA-256-Digest: 3nrO/I5e6ZF3TzxYpSLIC4ECrlwIMy6xIBLV3GKKXUA=
+
+Name: javadoc/org/eclipse/net4j/signal/package-use.html
+SHA-256-Digest: s0oqQSjXjf4a2qTD7AvIC6ZDrXUS8LvVS7rwWHFXKRE=
+
+Name: javadoc/org/eclipse/spi/net4j/Channel.ReceiveSerializer.html
+SHA-256-Digest: PE9ATfkzUGkLdnj02DTIIcJ3AlMNSto6MJ6jeDD7ztE=
+
+Name: images/editor-bottom-right.png
+SHA-256-Digest: pY4sB+DHXmeaUlf8LeldyqlFH2nV9Tbyem2m4Cre7pk=
+
+Name: intro/css/net4j.css
+SHA-256-Digest: HCEJ+lJZevNzQ41qPg/gcmwzi83tu8A5K+AH4Cx8fVs=
+
+Name: javadoc/org/eclipse/net4j/signal/AcknowledgeCompressedStringsReque
+ st.html
+SHA-256-Digest: UJhkQLJQReXC+MdIX/DcTBlVnxngoFZuA5CYE7UyLEg=
+
+Name: javadoc/resources/Net4j-Multiplexing.png
+SHA-256-Digest: 3QEqfbiRiP9Wq/k6gS5JSNB4p98hymPMujqMXNemVGM=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/IndicationWithResponse.
+ html
+SHA-256-Digest: D0/j0rl0ekt5zPLHEFPRzwnw8vB2IOK+Glvcx0WL74o=
+
+Name: javadoc/org/eclipse/net4j/signal/package-summary.html
+SHA-256-Digest: DD4Fk61eBYnXOLP14YiD7z09xKBfmYD/o1fhIrJLKvU=
+
+Name: images/editor-bottom-left.png
+SHA-256-Digest: kJ18GfGUNogVgxdCS78Rz/Jgg1r6cFhCYea2+b/C4gA=
+
+Name: javadoc/org/eclipse/net4j/tcp/ssl/package-summary.html
+SHA-256-Digest: EYz6xqLsBOzL6CIvWuzYwa84KtCvoaNGa2RI6GtymNI=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/class-use/HeartBeatProt
+ ocol.Server.TimerInjector.html
+SHA-256-Digest: iZLG/O8YStIXie+pb/NsURdY0/hRr7/2e8+vmE+IdK4=
+
+Name: javadoc/org/eclipse/net4j/ITransportConfig.html
+SHA-256-Digest: 0zstDcwlrYszXqgOAiIgkp+VezR6cQwpAD2aJnjfJBY=
+
+Name: javadoc/org/eclipse/net4j/wss/class-use/WSSUtil.html
+SHA-256-Digest: 6jvBxWuva7DDZdX/lInobmGmcVOvFl9bKraxDpEC/2o=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/BufferOutputStream.html
+SHA-256-Digest: o/yOQ1IaQ5tg1thGfi2Jn537VnZ5Xq70vYh6THjLypc=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/package-use.html
+SHA-256-Digest: 3a0lk2b3rz+4tdwHFZAueptmWtfoLPKAGT0Lxzti99U=
+
+Name: javadoc/org/eclipse/net4j/jvm/IJVMConnector.html
+SHA-256-Digest: UpJ/Tqe3P8Ru6NPQaafSw+qqJ1o/hszR/b3R2d8mBNE=
+
+Name: javadoc/org/eclipse/net4j/connector/ConnectorCredentialsInjector.h
+ tml
+SHA-256-Digest: 4qJ+01s3LtJR+fDia2qAXjgI4NVM14PYBCzuskkqMpk=
+
+Name: javadoc/org/eclipse/net4j/jvm/package-summary.html
+SHA-256-Digest: EJm/H/f2kbY4VXU47eWITB8WtmlIxzWqM8N7K32JU6c=
+
+Name: javadoc/script.js
+SHA-256-Digest: S/2IS+9Jpp5oQOQomow/O5rTQMR0cXx0bzjUCei+HEg=
+
+Name: javadoc/stylesheet.css
+SHA-256-Digest: hAGe/fyUOLnu8sGR08aJwYQRRhIOyOu4uuBV5WyzVm0=
+
+Name: javadoc/org/eclipse/net4j/ws/WSUtil.html
+SHA-256-Digest: AYd/fPwXe57IMS9fE0aAeJ/EyYHYSFj7LWuiLY/uSKE=
+
+Name: javadoc/org/eclipse/spi/net4j/Protocol.InfraStructureChangedEvent.
+ html
+SHA-256-Digest: Pmm6CrKl3rPTdByvh/ztwy4RTr/Tf5sTi8WIqQpo5GU=
+
+Name: images/editor-top2.png
+SHA-256-Digest: avRb7VaJJWwGEuvSi/gNdh/ZLNS8T+loarbat5egHa0=
+
+Name: javadoc/org/eclipse/net4j/ui/package-use.html
+SHA-256-Digest: VHAFdv/3bDbaE0a1eFrn/lh7JWemXhefq3QI/hEGWNs=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/AcceptorFactory.html
+SHA-256-Digest: oOCd+MoA+iE6kTlufMHtTvbLGetlm+jMc4ZXxdCak1s=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/package-summary.html
+SHA-256-Digest: /BCczjtQWu1fGCXOIZ5mFr+8birZygnZR7/UVwNpwUY=
+
+Name: javadoc/type-search-index.js
+SHA-256-Digest: g8C9W3doFurx8mfwtOgWAEut0GfF4QuV9ySptqUxLfA=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/ConnectorCredentials
+ Injector.html
+SHA-256-Digest: qlPpI6Y7f36poeT2pDHStL8BhTPVVtldiRlEcz8qQ+A=
+
+Name: javadoc/org/eclipse/net4j/ws/IWSAcceptor.html
+SHA-256-Digest: sZdlQFJunN1KpmQc3ue3HZsxeG2uSXOTVB4oN82ZD8Q=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/AcknowledgeCompressedSt
+ ringsIndication.html
+SHA-256-Digest: wFpTse8ADOifQ9tzGgB4lfb1AdNd52kiEeDMzNPTnH0=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalScheduledEvent.ht
+ ml
+SHA-256-Digest: 8uD5WODJHGWZF+vRdayvBWTq5M0ot2zC3G+DB85IiMc=
+
+Name: javadoc/org/eclipse/net4j/protocol/IProtocol.html
+SHA-256-Digest: 017SWeBx1VKKezdGlnRcMgsojzCSwl8vVeTl8zVplqI=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/ISignalProtocol.html
+SHA-256-Digest: PmSBvuCpif54nOw4lP/SaDuMILbBKrJKMh0XGHvbmoI=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/AcknowledgeCompressedSt
+ ringsRequest.html
+SHA-256-Digest: 1eWxkRxOGnXpNsbaQer1vgKieEI9RcEtuwVX+2xcM28=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/package-use.html
+SHA-256-Digest: Xdo91TYOAtCZv3uhFIHbUUWhNgHION6vdHrk8GxcmXY=
+
+Name: images/editor-max.png
+SHA-256-Digest: eLXvGObAjd8H13dIj7DWMdpxBh6OMvUXmxf+6hDYzhQ=
+
+Name: javadoc/org/eclipse/net4j/signal/IndicationWithMonitoring.html
+SHA-256-Digest: eO9MvOscwVnOCGcSx/cCEeu0CPjOIOQx2+n4nF1rGes=
+
+Name: javadoc/org/eclipse/net4j/ui/class-use/ConnectorContentProvider.ht
+ ml
+SHA-256-Digest: hgwe5BguY2/PZITYXbo9LcIisS7+uB2eYlfdTb5tpjk=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPNegotiationContext.htm
+ l
+SHA-256-Digest: fQOJIQkTFtyp6AFpqXktINfnqkE8JKUyJRL9J8jvAvA=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannelMultiplexer
+ .html
+SHA-256-Digest: Oz13FAYHhPw2I4RmUTRGe+NLuhk1mIqdpWRnvY1vys8=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannel.SendQueueE
+ vent.html
+SHA-256-Digest: oWU7QJPyekC6SH8ddGUfI1S7E5WEipTv+HEE/oIo0U0=
+
+Name: javadoc/org/eclipse/net4j/acceptor/class-use/IAcceptor.html
+SHA-256-Digest: LWVWBOGKxJWehOG8TXIc1H958XDL+bped3HYVt7swQA=
+
+Name: javadoc/org/eclipse/net4j/ITransportConfigAware.html
+SHA-256-Digest: zol200gAiWVKZhwRZL9abKnyYyjTncxmatOTmewPWuI=
+
+Name: javadoc/org/eclipse/net4j/ui/Net4jItemProvider.RemoveAction.html
+SHA-256-Digest: 04wxO2+E8ebHoZh4emVETN063t/EAjobKj9emOonGZA=
+
+Name: javadoc/org/eclipse/net4j/class-use/ILocationAware.html
+SHA-256-Digest: ny9E5QTwYukvlmMqDDAPVsl2RsFFgodyrU2jOw7e/iE=
+
+Name: images/callout-3.png
+SHA-256-Digest: L3+QCHYtQoveNV+0YCAOnqdb38xIisbJOPVTacTcT+M=
+
+Name: javadoc/serialized-form.html
+SHA-256-Digest: l7ibWgqejCtkUnnvTTF8PD5eWvhNhZUNN7pYko4iHmI=
+
+Name: images/article.gif
+SHA-256-Digest: W1SXQdPwwTrdZA2VuRK90U8mIMhms8qKfBoDSXocMpI=
+
+Name: javadoc/org/eclipse/net4j/ui/package-summary.html
+SHA-256-Digest: TMUmMjJfyQZlyirq0N0pe5I81hme3SCn50ydRS/dBrs=
+
+Name: javadoc/org/eclipse/net4j/protocol/class-use/ProtocolVersionExcept
+ ion.html
+SHA-256-Digest: /TUe8A5lt+hrqmjMr63UhlJrNVhyIfx5P0mEqpm0tvo=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalScheduledEvent.html
+SHA-256-Digest: XBM186AtYdShAu9va+Xo5MTkAQEng9BW6Sr/onQzzd8=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferProvider.Notification.Buff
+ erProvidedEvent.html
+SHA-256-Digest: XXHT65bAocy0mHznCtA/lfX8PA/ZuxB33EmJ/NcBcb4=
+
+Name: META-INF/eclipse.inf
+SHA-256-Digest: Rr5LcOp+oA1o+OBG8dKE1JkMSO9EcD9X+5TLiaC/4Sg=
+
+Name: images/background-2.gif
+SHA-256-Digest: yGmeX/sPBzkwV9gqpAByEKT+tUZhKRa8XXPzGu4uR0c=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/ConnectorFactory.html
+SHA-256-Digest: yTU35sUQbzKRk8Ilevw7SZ/ouMQKBGIfdD7120L44CI=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalProtocol.TimeoutChangedEven
+ t.html
+SHA-256-Digest: AIhPQHtW5vToNViwRz60TRSwNgOjzf/qpSDINOF5J54=
+
+Name: javadoc/legal/jquery.md
+SHA-256-Digest: BxaUNoLGJP0vSbOnGKLtTWOG6HL+dB8cdZVzriRQnT4=
+
+Name: javadoc/org/eclipse/net4j/ws/package-use.html
+SHA-256-Digest: y8UfuhPDMkHO/Hmb7TnPS7rjpc0JuxE08GYBCjhja3g=
+
+Name: images/plugin_obj.gif
+SHA-256-Digest: 6kblN11J4QXn1CEhx6lNtscfkaFp5mpQ2ciXAw6Y7A0=
+
+Name: javadoc/org/eclipse/net4j/signal/RequestWithMonitoring.html
+SHA-256-Digest: rQaEwWpTWDt0E0mieEZmXa3xbhW0H2+KMMMwrG1i8Kw=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalAcceptor.html
+SHA-256-Digest: TZ1oycchvDNzZW5t9bAj1IWdt6NXCbprEXWkoRVIfBM=
+
+Name: javadoc/org/eclipse/net4j/signal/MonitorCanceledRequest.html
+SHA-256-Digest: c/0kozDznJaBOpinB2evJNaX1dXyZmVb2ZqYbNjQJOI=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannel.SendQueueEvent.Type.
+ html
+SHA-256-Digest: ONjWmuvPNz2B9iVdzP3Gjhz6bAj7LLm6yIScXKJlMRU=
+
+Name: javadoc/org/eclipse/net4j/tcp/package-use.html
+SHA-256-Digest: AtZjayeopL9KyfbVytkoQ2LBAduAz8lr/8FWka7Elas=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPNegotiationContext.html
+SHA-256-Digest: CgrmOKmNe365S8Txt2YLyoBd7tc7hfmPfT8Wd1YYzm4=
+
+Name: javadoc/org/eclipse/net4j/acceptor/package-use.html
+SHA-256-Digest: EJ/pDMzvE/Zoz+0c9TBSJfFefKEnFoGbExAx++vhNPU=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannel.html
+SHA-256-Digest: y9AP2HR+oav/ounY0n/tX4Uf/jw4X1p0pBqJKecIZlo=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/class-use/Confirmati
+ onPrompt.html
+SHA-256-Digest: XaoIBU7upO9GZfU7hzzpyJFYisFhIQZVArHZktQSNB4=
+
+Name: javadoc/org/eclipse/net4j/signal/RequestWithConfirmation.html
+SHA-256-Digest: JG2qutapBzX+vuvUBUZRIDUtJAP2hYneA03x4qt2bTs=
+
+Name: javadoc/org/eclipse/net4j/class-use/TransportConfigurator.Acceptor
+ DescriptionParser.html
+SHA-256-Digest: 244XfZbBj64aJOy/zm3WI1Xt6EcPVX9WSm/2gGrGbks=
+
+Name: javadoc/org/eclipse/net4j/signal/confirmation/ConfirmationIndicati
+ on.html
+SHA-256-Digest: wdkSV7Vo/MTiSuaOGoSABXPP5FRiifv+IKZyMPa2dv8=
+
+Name: html/Overview.html
+SHA-256-Digest: m8V+VeSl+O7qApCVLHjv9ZDsUo46iHR8tvGvHlWSJko=
+
+Name: intro/css/graphics/net4j.gif
+SHA-256-Digest: /rJvun5WZWaBziso1lTm2xSix+BcPS+IOZuwZVhyQ4w=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/HeartBeatProtocol.Serve
+ r.html
+SHA-256-Digest: L3msiMeh5MjwCBvoUhxENitO+snUaaHXWMwJUDg0JE8=
+
+Name: javadoc/org/eclipse/net4j/signal/SignalCounter.html
+SHA-256-Digest: SVASFFblxi4AZjg0LEHvDQgBTXSlEIMRNxp8ONkcBKI=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/MonitorCanceledIndicati
+ on.html
+SHA-256-Digest: XJeteMQ+v3PkldTf/p6V1j+Jz7e1sb0FIemslUQE6nY=
+
+Name: images/editor-rst.png
+SHA-256-Digest: KQoq2T8nwvtxk8DQxypPajOfoK+IoeWR4xKtwAu0hs0=
+
+Name: images/plus.gif
+SHA-256-Digest: aMqc9gCyGSQduf3Fcqdvo/cpMuSW5m3CG9enX5YEAnQ=
+
+Name: javadoc/copy.svg
+SHA-256-Digest: mA07pcqmPCEmWKKZb0Ko5RF0vE5bdYtbfYRO0xa+1yQ=
+
+Name: productdoc/org.eclipse.net4j.connectors.html
+SHA-256-Digest: kEAgvZww7RwERzN+SiykNake/uuP9YZ/YPMWOnawvT0=
+
+Name: javadoc/org/eclipse/spi/net4j/Connector.html
+SHA-256-Digest: 20W47LlRdeX4ZY0ir3ty0u2Iy3VQ4sSADnR5RboJAv0=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/MonitorProgressRequest.
+ html
+SHA-256-Digest: PxvCh88ImjsclitceHYVCm9+LacCjfytU3N8rRSBdE4=
+
+Name: images/formatter-java.gif
+SHA-256-Digest: KioimDI1U/sEwXmyAdefUYJcXu/RHvTj1QEQCLTjjYw=
+
+Name: javadoc/org/eclipse/net4j/channel/class-use/ChannelOutputStream.ht
+ ml
+SHA-256-Digest: 5oia8WT3BT0PKEGn8xpa7mEt0eTE3Dtzs3GfIHodAuE=
+
+Name: javadoc/help-doc.html
+SHA-256-Digest: a76SubFBtf0sZBHlmEjJb/Fc7/exdyy+WMX2VGkHO7M=
+
+Name: images/forward.png
+SHA-256-Digest: AnofoDiwybpiqWiqOezG7UiNm10k4zZOTQ14zbBMlVM=
+
+Name: javadoc/org/eclipse/net4j/channel/class-use/ChannelInputStream.htm
+ l
+SHA-256-Digest: ij/FvsTSI7XfPgCv3/9yTNtoOAJrc8FfkuMNlsx/HJI=
+
+Name: javadoc/org/eclipse/net4j/ui/FactoryTypeContentProvider.html
+SHA-256-Digest: 90T8icrNi7h3m2PZQPQgqxNCrcvkCPJUp3b2MgI2m80=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/EntityIndication.html
+SHA-256-Digest: giCwLfCtAe2hZvxE5XzVaYCSnNTuQzbBtaq4cDPnHHs=
+
+Name: javadoc/org/eclipse/spi/net4j/Channel.SendQueue.html
+SHA-256-Digest: IIPiOHuf/Hzbp4W6niBnHrDnhftm7J3NlIwf02sHtEQ=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/TCPUtil.ConnectorData.html
+SHA-256-Digest: 5e1OlLmMn8Lk1dwCJEdccVocITRL5XuU0owus9qwA74=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalProtocol.InvalidS
+ ignalIDException.html
+SHA-256-Digest: nHXcjmlu6c/tsBQUEDVsYhkkQNTBYDdbSxsQSXJA7bY=
+
+Name: javadoc/org/eclipse/net4j/acceptor/package-summary.html
+SHA-256-Digest: d16l3xLE7GB7VfgzyF0DTyR1oUgjXpWKDws2E1LA3iM=
+
+Name: javadoc/org/eclipse/net4j/wss/package-use.html
+SHA-256-Digest: X6KgbAu0SdlsZ3KbvK89PYWXpLgumTMTXB5CaE0KG5o=
+
+Name: javadoc/script-dir/jquery-3.6.1.min.js
+SHA-256-Digest: o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=
+
+Name: images/editor-1.png
+SHA-256-Digest: HKwkBvMJShE117GDda9XV2fglUEBggkGSVUkHVaQdvM=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/ISignalProtocol.WithSig
+ nalCounters.html
+SHA-256-Digest: k/Aoypxu936cG+lAxiy1YXKUI1NTzomSdc/fy56gpN8=
+
+Name: images/empty.gif
+SHA-256-Digest: FcT/0p3f6VA4/9MuAZrSnCXRaClTF2lRJY6kGzQSC68=
+
+Name: javadoc/org/eclipse/net4j/tcp/ssl/SSLUtil.html
+SHA-256-Digest: 8unO31i9/NiPdS9ODbgu0VgBqvcLT3YnrKua3KV+6sA=
+
+Name: images/callout-2.png
+SHA-256-Digest: ZU2/i6WCXoBnzUcDs3WygObDmV9fX3iWrDrfIiRF0wQ=
+
+Name: javadoc/org/eclipse/net4j/ws/class-use/IWSAcceptor.html
+SHA-256-Digest: 6uUkPcyWD6KpxljD2WIS4STOy2mGAUgxmmufrTH+7Yg=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferProvider.Introsp
+ ection.html
+SHA-256-Digest: qisq5Os7kgGkGl/pziRcEXBva1BgoJlA8jw4mCvMEtE=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Protocol.InfraStructureCha
+ ngedEvent.html
+SHA-256-Digest: KocdBwctb9ggAWWMOAunPz/UOQnMEI4ls/eBYJL9cJ0=
+
+Name: javadoc/org/eclipse/net4j/wss/WSSUtil.html
+SHA-256-Digest: jNpsMx1TsEk63IpYxO1YNgg3Ctk1YMJLXkR1aDAnsJc=
+
+Name: javadoc/org/eclipse/net4j/jvm/class-use/IJVMChannel.html
+SHA-256-Digest: 4OqvDWJQRElUDHIZFCb0vNRYVzY6DfMqUMQHqIh1CYI=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalConnector.html
+SHA-256-Digest: moVzg4LV7SJ+mLUlEvWANDQqYqkofavjq0KDfHE9+4k=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/Protocol.html
+SHA-256-Digest: //nnjfJA+cTXqX1+ZGrNsUgjr2aWvaOWRITGz0Tzp60=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/HeartBeatProtocol.Serve
+ r.Factory.html
+SHA-256-Digest: 4VXePnAW/LK7c0He7RYGYX4IFQXHGjU+3Wlzwmx5/9o=
+
+Name: javadoc/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: YZop2qtKWeYGwx1Du9PIDa6MxJZVmzU7dNhb6pHxNLo=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferPool.Introspection.html
+SHA-256-Digest: odUU2CMZNp+iOq2XtPjHGHaLqeYBiOXr7p8+sr1Xq5w=
+
+Name: images/callout-9.png
+SHA-256-Digest: g2edO+vgiG0Ywwj0RLS8tNpFb2T1Y2Ac0hwhDUhSiPo=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/RemoteException.html
+SHA-256-Digest: qAFVxmbUhI9egEp7FdRQUZy/e433eNedkNiCa2YIE74=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPAcceptor.html
+SHA-256-Digest: GW5a4TqkpZdm3VVxHR+D06eJNVet4Z0bBrCIkpkUSkM=
+
+Name: about.properties
+SHA-256-Digest: Qe8Vn0c08KBFK+OKPxugeWwmWFpAXFXquhC23vpq3K4=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/IConnector.html
+SHA-256-Digest: 3E3f3TCEk0n2cFbrYAS2t8o5mheJAlsFKknoMeyRISQ=
+
+Name: javadoc/org/eclipse/net4j/signal/security/class-use/Authentication
+ Request.html
+SHA-256-Digest: 4NxeAj8OROPYUTPmbt8B5ivYehPdG8TfNtoPDZqc1fg=
+
+Name: javadoc/link.svg
+SHA-256-Digest: /rwLDgX3lR+DL3vMhAv/SNcsOaxLGu+DaJKuLda15bs=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/IndicationWithMonitorin
+ g.html
+SHA-256-Digest: DVlYITDV/6P5gRCTFR4v27PvWMFq4gB7vODAJiRdcgU=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannel.CountersChangedEvent
+ .html
+SHA-256-Digest: 5+lgfBCannJoJ8Pj33YF1xwVGHz6TdZsgjvC7a62OKc=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannel.SendQueueEvent.html
+SHA-256-Digest: Mo6IowW3kzi6qt7R/+NMPHUWNekdVr5dMib5MvQRsTg=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/EntityRequest.html
+SHA-256-Digest: jL20Hltm0A1sJqk3bkwvLs+XZPTkVWnUFyuldxKf3f8=
+
+Name: javadoc/org/eclipse/net4j/signal/ISignalProtocol.WithSignalCounter
+ s.html
+SHA-256-Digest: 7fN9RfPQP7MLJ3KbnVwyIE4bJXWGWmkU8vqgdZDKxBU=
+
+Name: javadoc/org/eclipse/net4j/ws/jetty/package-summary.html
+SHA-256-Digest: BPXJSGkKtIncvukaCtPeCF6NYLtcGNYz67Dlqkuistw=
+
+Name: javadoc/org/eclipse/net4j/connector/ConnectorException.html
+SHA-256-Digest: aSwbK8gmNFzOVYZXfHLZhDuGegy/sKB9vP5j1hMjSXk=
+
+Name: javadoc/org/eclipse/net4j/package-use.html
+SHA-256-Digest: YDwnUZiqMQ7VBSmrL0rXeLXCZ2DzBYRBvYlWNqmO0zs=
+
+Name: javadoc/org/eclipse/spi/net4j/InternalChannelMultiplexer.html
+SHA-256-Digest: 1ooKl0+JTYqM6kni0W1kVKaCCMGR+cslQAjA2tH6tZY=
+
+Name: javadoc/org/eclipse/net4j/signal/Indication.html
+SHA-256-Digest: YdcxsCzWwl7ZfNw2CTNr58aSJUa6zI6PSyEeO0GyDk0=
+
+Name: javadoc/legal/LICENSE
+SHA-256-Digest: nk/8GGEhU0lyr5voYy5XsrLzzyA6EPIgXlgUEg8rW/s=
+
+Name: plugin.properties
+SHA-256-Digest: YjC515Dpqqndic8634kn/sYhN6IVjKqm5LH2g016cPM=
+
+Name: javadoc/org/eclipse/net4j/class-use/ITransportConfigAware.html
+SHA-256-Digest: OLgenJEZ1MZPfFpZmF+vKBucnjr0R7nc7YFP1AoYXWA=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/ConnectorException.h
+ tml
+SHA-256-Digest: Jo/TobtC/r6HbTyJgaTaGVw76Ga9a8DOX7fnN8LFzxQ=
+
+Name: javadoc/org/eclipse/net4j/ui/class-use/FactoryTypeContentProvider.
+ html
+SHA-256-Digest: llmEjibgtGSzi7AiG6mbzAiEe1Z7lOAccnLVVSCOxGQ=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/ConnectorState.html
+SHA-256-Digest: tLWeiBau4W/dxCKfbP77uF1Ga8cSTbU5iC09nlMlyjY=
+
+Name: javadoc/org/eclipse/net4j/signal/ISignalProtocol.html
+SHA-256-Digest: TYtHR+y9iP77Lt4QdjD2MVLwhPPVJPrd6alF1ST40IY=
+
+Name: images/minus.gif
+SHA-256-Digest: 3U7eC1Ec14pGX1LUpNcohKyL3/UReobaQaaUQKllSn4=
+
+Name: javadoc/org/eclipse/spi/net4j/ChannelMultiplexer.html
+SHA-256-Digest: T7KyDK6JkFy/5uBiVEO0RF+19uPcjxVdZ4YcOuZCLQI=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InternalChannel.CountersCh
+ angedEvent.html
+SHA-256-Digest: ntqjV3ZwVqNWcN9gLDs27w8A+3THwKvL+lrEjUeopaU=
+
+Name: javadoc/org/eclipse/net4j/ui/ConnectorContentProvider.html
+SHA-256-Digest: 7D01eMLxfxd+SIdMLcFSge69zfvVoVdd6S4dSriNKx0=
+
+Name: javadoc/org/eclipse/net4j/signal/Signal.html
+SHA-256-Digest: q3rGSz80rqIKQ0W/KWawO9Y4WX4RfD+O7haCGUHn3vE=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/SignalActor.html
+SHA-256-Digest: 69N3y8a6sd6k5/AJi6iBF3pW3AAdq3fDUbUbjefyzHk=
+
+Name: javadoc/search.js
+SHA-256-Digest: xspjNwelIRL1s6Oh8pN9ZjmjAlkhKjAEfRQGy+iAg3o=
+
+Name: javadoc/org/eclipse/spi/net4j/ChannelContainer.html
+SHA-256-Digest: LHqyQiXokt8k3aZD0T62bx3zHUhE2co1/V77a1BHEU4=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBufferProvider.Notification.html
+SHA-256-Digest: /wP20EPpPU5XkbUSekQzRzIBiElXqixHkndI9b/TMtE=
+
+Name: javadoc/org/eclipse/net4j/tcp/ITCPAcceptor.html
+SHA-256-Digest: zXQlXclCFjloEI9Hbsqn5s60MEFQ3yzBMO0ioU4buSc=
+
+Name: javadoc/org/eclipse/net4j/jvm/IJVMAcceptor.html
+SHA-256-Digest: /xeANNb0k8CCIh/CV5/7DHIee0ZaudjZXlJ0al7Hq4I=
+
+Name: javadoc/org/eclipse/net4j/tcp/TCPUtil.html
+SHA-256-Digest: 4M7a0FQ460PQl/TvajQjm0g2yI7iJzvmTlLU6K5yeBM=
+
+Name: javadoc/org/eclipse/net4j/channel/IChannelMultiplexer.html
+SHA-256-Digest: N5JXyZdQGdbrfB2UGwrdIfcFuUJ/zVrm+WMkRnjea70=
+
+Name: javadoc/org/eclipse/net4j/connector/class-use/IServerConnector.htm
+ l
+SHA-256-Digest: 8yIFJNJZbPVUbryw/UM83e0U86OZQDdwx6f0hciTzAA=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/class-use/HeartBeatProt
+ ocol.Server.Factory.html
+SHA-256-Digest: Ym4ntgdYRlSOdf7p1HKrq4xDvHyMJ3yYsbNkHkG5TDI=
+
+Name: javadoc/org/eclipse/net4j/signal/wrapping/class-use/StreamWrapperI
+ njector.html
+SHA-256-Digest: Orm8E2mpxNAjuXCxM39fReQpjCVM3K3Av0mCK7rfUdI=
+
+Name: javadoc/org/eclipse/net4j/connector/IServerConnector.html
+SHA-256-Digest: 1VM2bUtVRgQvR6rhQzDqhVllXnEOUstHGzSXAgYfhI4=
+
+Name: javadoc/org/eclipse/net4j/protocol/IProtocol2.html
+SHA-256-Digest: bKQDQRnRLeUMLcogGXnhc4GWskn3e50vbuxtsY0VfTM=
+
+Name: javadoc/script-dir/jquery-ui.min.js
+SHA-256-Digest: psCQRJnx7+7wVkG9KP18c3heYPac6caZ2vZa+LNyBwM=
+
+Name: images/editor-rst-hover.png
+SHA-256-Digest: GLmuxrwlSDL0KE0QQDk1ollHbixHgUX6grAHyQFbyas=
+
+Name: images/productgroup.gif
+SHA-256-Digest: KDLv+35XOFrEtS9vDZPLlhNderRfCrrk8nF3ucOpwwo=
+
+Name: javadoc/org/eclipse/spi/net4j/class-use/InverseCloseable.html
+SHA-256-Digest: Hbqj5RuQL7n5bKmNPHOLi8O0w6+VeERPBzv31IUpADg=
+
+Name: images/editor-2.png
+SHA-256-Digest: LsAS0nk0PPKVVhkt55nHEtEe7nGN6pQsWsYkZf3vuhA=
+
+Name: about.html
+SHA-256-Digest: ZYczHLHHJbJ2GSLe/MBOpU/zRznwNG9X6G0P5BecAYs=
+
+Name: javadoc/org/eclipse/net4j/tcp/ssl/class-use/SSLUtil.html
+SHA-256-Digest: l02NVIeCmNkW8kEPYTHNUhm+cGpAxAX6258+ZQ8WMrw=
+
+Name: javadoc/org/eclipse/spi/net4j/Channel.html
+SHA-256-Digest: OWlPpKSQfJ04eKDHfYBvIUrXfTpaMMDl7HjuYx9eWKQ=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/HeartBeatProtocol.html
+SHA-256-Digest: ZLZw680WIet11nVjxYQh3y1E17j31NAbWjQBRZ630zY=
+
+Name: META-INF/maven/org.eclipse.emf.cdo/org.eclipse.net4j.doc/pom.prope
+ rties
+SHA-256-Digest: +kKeXzOAe4t8FzRTa3gFyT5jgoEdjJFqyx8N9Xc82zI=
+
+Name: javadoc/constant-values.html
+SHA-256-Digest: WPevAK22/P6oL1tbYQjmBiWnuLWA0Nt90nthztLyyXc=
+
+Name: javadoc/org/eclipse/net4j/protocol/package-summary.html
+SHA-256-Digest: aNFnWh/G/zH8WKlNbSN06IxOa2hkQ5oORK+N0sE97ac=
+
+Name: javadoc/org/eclipse/net4j/tcp/package-summary.html
+SHA-256-Digest: Tl17i+P1+Sj9u9wPDEOjhELelJdA6sdNJiG3ByuHurI=
+
+Name: javadoc/org/eclipse/net4j/tcp/class-use/ITCPActiveSelectorListener
+ .html
+SHA-256-Digest: z+OZVx0tnUJhHJaEE2kAOiiZXZAWmpnoTwyQP+CzERs=
+
+Name: javadoc/org/eclipse/net4j/signal/class-use/Indication.html
+SHA-256-Digest: uVHAFcBaviu42xRRtoyBRRecAEjyY4zcxot7Bh/JXgs=
+
+Name: javadoc/org/eclipse/net4j/buffer/class-use/IBufferProvider.Notific
+ ation.BufferRetainingEvent.html
+SHA-256-Digest: S52Sc+jFRktABIbFR5daOXcabmIEDEa6q3yT0dyYZcQ=
+
+Name: javadoc/org/eclipse/net4j/TransportConfigurator.html
+SHA-256-Digest: xZsu3FdTAiVFkJ4R3BE2z+39BraTDKZyEzMJLt9mia0=
+
+Name: images/callout-1.png
+SHA-256-Digest: 0OgclcWdH4ZLUWc+PbzFfWgJ/Y0HowjIGqO2EHUTgTw=
+
+Name: javadoc/org/eclipse/net4j/buffer/IBuffer.html
+SHA-256-Digest: pJ6I5pKxLEzB2U4Bt6hId4q5Xh5unGOtHuQZ2NLVMuA=
+
+Name: javadoc/org/eclipse/net4j/signal/heartbeat/HeartBeatProtocol.Serve
+ r.TimerInjector.html
+SHA-256-Digest: z97aE1htW08zRr13t1WuHkzCMXJ0bpUNEDhq+k23MCA=
+

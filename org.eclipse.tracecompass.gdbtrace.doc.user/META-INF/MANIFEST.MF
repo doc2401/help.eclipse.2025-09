@@ -1,0 +1,126 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-Vendor: %Bundle-Vendor
+Bundle-Version: 11.1.0.202509031700
+Bundle-Localization: plugin
+Bundle-SymbolicName: org.eclipse.tracecompass.gdbtrace.doc.user;singleto
+ n:=true
+Require-Bundle: org.eclipse.help
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-tracecompas
+ s/org.eclipse.tracecompass;path="doc/org.eclipse.tracecompass.gdbtrace.
+ doc.user";commitId=555354b14a5768b27a30c552fbf1e3ba67a7d6d8
+Bundle-License: Eclipse Public License 2.0
+
+Name: index/segments_1
+SHA-256-Digest: xn44ue0BLzZAPjAzZgufuIjnGf752wDpe50UmXe5l7w=
+
+Name: plugin.xml
+SHA-256-Digest: T6IVQXJxKBO1KkMYCN3zG5UmX4GFwsmOgdV5oBOmJw4=
+
+Name: doc/Importing-Tracepoint-Data.html
+SHA-256-Digest: 7ghzqpck7wcr3+UiOmM9kJBOCUfnWVtufHpT1Qblwuw=
+
+Name: index/indexed_docs
+SHA-256-Digest: srD4hG2etT2KDsRCfmv9Et3pkzR1vS44ek8E9c7Rbj4=
+
+Name: doc/images/home.gif
+SHA-256-Digest: 4cB3uzSzawBtPtcQboiWU16+RMytdhxFuZZGzwENCF8=
+
+Name: doc/Collecting-Tracepoint-Data.html
+SHA-256-Digest: DWyd1rF3JjaraxqLuTRWyZbxgtrXd36/cnLSu01v7Pg=
+
+Name: index/_1_Lucene84_0.pos
+SHA-256-Digest: ZTrfLIn48JMssxi16+Ihf2IWDLwT7WYBVKNoPSkeqx4=
+
+Name: index/_1.si
+SHA-256-Digest: XdOkQ49iapJWlOfE1bAmZOPM/UcdXLfo3A7jlYhjXl4=
+
+Name: index/_1_Lucene84_0.tim
+SHA-256-Digest: BZshtK/wJwE6gZIPRRFW81P3hXU7ZxO4qaCtl57MiSg=
+
+Name: doc/images/gdb_icon16.png
+SHA-256-Digest: T5c7B2Z97Y+3t4GPWKutPe6tb3HRcCkB2ygLpg4DE2k=
+
+Name: doc/User-Guide.html
+SHA-256-Digest: MSTMtI0ZOpgK3nE4VIIh4Qv5DULMCvtdp19i/RQnrHM=
+
+Name: index/_1.nvm
+SHA-256-Digest: rlK2k2rFd5yYytguM8b88SKVL5bXLa5+vjGuJ2cDgJ0=
+
+Name: index/_1_Lucene84_0.tip
+SHA-256-Digest: eiXttio9ry875IR6PsUo24x8Yl8XwhMCis4KgKZ8ocA=
+
+Name: index/_1.fnm
+SHA-256-Digest: YFptaDH9Vfm1Zhi59ztcM52a9doFPQHVIFvqci/w2wA=
+
+Name: META-INF/maven/org.eclipse.tracecompass/org.eclipse.tracecompass.g
+ dbtrace.doc.user/pom.properties
+SHA-256-Digest: jaBZ7U8JY6umF/5tF7sRjyYs+xOrWjHj/GYgS7jZ2mM=
+
+Name: index/_1.fdx
+SHA-256-Digest: 16B97NEj4v/M0GO402OkuB2SOYEJ0uzyxfZDXvxtNdI=
+
+Name: book.css
+SHA-256-Digest: UCuR8Qyhx1o7HqT9o8lvZb2d5k/w0hlkeZGQT0LLn0Y=
+
+Name: plugin.properties
+SHA-256-Digest: mKW8jzkXbMU4pSdX8QV86lH6yCA37aw6PnHmFSgLnEs=
+
+Name: doc/images/next.gif
+SHA-256-Digest: IFqoxpwo9EXNAc2xh0M2KmlZWC1RBMxv8nWCwhMwRtI=
+
+Name: doc/User-Guide-toc.xml
+SHA-256-Digest: X/xWQ6WYBTTXBGk+QEq/21Siva3OFRsQDdTbOsqixUU=
+
+Name: index/_1.fdt
+SHA-256-Digest: S8RHHINEgYpV/FfqPhNcPzjntUXpqtUhjwR9hDBpTNU=
+
+Name: doc/Getting-Started.html
+SHA-256-Digest: OQ7wPqh2vE7IiocjJHES0wmA5rCaNPRcC08lTQc5cMA=
+
+Name: about.html
+SHA-256-Digest: 7mbS+ztMDS7S5/aYvJ7U49bPd/pcr0CtAylhJdsaxfA=
+
+Name: index/write.lock
+SHA-256-Digest: 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+
+Name: doc/User-Guide.mediawiki
+SHA-256-Digest: i7tXYualACOJ2SRiuF5Hekrp8SKLEZg4upeK33bXsf8=
+
+Name: META-INF/maven/org.eclipse.tracecompass/org.eclipse.tracecompass.g
+ dbtrace.doc.user/pom.xml
+SHA-256-Digest: GhXKuTadgf524SKJn0CH/dg/C9Xc2/ElVUyeyTlL4aM=
+
+Name: index/_1_Lucene84_0.doc
+SHA-256-Digest: HnOCretRHoK8ckZMfjCwuanxfgAgDO5UJmJKfQ6rfT4=
+
+Name: doc/images/GDBTracePerspective.png
+SHA-256-Digest: UjPaIio3SH4+9wxAEGyiuP+fFoaaF5NFp3w/oFPx0dk=
+
+Name: doc/References.html
+SHA-256-Digest: CIRc60AdjAjmsmF00QxMCziDvudNIx/k8xPsgnzX06o=
+
+Name: doc/GDB-Trace-Perspective.html
+SHA-256-Digest: Y18rQ9RnVhl9m+0ChpfHMdtV6XVBRjQO4IXRUz1ZrfI=
+
+Name: index/indexed_dependencies
+SHA-256-Digest: q7e8d3kd0hzL/r1AzYxJ9G88O15zFp9501Pve7UyyCs=
+
+Name: index/_1.nvd
+SHA-256-Digest: GT8ynpCng/JpNXCpvw6e7tLf1jPL6MoCBo87tHoqoG4=
+
+Name: index/indexed_contributions
+SHA-256-Digest: ZiNnmCUSbzJrExsCRw2qYxHVfazmcEhvX96O9VvKP1s=
+
+Name: doc/Overview.html
+SHA-256-Digest: XRRO5C7Q4of7GOTvzbOS4P3e55pZFCdjCrGd/0SgN50=
+
+Name: doc/images/prev.gif
+SHA-256-Digest: I4Bs/TypPpF2FValAaI3lNDWuD4KFikkGjdaeiyR4Yc=
+
+Name: doc/Visualizing-Tracepoint-Data.html
+SHA-256-Digest: 9D8IS8EHwZ3+oKhmrNs/k3yOaq2E0pjYgqFLk9ZQ2Bo=
+

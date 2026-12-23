@@ -1,0 +1,4124 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: 7C/5IBIzEgeJDJW+KhJkc8nWNv1vlF4T8uNCppJV8XA=
+SHA-256-Digest-Manifest-Main-Attributes: /QJZ5lgOIzVqZwFcDPPIC1nJxOHHz5C
+ JVYkspLJ5hyw=
+
+Name: whatsNew/images/move-filtersbutton-to-top.png
+SHA-256-Digest: NKhRHGfYxzARAtoBiFrh1xtHRVkZGwZ2mjMk/0Dbxuw=
+
+Name: reference/views/shared/ref-shownull.htm
+SHA-256-Digest: xomf9gpI8icPt/YEhijtkm+4YKBBfj/zM3AVVyQS2ek=
+
+Name: reference/images/quickfix-hover.png
+SHA-256-Digest: kjdHgLkWXyyG8v7dAgxfy87BUdUeY7i4/aI3HNFJUG0=
+
+Name: reference/views/breakpoints/ref-access_contextaction.htm
+SHA-256-Digest: stsLBu0sYfHXbijEUDt0o0kDvz/5rQaKF8WoSsy1E1A=
+
+Name: images/org.eclipse.ui.editors/etool16/prev_nav.svg
+SHA-256-Digest: vIIlHZNoYWO1rfCN2j7LtrHcppeKKbfIz9LXevkms80=
+
+Name: tips/images/quickfix-addcast3.png
+SHA-256-Digest: /Jm7+EbpMepoo7drAbXRGBa8w27xs/9BjatA1nnvAvk=
+
+Name: tips/images/type-indicator.png
+SHA-256-Digest: 25EfUM3kdR0RAERsBOwrG3sjBTVc9HyZvToZPWaKsiE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout5a.png
+SHA-256-Digest: pmyqlMC5pCBImCEv0xToln+E/UOLKDIGLVow2u42LlY=
+
+Name: gettingStarted/images/replace_local_element.png
+SHA-256-Digest: RMgI8c/PgAz4rhNWs9ru4bY5eYlFMEIZnIY7DE95j9Y=
+
+Name: tips/images/compress-packages1.png
+SHA-256-Digest: LostIJoV+VPpMatFvEwF9/ITUiXRealjKMhrWHvPRJs=
+
+Name: tips/images/warn-deprecation-opt.png
+SHA-256-Digest: 7VNMzkrh2hZ/3Ntgutja7+Vv1P0XpJuMDkBDzujd7oY=
+
+Name: images/org.eclipse.jdt.ui/elcl16/public_co.svg
+SHA-256-Digest: OBTw+HAFx7lk6bGRkc9Tu0+CrYs/HxPVfE5ZuavQ4K0=
+
+Name: tasks/tasks-9.htm
+SHA-256-Digest: e1Ktzw2I4wAN+XGg9j/YVJzMHyW6TFES9Dhur8MZMz8=
+
+Name: images/org.eclipse.jdt.ui/etool16/newjprj_wiz.svg
+SHA-256-Digest: I+deXpTfEBstLGpZwLPgDiYIKVfvL37HFzgEsu9pEKA=
+
+Name: images/org.eclipse.jdt.ui/obj16/empty_pack_obj.svg
+SHA-256-Digest: y1l338tjVAnXTLCNN/L4V9R5SdFqAxJv/LO1gtnZa4Q=
+
+Name: images/org.eclipse.debug.ui/elcl16/prop_ps.svg
+SHA-256-Digest: Y28Z3kWTMsa26CtERaoUvsbs6EnDKE1hNv8QERxvrZM=
+
+Name: images/org.eclipse.jdt.ui/obj16/innerclass_private_obj.svg
+SHA-256-Digest: WTA4tVTCqE842A8WNoEiC7BXGvyuvZ265yq9oMMSKNo=
+
+Name: reference/views/shared/ref-viewonly.htm
+SHA-256-Digest: gz+Gq+hknweMmSJ6VkctQ3tJn261KDKdcYhe6qbjv/Q=
+
+Name: gettingStarted/images/view_debugshell_display_done.png
+SHA-256-Digest: jxWuHKyoo6nsPJmqZ/RARai+HXKM3dM4Zph5V0FiSDY=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/variable_hover.png
+SHA-256-Digest: 4nNOUj8zykF/NddcOH8vrL9ZVawLeshgMNaNHAsVWPU=
+
+Name: tips/images/editor-code-hover.png
+SHA-256-Digest: 98XslzRFuBc/2SFsGWh9c3dPS6HLEuQkYepeShrkCfs=
+
+Name: reference/preferences/java/ref-preferences-junit.htm
+SHA-256-Digest: Sz1QyfIpzGDHZLcWnl6rSi2jRjfDJM3PNh3iFatnhJo=
+
+Name: images/org.eclipse.jdt.ui/ovr16/default_co.svg
+SHA-256-Digest: VIY7fKBXF2J2Lw7b6EtQpxJ3jFiJrzHN6c2GUs2XwPQ=
+
+Name: reference/ref-launchconfiguration-commontab.htm
+SHA-256-Digest: OVgsG/fC8r3K1OM9QR20uZVQJ8krRfV5YJs1e0gIKlY=
+
+Name: reference/views/shared/images/ref-changeprimitivevalue.PNG
+SHA-256-Digest: RiEaXWOHkHrJA38y7g0G05tN+I5GWJM1geE+mWxg2t0=
+
+Name: reference/breakpoints/ref-triggerpoint_option.htm
+SHA-256-Digest: dWfo8tHInVH63nnAoKeGDecAMLKF9WUQGQXJJDwgCyE=
+
+Name: reference/views/variables/ref-createwatch.htm
+SHA-256-Digest: q7vMlWDyl2BgQWyjGjlSbgYJLIaqddGWRMaomC+OLp0=
+
+Name: tips/images/code-assist-javadoc2.png
+SHA-256-Digest: +Iy87EcSwsBDgoCAXxiZYDKcVsVrd3tb5kT4ljSTDEY=
+
+Name: tips/images/compare-java.png
+SHA-256-Digest: YFC7azwTPpXYvGZCNPj09tKZmL7o7ucW3BsxD3ivHUQ=
+
+Name: whatsNew/images/sealed-shape.png
+SHA-256-Digest: jktonYALYExj0q9772gLZKjohW6STrSfjMuUI+q4Lss=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout1.htm
+SHA-256-Digest: RCKKEjdUXGc/tk4qLx88gybW3QxlWU6Sk0s1+zZfnU0=
+
+Name: reference/views/console/ref-pin_action.htm
+SHA-256-Digest: WG0No+7VLzPbj9mLGEBKM46jGpeDY5JbJRuBk8S9O0A=
+
+Name: reference/views/debug/ref-filterpackage.htm
+SHA-256-Digest: DwjyqC0IZyGRQFY68Ru6D8WcWLOIIDkN+VAnNFAziws=
+
+Name: images/org.eclipse.jdt.ui/obj16/empty_logical_package_obj.svg
+SHA-256-Digest: D6JayD8d4nEPY8PzdWt6VehN6CUlDwvWiq/Ixzx3E0g=
+
+Name: concepts/concept-access-rules.htm
+SHA-256-Digest: bckQ3294tutIEUuWgNwrT/OVabeKoypp/x4iDHhcvoc=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout63.png
+SHA-256-Digest: 61JhKO90+hI4UB2CN00vriwDjCoXO7RaioTjXJ36NKs=
+
+Name: tips/images/breadcrumb.png
+SHA-256-Digest: EVexlroThLjldyisLQmhEyHfTnagDtjAJSCVYlyi0S0=
+
+Name: images/org.eclipse.jdt.ui/combined/reads_module.svg
+SHA-256-Digest: 3IDv4MG94BZQ6ywMGQgIbOwFzDiQXFRwNn0uZH7V73s=
+
+Name: tips/images/name-conventions.png
+SHA-256-Digest: VGs2SSX/6brHV4477Jvh0m4kiWSPER6XT/fV/JpM8As=
+
+Name: gettingStarted/images/search_next.svg
+SHA-256-Digest: IoBNWFhNihXiSgq1D3DNlqx8nuZ21RTz1z1WnjdwEhg=
+
+Name: gettingStarted/qs-DetectingExistingLayout.htm
+SHA-256-Digest: RSRX++Ens6x9O1jYCWLkXXWNckjxXF7UBaukZwd4JDY=
+
+Name: contexts_JDT_Debugger.xml
+SHA-256-Digest: T/nx5YNSp6x9aLjaGHnA5OvLyVB7/JTmkyg0MhU5XHA=
+
+Name: gettingStarted/images/wiz_import_arch.png
+SHA-256-Digest: KmnYCmfZwHGMqSuzHN/gj1TxT2SgACT+B34cIkuRhpA=
+
+Name: reference/views/breakpoints/ref-expandall_viewaction.htm
+SHA-256-Digest: lTEzsTRj8eK8Xw13Ipw5pO5FISkyFFklyCGgFrg/dmQ=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/autoform_menu.svg
+SHA-256-Digest: CAplUoMTjKTH3umHsmiYyZv1Fm+SXLwFu/veJbXteVo=
+
+Name: images/org.eclipse.jdt.ui/obj16/remove_correction.svg
+SHA-256-Digest: 0fBt9Cx3o4P8YAVKiCzAvvqhRcFwOvZguZkAO4VPukk=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_uncaughtco
+ ntext.PNG
+SHA-256-Digest: 217fStUBh2HztIO+F+bM+loeuasqzWGf+bPDfz/iP10=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/variable-view-columns.png
+SHA-256-Digest: Vh6iCdif0kjYjBitK3OT0D8xDro2EBpUM+hFwvpKhPk=
+
+Name: images/org.eclipse.jdt.ui/obj16/envvar_obj.svg
+SHA-256-Digest: LiTsJnlbZpyL8n6bxwtH79Uo7bLek1VTMQsrMn/NN3A=
+
+Name: tips/images/configure-problem-severity.png
+SHA-256-Digest: 4VkN0ZmI6OPTL4P4ZtEplphnsbwdOCSLbLAcy0lKiaI=
+
+Name: gettingStarted/qs-10.htm
+SHA-256-Digest: aICoJrbGtTwfjksT/SKYTlJmEFB5ItReuYnzZCDm5EI=
+
+Name: gettingStarted/images/search_runTest_dialog.png
+SHA-256-Digest: YhVKFNXzQ6yRm0BIIYEMFUsvzowk1poDWJeUPmzH84I=
+
+Name: reference/breakpoints/images/ref-breakpoint_hitcount.PNG
+SHA-256-Digest: 09JtEF5oheHuouiw/rEY4I9eWLNA3N5eetmLin5UbH0=
+
+Name: reference/views/breakpoints/ref-disable_contextaction.htm
+SHA-256-Digest: Trpncz//1eGXaijXw9yCPACNEdZsHTMm4wS8qPchUrg=
+
+Name: gettingStarted/images/java7/content-assist-diamond-1.png
+SHA-256-Digest: 0UAk1umqqweynm4/cAUXRLLz68Nea3rjBeaqxZPfIds=
+
+Name: reference/menus/run/images/ref-run_history.PNG
+SHA-256-Digest: mFAkhAKf016Jui3iUrobq4+oL7jaZDGIlNi+wEukisE=
+
+Name: gettingStarted/images/quickoutline_menu.png
+SHA-256-Digest: l0NQFaFVzFUOfmWWOLMwf5UhtV9MfUZb75dmJeWahK4=
+
+Name: images/org.eclipse.debug.ui/elcl16/synced.svg
+SHA-256-Digest: RKbHMLAjWq8UCl98O4khC2488nqA8cW8HQiiJARUWUI=
+
+Name: reference/preferences/java/ref-preferences-build-path.htm
+SHA-256-Digest: WXS9SMJsRad0BNTwy49ebqhwtU52RGT9/U278ZC7guA=
+
+Name: images/org.eclipse.jdt.ui/obj16/jdoc_tag_obj.svg
+SHA-256-Digest: nfWEvgF8dRQzUjE5qnLrMbHxrZ+PooNpnWlz3FFTMV8=
+
+Name: images/org.eclipse.jdt.ui/ovr16/focus_ovr.svg
+SHA-256-Digest: 4BWxdxuZVAmrZq7Swa1aD76EhFR8kcHfLXK1e+1xiC0=
+
+Name: reference/views/console/ref-display_action.htm
+SHA-256-Digest: I2NGZCjs0/9+0THwjqGO3ZQn+qipZ0Pv5MWmCOdF4Gk=
+
+Name: gettingStarted/images/wiz_new_class_dialog_superchecked.png
+SHA-256-Digest: PHTLmEnSZTmWG6LKarAVFZmwDnJYg3BkMgHC+vO8xKs=
+
+Name: whatsNew/images/settings_folding.png
+SHA-256-Digest: eq4pF5EGfTEljuH83Woe5QRCmN89fXDQQuhoGEkWzBE=
+
+Name: images/org.eclipse.debug.ui/elcl16/disabled_co.svg
+SHA-256-Digest: KRNlfidAe6m22LSpnE9O+7xaNWj+NvV3nmw/HerwMeE=
+
+Name: reference/views/debug/images/ref-viewmng_menu.PNG
+SHA-256-Digest: P9fKEW3+V1TWpIZevZ8FLrtdLqOfuHYlPcO9t7W64EE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout56.png
+SHA-256-Digest: 1DceaDyYIB2/FK+4EbTSPV6waGs08Kp/VwK9LY86D8w=
+
+Name: reference/preferences/java/debug/ref-execution_environments.htm
+SHA-256-Digest: LPqfWngZp5tcq8cpcPTwf+EPKLpkdPBo1ieVC6P3idY=
+
+Name: images/org.eclipse.jdt.ui/obj16/unknown_obj.svg
+SHA-256-Digest: rI5ifj3N7zPL9WjtPxJ/9QJYVbQvOlcWXyiNhOr56I8=
+
+Name: gettingStarted/images/search_prev.svg
+SHA-256-Digest: asLLlpsWTkuKO3q51xOdrbRp9kh5kLn/hcQTSZV8Kuw=
+
+Name: gettingStarted/qs-7.htm
+SHA-256-Digest: f7SuFkif2gx1mDzDXi15zGtdljy8oI0qFy9HTq2PFo8=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/jsbook_obj.svg
+SHA-256-Digest: Vd7wgYbZ5CnfhYdBuCw/TF2ofSZueKJZrbex+nf/H4w=
+
+Name: reference/ref-dialog-java-element-filters.htm
+SHA-256-Digest: BJlP9wsHnRE3yxCcQ0X1hSEIuZtrHRUNEUSobfvkC/g=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/scrapbook.png
+SHA-256-Digest: 6DRanSxqauyv8RRk/7J6rrm5x2YpG3xpHNi9fm7v+rQ=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout48.png
+SHA-256-Digest: g3qXNgWYgDHHD0F93lYqo2ZYnJgnvMnmsLrjzoapvvo=
+
+Name: tasks/tasks-34.htm
+SHA-256-Digest: dTnLnSGQzleX6dwDH9w2WtfltcKHCtoPnjJgzLY6zxg=
+
+Name: whatsNew/images/string-concat-to-text-block-before.png
+SHA-256-Digest: 6peu2h2NybTdKWWJmwitbkqm6DVYwQ28ibCrZ4i+RbA=
+
+Name: gettingStarted/images/view_variables_logical_structure_action.svg
+SHA-256-Digest: iIUs6o2c6qz0e0iV9YJnZyS652iJsj/VYZb5JN0lgM0=
+
+Name: gettingStarted/images/j2se50/view_search_listInteger_incompatible.
+ png
+SHA-256-Digest: zj9MxdJxRznZ1cmfNjo0heWRfh1tVUuRODW08aFdZhM=
+
+Name: reference/views/debug/ref-layout_breadcrumb.htm
+SHA-256-Digest: B67oi1hNKJL7/KOG7gANBXmd44h4KCp2PIiK8c3tkVI=
+
+Name: reference/views/debug/images/ref-monitors_unsupported.PNG
+SHA-256-Digest: X6a/Uol17y2+JSu5knu42Q6bECZJrevXFcABJ6aCPbA=
+
+Name: gettingStarted/images/java7/remove-safevarargs-1.png
+SHA-256-Digest: S3IQzodoQWQiGsEKANm55vzMDT0eGMWrH9N35jpMvF4=
+
+Name: gettingStarted/qs-Navigate.htm
+SHA-256-Digest: 8x3hxzDbefBRMKjoLvrpyhZXseTqTKZtGBGB/1PK+WY=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_subtype.png
+SHA-256-Digest: 1GGeD548H3OrO5dF2MPIu7Ozz6RBNdrpm64N8g2PpuU=
+
+Name: gettingStarted/images/j2se50/wiz_new_java_project_myproject.png
+SHA-256-Digest: CJKZ3gz/H603HPd4+eJB0ejz9MyHPyv4Vf967hfNDAQ=
+
+Name: images/org.eclipse.jdt.ui/etool16/segment_edit.svg
+SHA-256-Digest: 0j2i4YbUL6a9VwUn9BenST5/HNjt8gNLHiB31oCHR+w=
+
+Name: images/org.eclipse.jdt.ui/ovr16/recursive_co.svg
+SHA-256-Digest: xnhWo/pxkUDnid4dzd2vgTbVODC9T/le4CSMO59xveA=
+
+Name: gettingStarted/images/qs-DetectingExistingLayout4.png
+SHA-256-Digest: dZHrs36jTtdQK+1nlEU5cD9mNEFIwJUP4hwkEqgE4zM=
+
+Name: gettingStarted/images/view_outline_search_references.png
+SHA-256-Digest: vW3vFqV0qGjlGZtV+N4vqXsOYOf+pq1Ix7+F7h90+YE=
+
+Name: tasks/images/task-add_jre_std_vm.PNG
+SHA-256-Digest: 0JDUXml8A5z6pjSJI/oL1u8Jh7np+su0pYxLSeCL+GM=
+
+Name: gettingStarted/images/add_as_source_folder.svg
+SHA-256-Digest: p6giFcOZHhz+a/pSt9Qq895rAJxj4JeIaXJC2V22ot8=
+
+Name: tips/images/code-assist-add-constructor.png
+SHA-256-Digest: L0iLG7RdxB4u71rz3hAL17tN5jkC/IBOd8zxL0N65ng=
+
+Name: reference/views/breakpoints/ref-gotofile_viewaction.htm
+SHA-256-Digest: hNrYHVLJFMSsfkjsWOWCE+UQgWEQgjZl1HCTz/fhvts=
+
+Name: reference/preferences/java/editor/ref-preferences-typing.htm
+SHA-256-Digest: A3CaX7Tp2aNuxzqnPfdc9Oiw+AXog6yspSRTQC13aY8=
+
+Name: tasks/task-add_new_jre.htm
+SHA-256-Digest: Zv/P2j5f3WOFSCfIS+5XkJSGWbRY32mIHmfIEQc90oo=
+
+Name: tips/images/quickfix-addcast2.png
+SHA-256-Digest: X0P7Dj805bOEtI5JRZVXaV17jHUy/vF8oVU2EKgK0bQ=
+
+Name: reference/views/expressions/ref-expressions_view.htm
+SHA-256-Digest: tGRIjNsL3ysVdoOOoGYK6su8A5b7x/EbvNsyOVAVX5w=
+
+Name: tasks/task-catching_exceptions.htm
+SHA-256-Digest: SNQDcP5BGM1vflvqtYpI6WZAM1LPTsycryDfvKF56ZM=
+
+Name: tips/images/localhistory-replace.png
+SHA-256-Digest: IJOPXCcGd5/ffvSsAwxRGdka9l4RzxCsI1ZxmNjuUQg=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/step_into_selection.png
+SHA-256-Digest: aHkjVcwmoTY8kiquVFgyp0dExb3GCVovZyCHsXA1bxg=
+
+Name: tasks/images/task-memory-det-pane.gif
+SHA-256-Digest: Nb5RBaJ+9fNCukAZMR82N5tsaIUUzmCB/UjjfKTuNdI=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/label-object-result.png
+SHA-256-Digest: K37zeJF82ORq8ORSAyKgjHT5h82ovSoNCWxGCnwKlG4=
+
+Name: tasks/images/task-add-exception-breakpoint.PNG
+SHA-256-Digest: NJmvSShuBH70Mbs8y3F+urk6ilBiR6z7w0nCBZt8+qk=
+
+Name: tips/images/packages-hierarchical.png
+SHA-256-Digest: 1eOJiY4KNqRL7Sf9QqCIBrKWW4wN5oqo9qgi0BO9i2I=
+
+Name: images/org.eclipse.jdt.ui/obj16/methpub_obj.svg
+SHA-256-Digest: HZxj6pR02et07koSxWi00L4LmbWUP7xWH79EWFa+6CQ=
+
+Name: reference/views/expressions/ref-convert.htm
+SHA-256-Digest: kkVED8xdXbAIYtZ1/ds9G3zIvoy2MV/+D7hqfIax+BQ=
+
+Name: images/org.eclipse.jdt.ui/combined/focus_module.svg
+SHA-256-Digest: aEl+Nu7KKaiktBecZhETPnDCoPuVCNx0T99Ppjnl1QI=
+
+Name: reference/breakpoints/images/ref-breakpoint_caught.PNG
+SHA-256-Digest: Za4+lvTYzacfFvhZNJflInlf3dVZy/8qUGYm8q+m9Ec=
+
+Name: tasks/images/tasks_200a.png
+SHA-256-Digest: 07r+53ptKKq8gtmhVAJAbV7q5CLg5TN4ZyBgIDBzaOo=
+
+Name: reference/views/ref-view-junit.htm
+SHA-256-Digest: 4U3hCXSE4qwsjISM8/d5ymM1ToqwjPsl+6FJJ//V9Fw=
+
+Name: reference/breakpoints/ref-hitcount_option.htm
+SHA-256-Digest: ttLxXDY4dtnDV/OQrp66uvVPqj0GJFPvVPeZzXVc94g=
+
+Name: tasks/images/tasks-46.png
+SHA-256-Digest: /EjUt7eg/2fAbSA2lS3hQTUk4uaIxtkQo2fThuNxP20=
+
+Name: reference/preferences/java/codestyle/ref-preferences-cleanup.htm
+SHA-256-Digest: cm1uWp3ofiMNQEzUnx8BhXyDidY6qIO7iLEvbWfTMBA=
+
+Name: reference/ref-wizard-java-project.htm
+SHA-256-Digest: ZYTKVNwyOdQeIdRKIvRdwHfBEUjLtt2KEvqJahNPaQc=
+
+Name: tips/images/compress-packages2.png
+SHA-256-Digest: azIgiPdaZyLqLf306Omda606irx19dvWD24ZMyL0pAY=
+
+Name: images/org.eclipse.jdt.ui/obj16/package_obj.svg
+SHA-256-Digest: C0bZlyv4G7HlYwe2SFgAZxjk4H0nzPz77iOLcsuk1jA=
+
+Name: reference/views/breakpoints/ref-exit_contextaction.htm
+SHA-256-Digest: /d45koJiWDhH4vFOlI5RAKIJYpLriMghNClvme2AFzk=
+
+Name: reference/preferences/java/ref-preferences-editor.htm
+SHA-256-Digest: XpHqJPsnneA4b4PG5cPCfRlIyVwsBm9Ip77nTQfjvag=
+
+Name: tasks/tasks-35.htm
+SHA-256-Digest: fQnweVHla2FGPmdTzHBXG0MGOMRGwaHB19T9hsJzaiI=
+
+Name: reference/views/breakpoints/ref-hitcount_contextaction.htm
+SHA-256-Digest: l+EFgAHsE+PyyDOLTC6qY65GoiQ8otkCFlDw5YAlDJ4=
+
+Name: images/org.eclipse.jdt.ui/obj16/quickfix_warning_obj.svg
+SHA-256-Digest: gTDVgmWdsHPp7NUC11bGfBqRP/kFKiaUT4cemerVMXg=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/constant_co.svg
+SHA-256-Digest: A5+DtfP1xHbcYWtKNNSnOz6qOu/s3sORpnHKmb8hl/M=
+
+Name: reference/views/breakpoints/ref-uncaught_contextaction.htm
+SHA-256-Digest: FXEAPw0GAF6k1X5h6pbtVLKPd3Xhex6En5fYhIJq3Z8=
+
+Name: reference/preferences/java/codestyle/ref-preferences-code-template
+ s.htm
+SHA-256-Digest: rHQ1iuba0QICInmYuNvZKitIiMR0MFEkTFGXpCG+AZE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout64.png
+SHA-256-Digest: MF8Rcd/jRt8PymF8bcutW2uKAd+23LhLBv9Gr0fdMq0=
+
+Name: gettingStarted/images/pref_workspace.png
+SHA-256-Digest: QXue0pTh2ZJYw/e5iJDZBnfo2lVXU66l2GH+vCN56mA=
+
+Name: tasks/images/task-add_jre_ee_file.PNG
+SHA-256-Digest: A4XWpJQE//38TJOvey/VnqvdpMsEOzj4Yywbk/H9Bj8=
+
+Name: reference/views/shared/ref-showreferences.htm
+SHA-256-Digest: Lt674oltbQgM0ZYtEtSrFaSXfZAgsWNmH+yowe52sX8=
+
+Name: reference/ref-tostring-templates.htm
+SHA-256-Digest: Mt/idF0jsVZmTAIO1qrnPoYRwt/SJZ0HpLYbP6OgulE=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/activate-debug-view.png
+SHA-256-Digest: 0np68u4IFGlLkcg3IOCEV2LvXNWM5E1oongMPfMG2Qw=
+
+Name: images/org.eclipse.jdt.ui/ovr16/error_co_buildpath.svg
+SHA-256-Digest: MfZL+xLj9Uvc5xsEMXOYFD5qxgESmX7xihA1YKhxTSs=
+
+Name: gettingStarted/images/j2se50/foreach-proposal.png
+SHA-256-Digest: 6/JEnBRiWBPQvnj1a9BZgK4FdV/nnPMHlrXw718bP6U=
+
+Name: reference/ref-export-runnable-jar.htm
+SHA-256-Digest: tEHOkZsXZC8buPSVA8FEXDg+xVsNcp1nScB0aL54+QM=
+
+Name: images/org.eclipse.jdt.ui/obj16/module_attrib.svg
+SHA-256-Digest: fIFrIQWbFs6/PFq1frL0FNt7tR8iO9OhIp2LkfpBweM=
+
+Name: images/org.eclipse.debug.ui/elcl16/det_pane_under.svg
+SHA-256-Digest: 8aC5fAGKbpSKvlNvZSqIPrkzlBiJqzUbOoqsf3hrcs0=
+
+Name: images/org.eclipse.jdt.junit/elcl16/history_list.svg
+SHA-256-Digest: v0GYIrgDC1jTIRs67TqFLoCOIHtOKvfNeZv4li763dc=
+
+Name: concepts/concept-java-perspective.htm
+SHA-256-Digest: nDsrWLZ37mVkxlEyriU+97aow7lbuu3vmbXw5CLvv+g=
+
+Name: reference/views/shared/ref-showtypenames.htm
+SHA-256-Digest: zrALp4kqSvBxRSmkxHvNcnHEbpFNh2MUaikmcaKhC0g=
+
+Name: gettingStarted/images/java7/add-exceptions-to-existin-catch-clause
+ .png
+SHA-256-Digest: xi+8ui0oWZYYI3fYFPo1tOD2FIyjqdJolH5/dGfeLYE=
+
+Name: reference/ref-refactoring-extract-method.htm
+SHA-256-Digest: XHBvHchI3T4i1syXPTtabltMq5OriJ0+eMqpbYNsR38=
+
+Name: reference/ref-wizard-annotation.htm
+SHA-256-Digest: 77NviESh3wape24x+D9o2PR0LwKPgoAmJ7FXVyUbz6o=
+
+Name: tasks/images/tasks-exception-filtering-add.PNG
+SHA-256-Digest: VYR1liBGZJQ4OVzCCnEsBT7TFMs76oQUzODnhk1eWPc=
+
+Name: gettingStarted/images/editor_vectortest_outline_main.png
+SHA-256-Digest: DzuoVH0lgRq8jdH9g6XrQTfdOPnPGfKSofbGUqXUCN4=
+
+Name: images/org.eclipse.debug.ui/obj16/brkpd_obj.svg
+SHA-256-Digest: DsvE/URrblqwgfJzoT/Oam4/B6LK1XDZ4OrEzGxL8Jk=
+
+Name: reference/views/display/images/ref-debug_shell_view.PNG
+SHA-256-Digest: vRa91bRtRcuxpqSd+b/Zu4c8nQCS8bjISb6rCIkNBKc=
+
+Name: images/org.eclipse.jdt.ui/elcl16/sync_broken.svg
+SHA-256-Digest: ayzWDhSEjx+fgQUey9t0IwJo2CdgumFRkLNnQR31xVc=
+
+Name: images/org.eclipse.ui.console/elcl16/console_view.svg
+SHA-256-Digest: AtompF0b3/KczjlxL4L1QmW/pUDN5INTnzhKITYE7dY=
+
+Name: reference/views/breakpoints/ref-linkwith_viewaction.htm
+SHA-256-Digest: HV/p56Nh4FoNG3VNAjeWHYIR0QhbCcLwAHDUhTIjcVo=
+
+Name: gettingStarted/images/editor_vectortest_toarray_template.png
+SHA-256-Digest: ciF3mItr0f1gx4P7fMgQcv7EBjCGXq4YxmtItUI4GPY=
+
+Name: reference/views/shared/ref-inspectvariable.htm
+SHA-256-Digest: eRL66Apdwyf8cbz4Ir3maLS7aYer6kbZ1G1CuwogAx8=
+
+Name: images/org.eclipse.jdt.ui/elcl16/fields_co.svg
+SHA-256-Digest: iagOsRS9/rLNGByw6fruuVZNIpR7grSInyZ0DNYdlkY=
+
+Name: reference/propertypages/images/rundebug-proppage.PNG
+SHA-256-Digest: EFHMiAHwD7+IAB6DKFcNtZyrdbBk7tSHk0YdNfWIgLQ=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout47.png
+SHA-256-Digest: R7GiDFGhN5nvQ1bmZ4H1cb7igTW8eZ+2Wwz0xAnVy9U=
+
+Name: reference/ref-actions-toolbar.htm
+SHA-256-Digest: Mu1sMKoVtRdUf1aNvqQrWU3a2MZQeDp03XSP4NIPKKY=
+
+Name: images/org.eclipse.jdt.ui/elcl16/impl_co.svg
+SHA-256-Digest: DFpa6Iy4ypEVGVXC6UV83nuM41EMxU0eFXrFWQ1+wiA=
+
+Name: images/org.eclipse.jdt.ui/ovr16/annotation_tsk.svg
+SHA-256-Digest: aJPQ+asqEdQpWgCm+AMfXRr0iU0G/lgoBkWif0SGTKU=
+
+Name: tasks/task-using_batch_compiler.htm
+SHA-256-Digest: cMENj8Er+402fe4LgtTu3YHErdUmqG3l1p28VrFKSMw=
+
+Name: gettingStarted/qs-Browsing.htm
+SHA-256-Digest: xpdJDaJHqgtuNJtPcAZs+I8FQ2YxgwUHgbOPjRjuApI=
+
+Name: images/org.eclipse.debug.ui/elcl16/runtoline_co.svg
+SHA-256-Digest: Y3ykqr1F7RHfhyW+er73BNWYI8fAH5tr4BivZAenUYw=
+
+Name: images/org.eclipse.jdt.ui/obj16/add_correction.svg
+SHA-256-Digest: 9t4D67xjo34WHkfJohfoIOOWST3vtbEqag9Vr18MYJU=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/assign_value.png
+SHA-256-Digest: /F5bXZqi/zmeCrDldfUiKTExNqyC7h9Ui4XpTgf0kBg=
+
+Name: gettingStarted/qs-11.htm
+SHA-256-Digest: /cMNHW6Y54V3Njjmqyx/Vyo6aJVQ3PKI7EQX3M+Bgbw=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/jsbook_run_obj.svg
+SHA-256-Digest: Z/bxtV9da57NujwzyZ0rFduylytQ2Nr98FAaoZjJ4zQ=
+
+Name: reference/views/breakpoints/ref-showsupported_viewaction.htm
+SHA-256-Digest: 7CVwUH9gXCT4KrHdM6iKyIsnXVxh8GSaMivTa2tCjwY=
+
+Name: images/org.eclipse.jdt.ui/ovr16/native_co.svg
+SHA-256-Digest: ci5UKjfAkGdYhKKhaT/ZtM2qyCAoSzLYOoCbH2B7IXc=
+
+Name: gettingStarted/images/qs-DetectingExistingLayout3.png
+SHA-256-Digest: fYpLxOzweqJ5nLHhStLQlfGmLNwNAhDlEME15wUjQHw=
+
+Name: images/org.eclipse.jdt.ui/obj16/output_folder_attrib.svg
+SHA-256-Digest: m4FsVOkHCEaclRk+raN7Dy3yf1JLQ+oT1p7kbOh0ne8=
+
+Name: reference/images/formatter-condense-multi-lines-comments.png
+SHA-256-Digest: B6u/DaNs2VgUntFONJuRvwAVShsmX0xMd3Yq0zkfXqg=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/debug_exc.svg
+SHA-256-Digest: MDQNIYyMlKGlP5xsXQrxhX0HlsxyVRkjDrXSo/yg3zg=
+
+Name: tips/images/type-access-rules.png
+SHA-256-Digest: WyB/pd/VZjjMLHGC3ggudy/3fEzTGmO5NEgpSZ2qQlk=
+
+Name: gettingStarted/images/editor_mytestcase_getters.png
+SHA-256-Digest: TXQeIR5qsc/bqk/Fn2CtvWYLeORnN9Ip8Cj+gYtX77Q=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/uncaught_ovr.svg
+SHA-256-Digest: fOoo5XPGqs87MsmmYVMq6lVLK7Rk3pEbmCp1OLOt1D0=
+
+Name: tasks/task-create_scrapbook_page.htm
+SHA-256-Digest: kkqs0DxEWkzkR5VOfzKmzXjpY3Tn243o33hcZ2S4XXc=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout10.png
+SHA-256-Digest: JnI/cgK/n0CGmu32qQnUY5GMw3S9tvDUth2r98IShXg=
+
+Name: gettingStarted/qs-6.htm
+SHA-256-Digest: RqERQgE6PYf+vny8ma+sYRtYda7b4GaI6Eez3aQhYcw=
+
+Name: images/org.eclipse.jdt.junit/prgss/ss4.svg
+SHA-256-Digest: Ik7RbfM09ltWQ+cpq56Ur0/ftK7pPWWlaRe6GtJPnvA=
+
+Name: reference/ref-apt-automaticProcessorOptions.htm
+SHA-256-Digest: 7KdmT63t95+9ouR3WN6TDEZUprj154ywbq67GCphQWo=
+
+Name: gettingStarted/images/editor_vectortest_inspect.png
+SHA-256-Digest: aw+41MGHl4hpzQ7YO1SziUFNkq2WiuaKc6aPS/GQfQk=
+
+Name: images/org.eclipse.jdt.ui/elcl16/ch_callers.svg
+SHA-256-Digest: EIuIVtddsy+n/H/h44dAc7nw+G5JcYI+womHVpfqgh4=
+
+Name: reference/views/shared/ref-detailpane.htm
+SHA-256-Digest: gs0kiasOyCKmZlIAEXRyZilpEGKSTAydfI0sE/asLBw=
+
+Name: tips/images/annotate-map-return.png
+SHA-256-Digest: kr7ltYCw4SqUyfhp9qZnRmI1imtSE/9gSYtnoFYmu/w=
+
+Name: gettingStarted/images/java7/remove-safevarargs-2.png
+SHA-256-Digest: Y3n5NecO4a09qKxwOy7kSy5StjCwtGcs4MsSzbegGaI=
+
+Name: whatsNew/images/ifelseboolean-before.png
+SHA-256-Digest: rXpcP06xri/+BPSDEvxCpFRA0mtk2fBh9KOOPb5Knd0=
+
+Name: images/org.eclipse.jdt.ui/ovr16/final_co.svg
+SHA-256-Digest: 5okHtaO7WBb8L6KBQ/9r3h2mKKDSbGU+wN9MvI0ItSo=
+
+Name: tips/images/compare-properties.png
+SHA-256-Digest: tIp3vtsfvyz+ee/4L4ZXggPk0a6GQLC9ZtotJrHXDWo=
+
+Name: gettingStarted/images/editor_vectortest_quickoutline.png
+SHA-256-Digest: gumZ2+wqkjP3ii5XmNaKV7QCFs8pNaM8GBWEB9sTffQ=
+
+Name: images/org.eclipse.jdt.ui/combined/patch_project.svg
+SHA-256-Digest: aSDAPxY0BbDhNxt2oymMvJtG7ou1M/+R8YDXb1ALDeI=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_caughtcont
+ ext.PNG
+SHA-256-Digest: PIvCYNTq14bdESmG375LaAnk29Tx/lSSWWWBEFc22CE=
+
+Name: concepts/concept-java-views.htm
+SHA-256-Digest: PaCtR0tCIgJevrPIH6DqL6FacB91H0z9ecfUw0ClCII=
+
+Name: reference/views/debug/ref-showthreadgroups.htm
+SHA-256-Digest: bOVnWakhHiuN6Xs/P7cgwSHkAXa5oTphIO/tlus72UY=
+
+Name: tasks/task-display_evaluation_result.htm
+SHA-256-Digest: ZsdUKLYbSlAsJ57Cs2K5LZ3xASNAz4jlFd+auNGrOT8=
+
+Name: tasks/tasks-36.htm
+SHA-256-Digest: M7ied8bEwAm+G9T5VlRxBZ7OUWX81NgMmpVYTGxLFno=
+
+Name: gettingStarted/images/view_debugshell_display.png
+SHA-256-Digest: 0x2wJlBU1bqkcaPdagxLpYx4lJf+S/7+QXJNMArg//0=
+
+Name: images/org.eclipse.jdt.ui/obj16/jar_lsrc_obj.svg
+SHA-256-Digest: UnLaY+uAlAMMbhTUezLFbJGHrakBcLVvIRhKsC5sZUQ=
+
+Name: tips/images/quickfix-addcast1.png
+SHA-256-Digest: 827uLYchwLCsMpjITPcZDeF1tt1/3gtMOssyZ+y1lS4=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/change.svg
+SHA-256-Digest: +1VQjOsD/518teXOtIOsv0JMuhX1LbTZpvqJs+J4RHc=
+
+Name: tasks/task-launching_java_program.htm
+SHA-256-Digest: 6DCkFxVWZPxN9nXAfTZQlCHv4OH03d5UcVh9G45K+Yg=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_defaultwor
+ kingset_dialog.PNG
+SHA-256-Digest: 0SYSel9l5UKtka+/KcbZCGM2nMrAMMiwJWKh7UVZQ1o=
+
+Name: tips/images/type-hierarchy-structured-view.png
+SHA-256-Digest: 3CUrfj66Kl2SOMt0HGvnAjhTCsgCato9unsc0YeVUtI=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/read_obj.svg
+SHA-256-Digest: WiT5YnNGBqQw8tQvzQWH6C8sWbQFPqk3yZlMHOW5rq0=
+
+Name: reference/views/expressions/images/ref-addwatchexpression_dialog.P
+ NG
+SHA-256-Digest: NTuOpfUdGOSfy2LTW6CuhqtjiGKi0s2jCN4mHThIFV8=
+
+Name: reference/views/shared/ref-display.htm
+SHA-256-Digest: h3c+vlCFA/CRPgyWpJIe5nqCt1U23Kd5zQyymOlUyK4=
+
+Name: images/org.eclipse.jdt.ui/elcl16/gointo_toplevel_type.svg
+SHA-256-Digest: T/uC1dylQgv/To7E5D6KGz7MRLOqTHnnClfmivLoY3A=
+
+Name: tips/images/todo-example.png
+SHA-256-Digest: GShkPt13aCrqdUHqKAGZ/cBUIO/yGUNAY81+gdhMocA=
+
+Name: reference/views/debug/ref-breadcrumb.htm
+SHA-256-Digest: x0myNsGgFxww5czaaiiGQ0I//JxAeCEphpW7RAdrhes=
+
+Name: reference/ref-menu-project.htm
+SHA-256-Digest: LPps0+RfbkAtQp6Se+3oGFCkttQ5DZJuwliLTr+Uq90=
+
+Name: images/org.eclipse.debug.ui/ovr16/skip_breakpoint_ov.svg
+SHA-256-Digest: WvRkXRei7rCd1zex2CsYioRMRew6Yg2TQqqzhyO5v0s=
+
+Name: concepts/concept-java-editor.htm
+SHA-256-Digest: wDlE7jeg98ZklrSbf/vYGhEVNFU9dgNLhXtSn4WIQ4I=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout57.png
+SHA-256-Digest: xoi6SzW+Y1S5bbtvLKDyE2ri2O/+jIY0e/bt0Zw/sfM=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/thread_obj.svg
+SHA-256-Digest: JxjInIm7zcEZVQTDjkTxnwfG2tza3HLKS1MRLJsyN94=
+
+Name: images/org.eclipse.jdt.ui/ovr16/interface_tsk.svg
+SHA-256-Digest: cZl2TgsIuhPsHOUcwNmbnCkkCt2M/dmogHroNffTITM=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout3.htm
+SHA-256-Digest: TXk+32LiQUak94uoAg1E+AaQrjr2Q4eo5FzOmMp3AN8=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/insp_sbook.svg
+SHA-256-Digest: pC9gl200uUlItz37bJ7jIsOhrfVUx3ft2D71IGN0Eug=
+
+Name: reference/views/breakpoints/ref-properties_contextaction.htm
+SHA-256-Digest: 0D71rm9gOEVMHjjr9xJe9BpsltmSdHQksdqZblzYRe8=
+
+Name: images/org.eclipse.jdt.ui/obj16/searchm_obj.svg
+SHA-256-Digest: e6ChOpQlXkaeYsFPLLcosXwN0FvFAZ1oRndSK7MGvbo=
+
+Name: gettingStarted/images/view_outline_vectortest_filtered.png
+SHA-256-Digest: 1TaDNihjcPbKHTn76rqCg9bCT9oNpZOUWigHC5cVIok=
+
+Name: images/org.eclipse.debug.ui/elcl16/enabled_co.svg
+SHA-256-Digest: B7Ji93GTyIIvEM23F7xXHmcercIK+5EGLEXajimp+lE=
+
+Name: reference/views/variables/images/ref-variables_view.PNG
+SHA-256-Digest: 3DFdUtRkiZ1yOI4gwQdPGQ5jcc1ViWAKApgl2utFZAc=
+
+Name: reference/views/console/images/ref-format_context.PNG
+SHA-256-Digest: A5QexwYItcaOCdTD1WuSbbN2jt7WGQfdRQLMHETgvIA=
+
+Name: tasks/task-memory-inspect.htm
+SHA-256-Digest: F4B8bXOoPRWwOH4KG1CvHgentJf2hvLfXWwjnIgm8b0=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout11.png
+SHA-256-Digest: dL0KKk7QjSdzakfa1W1EAUuheM9ai6d+svQWU/wBfag=
+
+Name: reference/preferences/run-debug/ref-launching.htm
+SHA-256-Digest: UNpd+lkWTdyr//kxJlTR4ZLyErr5JDv95Yup8+XHml0=
+
+Name: tips/images/java9-create-module.png
+SHA-256-Digest: 4/V1j1fY8P2tqA4wwiHWjrEbyzlfl17oZpf5QGbyank=
+
+Name: reference/views/expressions/images/ref-expressions_view.PNG
+SHA-256-Digest: 974WsjiVpzqPbFYtiAIIIBPfhKfbJRPBBiXd/XWatTY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout62.png
+SHA-256-Digest: Lg6gOn10KTLtIQE3+pvSRZ0Sz4LBUf7IBYgP05PGl1g=
+
+Name: reference/breakpoints/images/ref-watchpoint_access_option.PNG
+SHA-256-Digest: Oi6rtlt5X2T04gEZPrOhdYZfe1VpFvwS6vCj1z27/28=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/threadgroup_obj.svg
+SHA-256-Digest: d2bpohraAK7U6Gl4XJbflSjYvItOoxl8mU7PL7jWxQA=
+
+Name: reference/preferences/java/editor/ref-preferences-content-assist-a
+ dvanced.htm
+SHA-256-Digest: Jce08kreM/rwlgqHM87CWE+aoksiB+CjN9rbBQenuEc=
+
+Name: tasks/task-memory-change.htm
+SHA-256-Digest: jHnsJWKQFjE+/LsHylpxO+GfIFL3c3JbohvV4AUKWbc=
+
+Name: gettingStarted/images/view_package_explorer_junit_exp.png
+SHA-256-Digest: sXGwjVLRxkjyZkibERC6sMP/JWWhN9hMiWtnNGNUZ64=
+
+Name: reference/menus/run/ref-step_into_selection.htm
+SHA-256-Digest: V5ZVZM8Aos0RpzQkW0ahA8LrnCAJYJLom/rNGRcwgRs=
+
+Name: topics_Tips.xml
+SHA-256-Digest: bKCx0MMCwk9gWLttdeeNr/STNmB52VsfP+0yr7lOkAk=
+
+Name: images/org.eclipse.debug.ui/ovr16/error.svg
+SHA-256-Digest: iNKe7WzAal9smNF6qeapXr8GkyU01I9Ba1gqC4mbKqk=
+
+Name: images/org.eclipse.debug.ui/elcl16/export_brkpts.svg
+SHA-256-Digest: a1IMVd+UcliX0v4dZvWd1u/K4yJZglStQRFPilc4tzs=
+
+Name: images/org.eclipse.jdt.ui/elcl16/backward_nav.svg
+SHA-256-Digest: TAVKykmFjcj9HH0o1YJNB7HNaZK8FUxIgrleCuV01bc=
+
+Name: reference/ref-wizard-enum.htm
+SHA-256-Digest: bDN8VdiT5KBoRIoRcSdYMki0VhjNBXOj3I1EyGe8rMc=
+
+Name: images/org.eclipse.jdt.ui/obj16/jexception_obj.svg
+SHA-256-Digest: VLaezTRue83wdw2QFW9YKeJDiG5W7liagR16kRjYo88=
+
+Name: images/org.eclipse.debug.ui/obj16/inst_ptr_top.svg
+SHA-256-Digest: 0kAkgZmTQ8jBDw67/2zD7Pyzz7yckqOu6Z9Y9Ig54FY=
+
+Name: tasks/images/task-null-annotations-qf-simple.png
+SHA-256-Digest: N5Fn+ROdK02k36eugxxcshsZZRoBRmeTZ/n61gFn0n0=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout29.png
+SHA-256-Digest: iPo+dBxZzh9OCh5zfsM/o2vXxJeWt+GOg2LTLTLaazQ=
+
+Name: images/org.eclipse.jdt.ui/elcl16/history_list.svg
+SHA-256-Digest: mOvboRYv2P2YpN0Jd0b/Ms9UHch76NvO4aBx3V13wPc=
+
+Name: whatsNew/images/pattern-instanceof-before.png
+SHA-256-Digest: cN/F0dj0Yl3rQC4K/XfVZfXhBU6J4rh6YEl8RPA+TRA=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/breakpoint_menu.png
+SHA-256-Digest: H9i+WxJjh44+Q+A3e/EexHxhX9MShGLeyTmkg+rvdG0=
+
+Name: tips/images/rename-options.png
+SHA-256-Digest: 3l8IIgyxcsona1C6Qunf/cjrUUOZwM4CNxi1E3pZy9s=
+
+Name: images/org.eclipse.jdt.ui/obj16/source_attach_attrib.svg
+SHA-256-Digest: WJeOz+UDS0sU52rQM8Oo2XoxT48HlIlANIwK0bB5IP4=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/contentionformonitor_ovr.svg
+SHA-256-Digest: S5UzTKnzUwwIUMvRPJ0IA0i3SMFbXbjyRc9LoO6LNRg=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_delete_import.svg
+SHA-256-Digest: vvXGeo2pXJhIrBTROPF8RmoBxiz0xOQd/zWOTRYdvOs=
+
+Name: tips/images/search-returntype.png
+SHA-256-Digest: 59DZldxolRo8oitbTEX135VS8B0vtIYNn8nDBV3G7Cc=
+
+Name: reference/views/breakpoints/ref-removeall_viewaction.htm
+SHA-256-Digest: SIjN+5jRrwnEDXOTRTPDrcJTAT4ENIz2lc9AwoxfmWs=
+
+Name: reference/menus/run/ref-run_to_line.htm
+SHA-256-Digest: Wufi1y7T082FnOd7FXVRQGFhuH0k3sVcJVnh4l+vV/0=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/insp_sbook.svg
+SHA-256-Digest: QXBiT82/nUX6hokU6yagEB/sLCYedLgItFnMqO3QDxI=
+
+Name: images/org.eclipse.jdt.ui/obj16/innerclass_protected_obj.svg
+SHA-256-Digest: c9IgBC5d6cnaamV4f0+cv7BB1sl02x8xiALontssLDI=
+
+Name: images/org.eclipse.jdt.ui/obj16/implm_co.svg
+SHA-256-Digest: Uxo8VqcCJfeH8yZq203t+omlcFJXZ/EaQ95p+hy8XR4=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/label-object-menu.png
+SHA-256-Digest: ymdazqepuZE45mUtdS4PoORPvRYDAwibH4CGd26e/Bw=
+
+Name: whatsNew/images/unnamed-quickfix-after.png
+SHA-256-Digest: bvhEp44Ye+D9KPrbQRHfFEv1U9gpjskLIQeyzAmUypk=
+
+Name: gettingStarted/images/qs-OrganizeSources5.png
+SHA-256-Digest: 7B3xQi2kCsst0mTPIjGYFM6+WRbcsM4zAJeGN1fU48M=
+
+Name: reference/views/console/images/ref-openlink_context.PNG
+SHA-256-Digest: hwtn4hKXHgqZB80qT+VBL5alNDu4XSzZRX+nBjNhHHg=
+
+Name: reference/preferences/java/ref-preferences-installed-jres.htm
+SHA-256-Digest: JRvKlMuxQCa/vMrFvpr/nR7BNbDLvfORPYDdQLFbJl0=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/fatalerror_obj.svg
+SHA-256-Digest: qRwIE3sm7FQ4apVc4TCsNhd33YpgQpXfszKe6crNaFc=
+
+Name: gettingStarted/images/view_package_explorer_vectortest_error.png
+SHA-256-Digest: uxgyPSll3BOv/xyfFPf9a8Ijo+e+QbJHdbpUA145oX8=
+
+Name: gettingStarted/images/java7/surround-with-try-multicatch.png
+SHA-256-Digest: C8+0geAnobUb+JGzjdHw73FqWKw2IZV/9UKKAxkk7vk=
+
+Name: reference/views/expressions/ref-inspect.htm
+SHA-256-Digest: Z2NMXw+Nn5BV/43d0eQbWELXY3S0U0slX2EwfYnPAgU=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout54.png
+SHA-256-Digest: nO5QzX56YficsmndyHwY4eFphvmPuB43HiER5fPBSeo=
+
+Name: reference/menus/run/ref-open_debug_dialog.htm
+SHA-256-Digest: j5/m+vWFLbZCEQ2XYGtMzL1Xjyq86ABoey3gojRLFuA=
+
+Name: gettingStarted/qs-with-java-releases.htm
+SHA-256-Digest: +LI7ljlYTq6MVK2qQq0hRBkzczxVaNfAm1l9Cuczhso=
+
+Name: tips/images/camel-case-nav-1.png
+SHA-256-Digest: QpCU47TaDysfDtsOYsR882wUxKh9sXcu9CWhwPquQ5U=
+
+Name: gettingStarted/images/j2se50/inferred-generic.png
+SHA-256-Digest: +qSg/sFGbfnYOtwue1SkOTjbV+mjau4Vop/Wg0Lad5o=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_runtest_locked.p
+ ng
+SHA-256-Digest: xpzZBtSaOjW8npjFAcnrnxHKZrbYLb03pjn6XGKeZ98=
+
+Name: tips/images/redundant-null-check.png
+SHA-256-Digest: R7MNFmnBRvW9K1qiNP57mvvpXUunOWft/UIfy4jOA40=
+
+Name: gettingStarted/images/wiz_new_scrap.png
+SHA-256-Digest: 2Q9dycNTCLTIScQEK97pnvCIvuLdpjp1vxZHZRry+hc=
+
+Name: reference/views/console/images/ref-prefs_context.PNG
+SHA-256-Digest: jkMaPZCwKiaRLI1NKRWeDYmx6ly9swRAk/gDx0yq60s=
+
+Name: gettingStarted/images/view_variables_logical_structures.png
+SHA-256-Digest: d+yJZTzr6yrrUnI3LSQyJ1BaG2N9/Tk0e/+nf+LH4Yw=
+
+Name: images/org.eclipse.jdt.ui/elcl16/pin_view.svg
+SHA-256-Digest: ncCZSoYBchTosgttTePFp2Qdo1TkeP4QSSUcPWV2B1A=
+
+Name: images/org.eclipse.jdt.ui/obj16/library_obj.svg
+SHA-256-Digest: 2TLtMNipXyQIZSZOm9t0APUcwZYxMC1W5gX22qItgVM=
+
+Name: images/org.eclipse.debug.ui/elcl16/tnames_co.svg
+SHA-256-Digest: RReV/Hx6Uz7QaEUM27Wl+QOegeJ5vaPSAvSoSICK0xs=
+
+Name: images/org.eclipse.debug.ui/etool16/term_restart.svg
+SHA-256-Digest: DQBIMM4o/IaRWRfjQSk33BRUIkvD6TvKdpjdxAdtn+E=
+
+Name: images/org.eclipse.jdt.ui/obj16/packagefolder_obj.svg
+SHA-256-Digest: xhxCSYGOdK3ruxpv+x5dhWphcIXlEuFq+FRMnNPHkVA=
+
+Name: images/org.eclipse.jdt.ui/elcl16/refresh_nav.svg
+SHA-256-Digest: lAgwJUxsk11c+uaHC9MkZ6ClnEWMVrxfU7pl2DoahNk=
+
+Name: images/org.eclipse.debug.ui/obj16/stckframe_obj.svg
+SHA-256-Digest: oZtdO6CFcfUkLGtik68nrVqRKvAWWoNW/T0tFrUqec8=
+
+Name: reference/ref-jdt-glossary.htm
+SHA-256-Digest: YR9fQDNpEfJJh/LzxcxjBx66P9c2s1+E6KGC3GlsoE8=
+
+Name: reference/views/debug/ref-disconnect.htm
+SHA-256-Digest: yCJnEm6mGgItwNDM9yOV+TZtkqFrkfGtQdKD8Pmlxdk=
+
+Name: tips/images/package-explorer.png
+SHA-256-Digest: u0nSn/F6dfpcHXrcS9jYkPII08o1P3sp9tnzqtIEoSk=
+
+Name: reference/breakpoints/ref-entry_option.htm
+SHA-256-Digest: YaTRTTuOSrhvrEI8p1az4u3CyXUTtXphD9/tAAkqEZ4=
+
+Name: reference/views/shared/ref-inspect.htm
+SHA-256-Digest: h2wbwXvZx7vR2OX114+ADaF39V0JzMChUinKb1btaZQ=
+
+Name: reference/menus/run/ref-open_run_dialog.htm
+SHA-256-Digest: jSdS7VWJ202r+tZemmwpO3szV3okmo0IcZroOezvVrA=
+
+Name: images/org.eclipse.debug.ui/elcl16/disconnect_co.svg
+SHA-256-Digest: 6jTnjIaTnV3qUaT7hs/b7Nx3Sdcj8HoxhgsAqYp7BLE=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout2.htm
+SHA-256-Digest: HKVCJQxxS4irQGvI7qF3GMiZtaPHdnNpXjVkR2TEopM=
+
+Name: tasks/task-using_null_annotations.htm
+SHA-256-Digest: 9hQjXyUVecMkIL7/J/+LBt/C08RgaKtC5MxMGk/Dq6k=
+
+Name: reference/views/ref-view-package-explorer.htm
+SHA-256-Digest: yeCnlm0N82i1SMeIuEQmFPQIOPbGImJw3+sJ6lZNfSM=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout5b.png
+SHA-256-Digest: G9sh5tUHf6amb7EKN08QP+Ec/qPTTxg4d3nDXkiIWCw=
+
+Name: reference/views/expressions/images/ref-disable.PNG
+SHA-256-Digest: HIdkaF+nN2GUL1AGpbv52TGz8AE8ExhIKjgoDGZsrSA=
+
+Name: tasks/task-apply_hit_count.htm
+SHA-256-Digest: kjSPZiZGPQ7u/f0fKzJ8vgQByAz07kdiDu2avUCCf14=
+
+Name: gettingStarted/images/java7/insert-inferred-type-arguments.png
+SHA-256-Digest: XUN5xY4lR784dXGFOYlN3ISNO3qh7od6CqWl3zgPWn0=
+
+Name: tasks/task-using_null_type_annotations.htm
+SHA-256-Digest: YofiXn0ssLCxg96rolZ0uyt7rPojFMQSRlOByK/dpTs=
+
+Name: tasks/tasks-37.htm
+SHA-256-Digest: 9DLxjCLuwOY0sFJiFgo9aiqevl8BNH0KQVtGY63lu1Q=
+
+Name: images/org.eclipse.jdt.ui/obj16/methdef_obj.svg
+SHA-256-Digest: JEbRiDkq9tgwBHlrGaKN/ehBZTtHBGt9Ggiz/ddh6uA=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_properties
+ _dialog.PNG
+SHA-256-Digest: 4NdNJ6d0MflD8jfrGwmZgfeKv+McDxXnft8CjMgu6WU=
+
+Name: reference/views/expressions/ref-remove.htm
+SHA-256-Digest: Aj1B8IAAen+DlW90wDCeps+heBDsb9wo2GuOjP/08Eo=
+
+Name: tasks/task-preparing_to_debug.htm
+SHA-256-Digest: JPvP/9n8X/vU5PViAPVAedhuPy1R41xaCr9qpalEuNY=
+
+Name: images/org.eclipse.debug.ui/elcl16/stepreturn_co.svg
+SHA-256-Digest: TSMlETRfrwckRCDwSmPLQsiZAcBbNK3+LVTLnhetU5Y=
+
+Name: reference/views/debug/ref-layout_breadcrumb_auto_expand.htm
+SHA-256-Digest: ZhYHbi+43M60sAVDe5WO7ozKeetZuSw7ek0X4Kw/IBQ=
+
+Name: reference/preferences/java/debug/ref-installed_jres.htm
+SHA-256-Digest: R+22SDYhqR/YFVP4fYNNchmeoHzjjB/fgAd/MJYmS7Q=
+
+Name: images/org.eclipse.jdt.ui/obj16/jcu_obj.svg
+SHA-256-Digest: f+BiUYZcUYVONvwcM0hu8aGxigQ939tw9tiBtEqoLzE=
+
+Name: tips/images/javadoc-location.png
+SHA-256-Digest: ax9lBN4tWn2j4hq0S47KAgAb67r91kxQUluqTSfaqZo=
+
+Name: reference/views/console/ref-autoformat_action.htm
+SHA-256-Digest: xYtOMZNlbblLwb8v+jQgu9LcbFw0WtKMoq5iCBhRJmE=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_select_def
+ ault_workingset_dialog.PNG
+SHA-256-Digest: x7vYalwAw92kNCypWjhKfrpvLcpaRxLTvGnmldjseDk=
+
+Name: images/org.eclipse.ui.console/elcl16/clear_co.svg
+SHA-256-Digest: w/U2cYao5qoabGWkJpUqb277Txk+kqTThh/rXd+oBqs=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout55.png
+SHA-256-Digest: B407W4wKVJWS6l4DOjTluUZ1EnCw3Iw3H1SutjIQkDc=
+
+Name: reference/preferences/java/ref-preferences-compiler.htm
+SHA-256-Digest: EeMQfbBTf9r3h15lVQzS+AzFmy+HyyxfIiUzaXRHKTw=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout12.png
+SHA-256-Digest: mF6loUi383j3LDVmmJW83a5i3cm2Uzx5EIeaqrNXg3o=
+
+Name: reference/views/expressions/images/ref-convert.PNG
+SHA-256-Digest: 1/iN0KXFL9z8WeLOKbeGyxO/DzOExQ0pYw8ZzKniNx8=
+
+Name: reference/views/shared/ref-find.htm
+SHA-256-Digest: jtwSVsL8L09IKRRGms58LSWJNJgf8XRCFRzL8PGmgl4=
+
+Name: gettingStarted/images/java7/content-assist-diamond-2.png
+SHA-256-Digest: cveNBuErY8h7RypZjf4pJnLZ9NHzWzHa51QVd4mTfNA=
+
+Name: tasks/tasks-executionArgs.htm
+SHA-256-Digest: 2dCOpcK2kU7KzKhQxSsJisTSbl93e/bkNB3fOHPPg1E=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout61.png
+SHA-256-Digest: xyygYMFRXf6296uh1MLsapwY4i2B9lH2FSwl8+fIEfY=
+
+Name: images/org.eclipse.debug.ui/elcl16/collapseall.svg
+SHA-256-Digest: /m+eKx33imdFTompeJpDZTiumxQNh7FE7LnHDrx2Eok=
+
+Name: gettingStarted/images/editor_vectortest_for_template_exp_expected.
+ png
+SHA-256-Digest: 4PKTvTlqS2waj9VHW8QVaEOBqpr6tFbmFyVn1vObLcQ=
+
+Name: images/org.eclipse.jdt.ui/obj16/field_private_obj.svg
+SHA-256-Digest: pSkDgAo+OE+AqmiCS6tw8DHP2JDhMIW2cSZC06Ze0yY=
+
+Name: reference/preferences/run-debug/ref-launch_configurations.htm
+SHA-256-Digest: Bk0cZsjPYIf2Bz6q850qTS8Vq/Upc5wG5AE2oz74PeU=
+
+Name: gettingStarted/images/extract_method_preview_dialog.png
+SHA-256-Digest: 5aQEqzMfqJ8/A/NeoHcfo3XJ6VaKaG7mqlg5tpabSvw=
+
+Name: images/org.eclipse.ui.editors/etool16/show_whitespace_chars.svg
+SHA-256-Digest: 74QZoB6Yeak4h1K+4Nckt5J+LV3/AqYkYle4mBqYMrg=
+
+Name: images/org.eclipse.jdt.junit/elcl16/relaunch.svg
+SHA-256-Digest: hAYu2b6HqfY3HJCKc7D5dLma74ajcYRBhoMpMkSKm/U=
+
+Name: images/org.eclipse.jdt.ui/etool16/newenum_wiz.svg
+SHA-256-Digest: PjL+MjHq4E/rbS77uM6fu3o4BrE/KxCfTCjtwF35NJk=
+
+Name: topics_WhatsNew.xml
+SHA-256-Digest: qj2HIpf3uquF4zAgiSJZ+WSzMu0XY8w3JAeNFBsqCMQ=
+
+Name: gettingStarted/images/editor_testcase_error_hover.png
+SHA-256-Digest: SoxmGWu27K2JkN5OGmkf4BFEJmuAy2lwy/mwB2vl7y8=
+
+Name: reference/views/shared/ref-collapseall.htm
+SHA-256-Digest: kO5n606vFzbSTrxQ5/v8nunHLucOmBzjGj2Jf1EihyI=
+
+Name: tips/images/quick-assist-catch-to-throws.png
+SHA-256-Digest: /pmRqA5yzns5UxVOYfortiVlB9s7NDLQSB6WPwOgB/0=
+
+Name: reference/views/shared/images/ref-selectedstatement.PNG
+SHA-256-Digest: FF53tnXhlcu2jLbINVuneb504N31P7uT6IS7f1szdIc=
+
+Name: gettingStarted/images/j2se50/compiler-property-page.png
+SHA-256-Digest: 9M4vSk3MuciZ34WGwUoYXnZmOe75/8yNR9Nx35I26NQ=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout49.png
+SHA-256-Digest: SySA/KW0PWjJ0EhJLxc2O+5u7ArlI/X2xr4au8h/NxY=
+
+Name: gettingStarted/images/java7/redundant-type-arguments-warning.png
+SHA-256-Digest: WJJJ3iHkcaJtMdmCRdeDm+XzQQ3mCzoRkmFofHeGcMQ=
+
+Name: concepts/concept-editor-templates.htm
+SHA-256-Digest: sSB5HK1wJBPGMvmMQJLU1ZgfeLtyrNzJf1OkBlPOMd8=
+
+Name: images/org.eclipse.debug.ui/elcl16/var_cntnt_prvdr.svg
+SHA-256-Digest: FCvIJo6/ynAGyVBnXyiOvwc0p9vXIHZyXD4J+MQYGS0=
+
+Name: images/org.eclipse.debug.ui/obj16/debugts_obj.svg
+SHA-256-Digest: Yrcuo/L5EY1qLJS9oBAzR8Qx6liSPSiPX23VePDp5xQ=
+
+Name: images/org.eclipse.debug.ui/elcl16/monitorexpression_tsk.svg
+SHA-256-Digest: KHCzUClYrrT1xq2dqlSt388TPsUy+sV34WAKTCQdkv4=
+
+Name: tips/images/navigate-to-switch.png
+SHA-256-Digest: cafwGbhCBeDY6DBl89vvfOhNkna7L0IQyiYqoLKSrPI=
+
+Name: gettingStarted/images/qs-OrganizeSources6.png
+SHA-256-Digest: txeEaqUnSEhp8G7t5clbZAcVgjspEo4jpHVsX53wg4w=
+
+Name: images/org.eclipse.jdt.ui/obj16/logical_package_obj.svg
+SHA-256-Digest: zve7YhpbtLVW2pFh4RYhIYvCzWN8lR0CwaAZS5ss+fA=
+
+Name: images/org.eclipse.jdt.ui/elcl16/exclusion_filter_attrib.svg
+SHA-256-Digest: QgeA8oHE22kr82QJPJrFH1mMb8POtfPQjr86ceuqHLU=
+
+Name: reference/breakpoints/images/ref-breakpoint_enabled.PNG
+SHA-256-Digest: SIHZwYhnqotO4LSdFbS3p3EWvhsfhR4d4D9zivU33hI=
+
+Name: concepts/concept-java-views-sorting.htm
+SHA-256-Digest: NlczAK0Dm8RcaXecig+lCl8jwmKUk9922QtQYhHO/rg=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_supertype_locked
+ .png
+SHA-256-Digest: h4saXJ9rLgFuI5IXJ/cLSMXXgOYM7TOv6fcqpD70lNQ=
+
+Name: reference/wizards/ref-export_launch_configs.htm
+SHA-256-Digest: n1m44VMclO7sf+IoJHYwrNbRVgBKx6YoIG37sP5J7b0=
+
+Name: reference/views/debug/images/ref-editlaunchconfig.PNG
+SHA-256-Digest: tdSBg2gwZiNI2yUXTEfuqqXz1YjER3MuF7xisqrPwuU=
+
+Name: tasks/task-ant_javac_adapter.htm
+SHA-256-Digest: kIm8uJwzV26DrLpRwn/AZcNO9szHLYyMKehe/EYsnL8=
+
+Name: reference/views/breakpoints/ref-groupby_viewaction.htm
+SHA-256-Digest: da2424sD/6NlWYHEjROrcpuVniE5yXuiTnJCcZkNQIA=
+
+Name: images/org.eclipse.jdt.ui/obj16/field_protected_obj.svg
+SHA-256-Digest: w3zQuubkEUOtXLHu2euUnP9nM0ApZdNofZUT8o2uk+Q=
+
+Name: reference/views/expressions/ref-disable.htm
+SHA-256-Digest: /JSrWT7jGT1Lyj2oK/1zJx7lmjV3kcTQ5vt4uG91JoA=
+
+Name: images/org.eclipse.jdt.ui/elcl16/alphab_sort_co.svg
+SHA-256-Digest: T7VleZ6jYE1b16E0PoGzDEHTNe2aU5Z1ShdKLISDfzk=
+
+Name: whatsNew/images/compareObjects_Results2.png
+SHA-256-Digest: PihtBJ8xiFefvmp8EwLBqK9DC3z5fbDDieqICopzEt0=
+
+Name: images/org.eclipse.debug.ui/elcl16/copy_edit_co.svg
+SHA-256-Digest: hM2lZlphFrwFmcGcdpKKXdpghkHT29MRXZiMUiZ9140=
+
+Name: tips/images/smart-javadoc.png
+SHA-256-Digest: 2LA5/mh4CozsJisiupHZY4pWOeoTKZhrzAOvY75MrnA=
+
+Name: images/org.eclipse.jdt.ui/obj16/search_ref_obj.svg
+SHA-256-Digest: DiymUEM3O0fW566oC49BM43ajQ/hfD/da86rTzMoXVs=
+
+Name: gettingStarted/images/view_debug.png
+SHA-256-Digest: kSB3Yf+hiBO7WKH0EPy/G9kdQ4F5IRZGFsDI9p+koVQ=
+
+Name: images/org.eclipse.ui.console/elcl16/rem_co.svg
+SHA-256-Digest: fv65GqN3dR/iMoLhXAlRQj5Ua1fiVSGSLPGob1f2E6Y=
+
+Name: tips/images/content-assist-proposals.png
+SHA-256-Digest: VBvZNB6gp0pg/Ub7P9zSZU1/EVxovqQnzEFFVFLvRNs=
+
+Name: reference/preferences/java/editor/ref-preferences-syntax-coloring.
+ htm
+SHA-256-Digest: +YGUT+pNqAKE9GaNkXpT7gHXyO0IZo4ZS7iIK7I0uZA=
+
+Name: reference/menus/run/ref-run_as.htm
+SHA-256-Digest: lK8xukXT6VFWFoiSkICXdVKP//s+lFTktt36eq2ixEc=
+
+Name: tips/images/quick-refactoring-menu.png
+SHA-256-Digest: p+5+sXyiEOai3mPlMbxj1ckrKzlRhR0kJFKcOHP4mKA=
+
+Name: images/org.eclipse.debug.ui/elcl16/rem_co.svg
+SHA-256-Digest: u6ti28n3+Kc8f9KkK0eupURUB5UPeUd9CQz6yq+1xeo=
+
+Name: reference/views/debug/ref-terminateall.htm
+SHA-256-Digest: 5lnyZpeDxVaF0G38VvwOwqxT83qFIb3VN2m42AcdOYs=
+
+Name: tips/images/open-field-declaration-menuitem.png
+SHA-256-Digest: IPPTiwy9iER8pX2kZKFvqsEuwhIyrxifzkxv9rgPj48=
+
+Name: tips/images/editor-link-style-open.png
+SHA-256-Digest: pdzlxRjhtmsoKOoVeRmX17WnmVrTSQg9DyVRoKuXPYY=
+
+Name: reference/ref-dialog-javadoc-location.htm
+SHA-256-Digest: wLIAIInUWMMKqGJFpq81nap5CTSxbL9KYwr/HcfjkjM=
+
+Name: tips/images/trigger-breakpoint-properties.png
+SHA-256-Digest: Xb77eUle0D7S1/h/XleGVM80r2UMopyUb/Lj9U/rQDY=
+
+Name: images/org.eclipse.jdt.ui/ovr16/ignore_optional_problems_ovr.svg
+SHA-256-Digest: Ntzp6tq8pTFIo/utcdEefo9s/YIsEOfKQllnyh30XU8=
+
+Name: images/org.eclipse.jdt.ui/combined/auto_module.svg
+SHA-256-Digest: qGeCVlGlJaLRfnElwsTDcOJBnuI0bOjSE+qreqC5RuQ=
+
+Name: images/org.eclipse.debug.ui/elcl16/writeerr_co.svg
+SHA-256-Digest: SwBZTTw0idv/QR65HT1e/R4yvpsmhUxhsMTz5znRLQM=
+
+Name: images/org.eclipse.debug.ui/etool16/run_exc.svg
+SHA-256-Digest: SYxD4+1PLdbQqmEmQkwPupb9zv2yIRWiLPAOpFaR6oA=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout20.png
+SHA-256-Digest: 2zkyc+MZLbH14DztuGQ64lBYOCr8PskTX6NUuXaSaUs=
+
+Name: tasks/task-suspending_threads.htm
+SHA-256-Digest: VfQLX6ESHTSG4QtMXO7rtW4wE75h/Wns1jlBNMOzvp0=
+
+Name: reference/menus/run/images/ref-run_as.PNG
+SHA-256-Digest: fp7PRtjHr6R3o4qXNNSzuBXZoZ1llfpJ1FaF/CxV0aQ=
+
+Name: reference/views/shared/ref-selectall.htm
+SHA-256-Digest: BJ3sGHrKZvnk75fe4qAgBGHwF2SDdHNyzhgNvShUULM=
+
+Name: tips/images/extract_local_to_var.png
+SHA-256-Digest: ingo7GGgo3g5Jj4X0IHxYMOIaRC4RiMj7/f+EtKAsFc=
+
+Name: images/org.eclipse.debug.ui/elcl16/det_pane_right.svg
+SHA-256-Digest: NcHXWadAedIUKhGbVDD9Vmbusgm+RseaehkVY39EdRE=
+
+Name: gettingStarted/images/qs-OrganizeSources2.png
+SHA-256-Digest: 1oSy12XdQPJS/A1BgGrKUOwYlSRBcNT2reMHdDmFHoU=
+
+Name: tasks/task-memory-multiple-add.htm
+SHA-256-Digest: jKlpxeaKqUCyhtG5QI04cY/7RnufuAX26jHXmqmaEDI=
+
+Name: gettingStarted/images/navigate_opentype.png
+SHA-256-Digest: +btc09CQaLfoO9CrcbrVvya4YY07+WQT8tMsxNqaeug=
+
+Name: images/org.eclipse.jdt.junit/obj16/testerr.svg
+SHA-256-Digest: QSYZHNd+ZZv0R7NxDGkfCL1vmMm0tGJ13+XhA6vUDh0=
+
+Name: gettingStarted/images/editor_testsuite_extract_method.png
+SHA-256-Digest: LGskDdFX9i3i6YcsCVF4mqKQRQpiZEcY8MIK34UT4MM=
+
+Name: whatsNew/images/sealed-before.png
+SHA-256-Digest: NCuLYpGBm6mMro7xPEpwOM020Gw/ltjSw28twlRpzqU=
+
+Name: gettingStarted/intro/overview.htm
+SHA-256-Digest: 5eHm/Xfeke4HjA+meoA/34QEJoObd/HhOCZ0nVOsPYs=
+
+Name: tips/images/packages-flat.png
+SHA-256-Digest: 1vBpU1vAaYNe8JeKmTkUXgcSDjALdSurcny4/9HHPe8=
+
+Name: images/org.eclipse.jdt.ui/ovr16/implm_co.svg
+SHA-256-Digest: WEUNRz1J2HPxcPYmyfw2SMHMN6QoVwoAhDXcxsddggU=
+
+Name: reference/images/formatter-join-lines-after.png
+SHA-256-Digest: Nbxha/m9eHXrSxdj0EKlst3HJMtYdu4hRk4uVR3JQDk=
+
+Name: concepts/concept-java-project.htm
+SHA-256-Digest: ewKNAtQSn3JC9TOp65lLpOQJX+kq2hVAKFDSYoq1AFg=
+
+Name: reference/views/debug/images/ref-viewmanagement.PNG
+SHA-256-Digest: U43JO9j+yK06rni5aK/wkkJXC1cP8hF3aCEkeAu8SY8=
+
+Name: tips/images/subword-code-completion.png
+SHA-256-Digest: VhTf0IfdUmVnmoVOd7ZzIcw0l/dut1XZrcNDKca3Wpk=
+
+Name: images/org.eclipse.jdt.ui/etool16/toggle_breadcrumb.svg
+SHA-256-Digest: HsaP29T9tFlBWadNH+/c6l3kUBXySjZATG+0BtgMVwk=
+
+Name: tasks/images/tasks-199a.png
+SHA-256-Digest: NfBVA989WT5Xq59YXqasVLTG6CMovhXbjTiRJLmMndY=
+
+Name: tips/images/instanceof-always-false.png
+SHA-256-Digest: hG/i3bSPMWxM+kf30cuvBqEaQb2kvftvgNwOl3ngTw8=
+
+Name: tips/images/swt-templates.png
+SHA-256-Digest: A9xCYDDQmGTAFtKKl8+51QsBrJCZkbbuoh1k4eanD9c=
+
+Name: images/org.eclipse.jdt.ui/ovr16/warning_co.svg
+SHA-256-Digest: Z23WHdSIJT01dItLqu2S/KnoZZYEF6lS0b/BO34Eptw=
+
+Name: images/org.eclipse.jdt.junit/obj16/testignored.svg
+SHA-256-Digest: 8IqMb4nn5vwSAJKQSb0O0fhB/vmk3YyIzWHFXqDtIqw=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout52.png
+SHA-256-Digest: eEyK6yU3FVlGf+kfsmt3mBVZR9FPDR0g0FG1mDk/IUo=
+
+Name: reference/breakpoints/images/ref-breakpoint_entry.PNG
+SHA-256-Digest: czzsyvHqqN6TLFZ0cRm7bIGNKLra7dVxlpaJnxPoElY=
+
+Name: images/org.eclipse.jdt.ui/ovr16/library_ovr.svg
+SHA-256-Digest: FSGSXVDo6681+5QRoBEScwQ7lRhgQalpjdzgGzYa91k=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout35.png
+SHA-256-Digest: lkuMolhoxenPkchwpwiAcfZK9g1tvwffNvtjxFasKZc=
+
+Name: images/org.eclipse.jdt.ui/obj16/classf_obj.svg
+SHA-256-Digest: Gr9PaMY4K0JbnZQuU/M0bNOR1liUjkZ6TDzDH9xmMVo=
+
+Name: reference/ref-wizard-source-folder.htm
+SHA-256-Digest: 4ZOfPAV084aOKIzQov+w0cyAc8ok+w+iRJFRKpea1lQ=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_supertype.png
+SHA-256-Digest: gcFOTByDClcLT1G8e7jLdTqXV059UuX/PMvZhlq9+cE=
+
+Name: reference/preferences/run-debug/ref-default_launchers.htm
+SHA-256-Digest: h5Kii1Xb2AWtVTmTJdOz0rDobbkKpcorWmNgOttUR00=
+
+Name: reference/views/breakpoints/ref-breakpoints_view.htm
+SHA-256-Digest: PcfKLjkana3NrECOqTdlnX8zec4Sfwrolgl5il2hJgg=
+
+Name: whatsNew/images/show-all-code.png
+SHA-256-Digest: tF0GYoREgfUDUO+4Xhw+9rRe18L2Zr2v2Ih+hm4nBq4=
+
+Name: reference/views/shared/ref-execute.htm
+SHA-256-Digest: PYHcRWYOvcfSr5cGKdv7WdEMDH8w1UrGRaHOgjtvgcY=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/caught_ovr.svg
+SHA-256-Digest: 2haLuwYZsD/VqYS30Oq+s2xVUMK/RXvn8k80YcGo3+A=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_addexcepti
+ ondialog.PNG
+SHA-256-Digest: RpwXrxdD8fwKgRH11V86Z2pu22BzQXVlGno724uqN+8=
+
+Name: reference/views/shared/ref-showconstants.htm
+SHA-256-Digest: RtsCuXeeVDKaOY8lCL+nLhtDQl69vTCjFc2NnByLPoI=
+
+Name: gettingStarted/images/java7/mark-occurrences-exception-thrown-by-a
+ utomatic-close.png
+SHA-256-Digest: AyB5fyRU91qHd9HnJwpdQ6DavoaqTbAvscpMaiQi+oA=
+
+Name: images/org.eclipse.jdt.junit/obj16/stkfrm_obj.svg
+SHA-256-Digest: ZFwkr1NagT9OKw7zXxCMDY9Rpt3lbZQkEvPGap4UkMg=
+
+Name: tips/images/camel-case-nav-2.png
+SHA-256-Digest: Mz5ilu+OH7KeaZrimvva2STvrpy+HdUcbE2HOnTNpII=
+
+Name: tasks/images/task-memory-add-monitor.gif
+SHA-256-Digest: 8an6jfQg2kPbBKox8ju5+rj8OohQbVAPVeGIIFjygQE=
+
+Name: tips/images/link-with-editor-in-occs.png
+SHA-256-Digest: tkj6emXqbGPSCa8Jta+KTgVnGxA/J9CA9DyuqWsmO24=
+
+Name: gettingStarted/images/navigate_opendeclaration.png
+SHA-256-Digest: I+ns7XG+3aws+Xm5PgUN5CpiXJx3FvFRdFCKFd+lOi4=
+
+Name: images/org.eclipse.jdt.ui/elcl16/collapseall.svg
+SHA-256-Digest: NHjSmAOf6LkyfTLUbhvTFUaVEDKSeqW3WeuW8QxL9pQ=
+
+Name: gettingStarted/images/java7/remove-exception.png
+SHA-256-Digest: sI9QliP/syXAARQcAL6kq9a5dBgx7tGDdLqvyuP9hvo=
+
+Name: reference/views/shared/ref-showqualified.htm
+SHA-256-Digest: No8LXlr6o/m0tbdntdkqR78dzImmlc7jEuQk70ET4nU=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout67.png
+SHA-256-Digest: u7GEtOBSUkDn2HoxC8i8JjCCg4CGoJGXQwBUoYxgTTA=
+
+Name: images/org.eclipse.jdt.ui/obj16/classfo_obj.svg
+SHA-256-Digest: yF3SRnQKBAFcPIcNk2zqeZ8boWJIg9U/1LGdcXgfSeo=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/info_obj.svg
+SHA-256-Digest: i8xmpuBou1EEGZO3rqLUdFeKWYKp9D32DqU/ELCWInU=
+
+Name: reference/ref-properties-task-tags.htm
+SHA-256-Digest: se7FHHqOb5aASyn0T59QtaTh2/LLaVdc4oGG2VjEPuk=
+
+Name: gettingStarted/images/java7/throwing-exception.png
+SHA-256-Digest: 4AtrGIP4aI4zOvXp9GZB6gGG0/GiRjnLFmFF0kL7RiY=
+
+Name: images/org.eclipse.jdt.ui/obj16/field_public_obj.svg
+SHA-256-Digest: 8vftdP0DF6QL1sB7st7TyhQuLayiiV4PBQ361aVCOp0=
+
+Name: gettingStarted/images/quickoutline_submethods.png
+SHA-256-Digest: 0MSQjXwSehZ9WnN+Gv0QckO73b6XRxTrSqnUUmRGYTw=
+
+Name: reference/ref-export-jar.htm
+SHA-256-Digest: MHLp5qJAQ6n8HyL7BrmZDgbDq5rIYBWcjZwVq8amNIc=
+
+Name: concepts/cscrapbook.htm
+SHA-256-Digest: dGkEUNTqtQoAhIoizr9vub0yoxT1gQj+BeQ/8zo+XPk=
+
+Name: whatsNew/images/new_folding.png
+SHA-256-Digest: lEklzYiV3qBOsgsCJTBMycGhAeUm7YBW7e3sacocGP4=
+
+Name: concepts/cbrkpnts.htm
+SHA-256-Digest: wt6PqiSyt3A5q76dPc1OxD8R10uZ8RVnwGYthjWTock=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout68.png
+SHA-256-Digest: tW2qM9kDBjtYkzKO4fLG+Vq9UEzEkt+6rCozN8mY8T8=
+
+Name: reference/views/expressions/ref-removeall.htm
+SHA-256-Digest: TpKH2sRDBCx0IgXXLkYa2xQ5YOGATew8GCFRfNEGZVQ=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_accesscont
+ ext.PNG
+SHA-256-Digest: HE5DS2mQYSpfJTvz94KnJYOqcbLlE9CR73h5Gzk/3jE=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_entryconte
+ xt.PNG
+SHA-256-Digest: 9z7GZ1m11WfvOZEpbH7Sh20nO1q0BBht4jw6mc7KiJw=
+
+Name: tips/images/delegate-method.png
+SHA-256-Digest: 9iyIueTLS0S8z1tUtKifcBWkqkyMPxbyByG9W5A7J9k=
+
+Name: reference/breakpoints/ref-caught_option.htm
+SHA-256-Digest: JkR8OfKTtX4lopOvxHCtRVsBaxk8X1+KdDBZ12+6xLM=
+
+Name: gettingStarted/images/java7/invokeExact-javadoc.png
+SHA-256-Digest: u+XVab/nYXbX6Kx+9S7xRgASAMrpOuQzvKxrLteWtOc=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_details.PN
+ G
+SHA-256-Digest: K7UMNUfAvkr97sLZIpjl1r9P8RpCjgbTRKXqsR//9XI=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/jrtexception_obj.svg
+SHA-256-Digest: bo3tD6ngZt6qWRo7GkgO0Na1psHkaBfWNBhRUJTWFSg=
+
+Name: tips/images/group-problems.png
+SHA-256-Digest: EI28yGW2LxfSIn8wgQ+KCE7a1pbDzVZJpFdUEoqB204=
+
+Name: gettingStarted/images/qs-OrganizeSources3.png
+SHA-256-Digest: UXNfo44o+ItR+HcecCJaxKZZj/ACLHw/3e7bI6u59UY=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/exc_catch.svg
+SHA-256-Digest: ZN4WsY1nkqgPcfM38ku+87mHJPeY10PL/MGZToP+v6w=
+
+Name: images/org.eclipse.jdt.ui/obj16/jsearch_obj.svg
+SHA-256-Digest: N562ol+Bu30XI+BNnhFIwC4iH8eqZfVvsQSNNYL4d6E=
+
+Name: images/org.eclipse.jdt.ui/elcl16/ch_callees.svg
+SHA-256-Digest: kmiweYyyOTSjNjQ4eyNsb/DW1rvIUmfbMPU/aJkat9M=
+
+Name: tips/images/potential-null-ref.png
+SHA-256-Digest: HNSEgP+w7DNvY0/Qe7vmHvecIiwhaYidoqVLFaFSl5g=
+
+Name: concepts/concept-inclusion-exclusion-patterns.htm
+SHA-256-Digest: IS8aN6oVUzhGmZ3SFB16vgSDTggCHgDuOuzQpsAqwQo=
+
+Name: images/org.eclipse.jdt.ui/etool16/newpackfolder_wiz.svg
+SHA-256-Digest: GrAVJ+6biUMV9IitTYxWymewyAbQ9XlbCzHOhyoAiBw=
+
+Name: reference/views/shared/images/ref-viewlayoutmenu.PNG
+SHA-256-Digest: 8WxvCYpvy1wTa3OZ+NAs0jXnOSa9wuBCFtv3eTFlIVU=
+
+Name: images/org.eclipse.jdt.ui/obj16/jar_desc_obj.svg
+SHA-256-Digest: 97H5O9nX8AbTmBc4cewmY6EgZZc8BRk5Nozu3KnAQoU=
+
+Name: reference/ref-dialog-open-type.htm
+SHA-256-Digest: X5oG9NqYiE+8KFfabeBPwfYzrC5wfCUFd/kTetPL+ww=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/readwrite_obj.svg
+SHA-256-Digest: OnttE/bJZZPr7FNAzdMLWeR1wIGRSjYDzf8cfZxKFHg=
+
+Name: gettingStarted/images/editor_vectortest_for_template_exp.png
+SHA-256-Digest: 8JaOOK9Xb2e7R0KOlrmFx/JTqEvDVOCTtMejzIjqn1w=
+
+Name: images/org.eclipse.jdt.ui/obj16/class_obj.svg
+SHA-256-Digest: vLV6DLzbl/DxQ/LPQgiB8nMo0AxnUYeibbdTNfgJp/A=
+
+Name: reference/views/console/ref-scrolllock_action.htm
+SHA-256-Digest: rZq4j9HfyGFzkWtAAYcTDFBE816llTR5XtCJ6L9nfns=
+
+Name: tips/images/javadoc-hover.png
+SHA-256-Digest: EmAiwM9KYFU5RMxEKjETlpW0oJeqAF64GM9eZgvprQ8=
+
+Name: reference/views/shared/ref-viewlayoutcommands.htm
+SHA-256-Digest: 2u3It9ftnA5VpqpiUNbmnwI4nFz7AvQJmLhSuWJ93tA=
+
+Name: gettingStarted/images/java7/ee-page.png
+SHA-256-Digest: /A6+w66SN1xWuA/IeY3NQhf4KIpmhfjKiTSoN23SPZg=
+
+Name: images/org.eclipse.jdt.ui/obj16/cf_src_obj.svg
+SHA-256-Digest: b4zgmCA8pm8jEyiJ84GN17vIA9j7lrPNoPhp2tqRl00=
+
+Name: tips/images/jdt_library_entries_unsorted.png
+SHA-256-Digest: y8AYv4oMSRRdxm1EjEau0csZFKkwpzQaZHETSIDU2uQ=
+
+Name: tips/images/parameter-hints.png
+SHA-256-Digest: 0nKhEvl3mJH6Oj+MRR+I3gqb/qvSqwVr6sf2ouGGAU0=
+
+Name: tips/images/warn-deprecation-y.png
+SHA-256-Digest: AhIPTqYUAtZ+lslboNlPk/6g68UE9gVwhhS+G0s0n7A=
+
+Name: tasks/tasks-232.htm
+SHA-256-Digest: VHwM0m4+ElowRqe1ytbr/cphoPosKu6oYpelrcz01Eo=
+
+Name: gettingStarted/qs-ContentAssist.htm
+SHA-256-Digest: s8a+5AeQHiSXWaZvs5GnjJzxqEoy86NWPeJag+5qUNg=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout53.png
+SHA-256-Digest: OgBBRjBLrVpnd2UOkpu9GKi57b1JwdoE4zr3+fja9oY=
+
+Name: gettingStarted/images/view_outline_vectortest.png
+SHA-256-Digest: wtjh4L41XVv8G4paSjazEy3OpWrksa0HObOMYkIRaT8=
+
+Name: reference/preferences/run-debug/ref-string_substitution.htm
+SHA-256-Digest: ln20ur2b8I0UGch2cU8MOhf0Ff87lqrG6lS7r9NRiCI=
+
+Name: reference/views/breakpoints/ref-caught_contextaction.htm
+SHA-256-Digest: SEqIDmPhBrEFDcffuU0+IEPORe0Z1mOmdusMQ+k9vRI=
+
+Name: images/org.eclipse.jdt.ui/obj16/native_lib_path_attrib.svg
+SHA-256-Digest: 2rvmUCQCdmi12xWPJJkJfs6fAD2DaXoUVUK5cXixW7Q=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout21.png
+SHA-256-Digest: K6SW6JKGR5J8GTY+0ixVhw73uPIuurvQOrZdzUHpUCo=
+
+Name: contexts_APT.xml
+SHA-256-Digest: j5dtibh7/9N0tisbsvjDV41M8mdx3kRc5jKxbNFXwPs=
+
+Name: reference/views/expressions/ref-addwatch.htm
+SHA-256-Digest: v+rGSLQVZnvp5H/ZTldopl5Re76BmSYwkFh+iGoh0iI=
+
+Name: gettingStarted/images/run_dropdown.png
+SHA-256-Digest: LbeU/9hK2AwwpoxtnBQsQs4xnh0rwFhsAV7S6WA3cJ4=
+
+Name: gettingStarted/images/run_dialog.png
+SHA-256-Digest: 0xzYqXqkS2f6BPHwHnzQeGVzrrb1CDCjOpCDyTkovMY=
+
+Name: reference/ref-menu-navigate.htm
+SHA-256-Digest: vSWutpFRzoVUtqbf1S5DlKH8QxyTD7fNiATv5gsH9KQ=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/all_references.svg
+SHA-256-Digest: swZGFE8OaR78t+mB3Rus/+ExJj7n7kfwY+FULYenwP0=
+
+Name: whatsNew/images/sealed-crescent.png
+SHA-256-Digest: fXVD/kvZMKEOv1YanzwoK9cKZFSAyFyRBIl7D+kw4GQ=
+
+Name: gettingStarted/images/qs-OrganizeSources4.png
+SHA-256-Digest: mLDarCoStltPdnb6P62om8LPUq4Clz3/6QLsTYDdYUQ=
+
+Name: images/org.eclipse.jdt.junit/obj16/tsuite.svg
+SHA-256-Digest: lGoI+jZ5/Q3rDt3l52QKxuy9/jj3FaFjrhDC/KuotPw=
+
+Name: images/org.eclipse.jdt.ui/ovr16/constr_ovr.svg
+SHA-256-Digest: OMXb0PgBTL4EZGFL0hAlLSePulv5qTBfd95euW6IC4g=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/debug-by-writing-to-console.p
+ ng
+SHA-256-Digest: YGtIzcIEkSRPOtpPWC4Nd6txUDImOruOKdYFBEo/Emk=
+
+Name: tips/images/camel-case-nav-3.png
+SHA-256-Digest: MFYnyLtTcNUdXQ1QysVn2Hu4TQ9vuEAt6NJsbDIslf0=
+
+Name: images/org.eclipse.jdt.ui/elcl16/remove_exc.svg
+SHA-256-Digest: CIAl6vzTlcnMKAcJOXYhiC58ZV4fjVbj4OPkctoTZcI=
+
+Name: tips/images/enable-preview.png
+SHA-256-Digest: ghRxwgKINB94O3ea+Gpy/zY53MMNd+to0yXhlOzZ6WM=
+
+Name: reference/views/ref-java-editor.htm
+SHA-256-Digest: GfToabGB4hJOxY81eVgeQPAai4mSEZCa1GZ1neuUni8=
+
+Name: tips/images/code-assist-type-arg-guessing2.png
+SHA-256-Digest: V1+uTqOSo2NLbsANvaZZXYii6FOZcN92k1U5zpwR1d4=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/entry_ovr.svg
+SHA-256-Digest: juGP0HQZvzQ2G0UHpddwh2SWTDOF/UfQbTdw6y4rH08=
+
+Name: tasks/task-evaluating_expressions.htm
+SHA-256-Digest: qyL8lv46SAuT9ZkVy76RnIeKz0OgD5TcWOSreU2kfPo=
+
+Name: gettingStarted/images/workbench_debug_vectortest.png
+SHA-256-Digest: vJfm5y776OebcWZkrKBlRzOaZKhqyuGC3wGHE0NcbUk=
+
+Name: images/org.eclipse.jdt.ui/ovr16/java_ovr.svg
+SHA-256-Digest: B81SM6aOd03ZamIF01qnByDxuhD7k4Se4jMpFPaGGXg=
+
+Name: tips/images/quick-outline-inherited.png
+SHA-256-Digest: R2m7EkdIgjbsaXLXXeM6Hrr+9dI9xfwR0oNP/2QJuCc=
+
+Name: reference/preferences/java/debug/ref-heap_walking.htm
+SHA-256-Digest: Re3yK2Wtx0rsM9OpGoBrAr9xxbLvehNLIfRn6kAhy0A=
+
+Name: whatsNew/images/compareObjects_Menu.png
+SHA-256-Digest: lRBCQOzbpX8LL8lh54x+Dg5GifzpatJUoSrN7JZKw54=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout36.png
+SHA-256-Digest: /TB4OHX00fo96SV4XoVgwPTFa5iYPeB995cT/0EpAQI=
+
+Name: images/org.eclipse.debug.ui/etool16/watch_exp.svg
+SHA-256-Digest: btDkzIn0EqgwBK5aq+VP08C1Ze+fvfG9OpyjlCQ+dG8=
+
+Name: whatsNew/images/ifelse-to-switch-null-before.png
+SHA-256-Digest: V0BBSgHVr9wyH2kBt5vLoD3JE5z+C9294hWvctyv4+Y=
+
+Name: reference/views/debug/ref-properties.htm
+SHA-256-Digest: kWNWYS+PbVF5D8jj8tNOpxGcKtvCszE97NfuZk7bZjQ=
+
+Name: images/org.eclipse.debug.ui/elcl16/metharg_obj.svg
+SHA-256-Digest: gUC2McAzSQhkWa3TtiEHg8uGPslYrAPqTzYeejuQxqg=
+
+Name: images/org.eclipse.jdt.ui/obj16/enum_obj.svg
+SHA-256-Digest: 8xq3U/dt/tbY4/jjjX2WyhP/bysfFDq7XKq0ZDYDclk=
+
+Name: images/org.eclipse.jdt.ui/combined/opens_package.svg
+SHA-256-Digest: rV7FTqLSLLhfHe1o+1Wy93+y3zT6O75FSff0TlOKxmk=
+
+Name: images/org.eclipse.jdt.junit/obj16/tsuiteerror.svg
+SHA-256-Digest: IdcZegIl9OaenqhKct3OtLsOjRJuJpQH12ly6toBKP4=
+
+Name: reference/views/debug/images/ref-debug_view.PNG
+SHA-256-Digest: /JnSbCJHK17PRoHVrNc6wK7MxjyzxeRA+EHwQOM+1tA=
+
+Name: reference/views/shared/ref-allinstances.htm
+SHA-256-Digest: IfY9znQ1vzWv5Wv4JP2m8+Ut/Cq8dIgPVi0dmbpa3/8=
+
+Name: reference/views/console/ref-prefs_action.htm
+SHA-256-Digest: r/49JfH26W+v9HfyVvPrQPt0REJAPnwC7TcIARsN7RA=
+
+Name: images/org.eclipse.jdt.ui/elcl16/inclusion_filter_attrib.svg
+SHA-256-Digest: uosXIMnEN722vXdcIJCn2S0NEd+0K5duE0HxpsDfsEw=
+
+Name: tips/images/lambda_entry_breakpoint.png
+SHA-256-Digest: mup1lsBaOhj3UeDG/Cz6rMqwgSmX91lKuT0EytnEBLw=
+
+Name: gettingStarted/images/view_junit_red.png
+SHA-256-Digest: v/ptKqA/5AXVq1EcEzv2lHNxIxB97U6D5LTqGAMKyds=
+
+Name: tasks/task-choose_config_jre.htm
+SHA-256-Digest: HkzQV9y1ysZk/1BLJZMdcb+FcVr7HT23l907fP+0QyM=
+
+Name: reference/views/shared/images/ref-selectcolumnsdialog.PNG
+SHA-256-Digest: kaVlHHw7Brl66DZcMBiCBtmEOAWXdQxmtrc45pQLx6Q=
+
+Name: images/org.eclipse.jdt.junit/elcl16/stop.svg
+SHA-256-Digest: MLWfAFtt8QtSkmJaCnADxF0BCkYWhYhRMj2OdemHPmI=
+
+Name: images/org.eclipse.jdt.ui/obj16/occ_read.svg
+SHA-256-Digest: XNH3wkpDzt78ZGXVMcZxsKjL4bumfcoF2Gj7l026kHE=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/dbg-bread-crumb.png
+SHA-256-Digest: W7UtpAbia+ycm93Cd+wU6CY2ZiSqRYWs82HZhK4GKuI=
+
+Name: whatsNew/images/detailFormatters_Primitives2.png
+SHA-256-Digest: ek6i6UC58mfnZZbEzibVxbpZmkrZOVHKkR1jdBJzKzE=
+
+Name: reference/views/console/ref-clear_action.htm
+SHA-256-Digest: sJ7Ko2A557FUb/iR5vxcRsmJu/iXe2Inb7AUPtwK/y8=
+
+Name: tips/images/templates-create-method.png
+SHA-256-Digest: mUPRXjg5dfCtu4MFC/04nTv0USlyPMzabRwXuYg7t1k=
+
+Name: tips/images/quick-assist-create-field.png
+SHA-256-Digest: G1tg5Nj+7+siDrIf8g0usPjOJjwhWy3gAXA94rAK66I=
+
+Name: gettingStarted/images/j2se50/editor_override_annotation_hover.png
+SHA-256-Digest: bYD29DsRwLw3u1OCrwEVgzxObW1JGEbl02tBdiV48Ak=
+
+Name: tips/images/nls-problem-search.png
+SHA-256-Digest: YlmDIZhC0onBzRBwFQOBKnzY49oIs4mEPBNFKvc0rVQ=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/warning_obj.svg
+SHA-256-Digest: 7Hb2lk8VMy+tNyGLdasNx6TqW1SUeC6+R9oWmz8N8a0=
+
+Name: tips/images/code-assist-anonym1.png
+SHA-256-Digest: ydHD6237B+kGwA3uTL9+IzbOnAHaygPHIkXLoe3Wm6I=
+
+Name: images/org.eclipse.jdt.ui/etool16/newint_wiz.svg
+SHA-256-Digest: WNuJVzp1JrN4XgTBq5cNiFPU2QdWuxcV5Nu8tL22Vus=
+
+Name: reference/views/breakpoints/images/ref-views-breakpoint_set_hitcou
+ nt_dialog.PNG
+SHA-256-Digest: kWxfoGU2hz9m52MZTn1bRrWYdFr2Iisy9pT/WXAdNzw=
+
+Name: images/org.eclipse.jdt.junit/obj16/tsuitefail.svg
+SHA-256-Digest: ncGy4ZmM3JlNSsbTP16fEyQqgvFXIN6eZ5jlXnX8Tvg=
+
+Name: tips/images/annotation-navigation.png
+SHA-256-Digest: SkI6dVXuRgB/QDieFk6NoyQAid7zRE8a0wHpvNy0UDo=
+
+Name: reference/views/shared/ref-maxlength.htm
+SHA-256-Digest: GwZHmXXYh4A1lX5VehR5YHouUjtZYbZNVtGBmAG6sfE=
+
+Name: gettingStarted/images/view_package_explorer_open_type_hierarchy.pn
+ g
+SHA-256-Digest: N9JFVttRVmR2bb/oXgFRuHLTY229QJ5IGX/scv462Bk=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/jexception_obj.svg
+SHA-256-Digest: EN8wIJYimHvPuQO5CPP7qkfTd65QaMn4x4cJnsLx7lA=
+
+Name: tips/images/unavoidable-generic-type-problems-example.txt
+SHA-256-Digest: yMmMApiJRm9A4Fwi/lcPbuKK2NEACA8wizDsfeuyIwU=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/watch_exp.svg
+SHA-256-Digest: zkiPIGk/Mki/y4Wyb7bfY9A9TYi/wCu+WsnOOoD3Phk=
+
+Name: gettingStarted/images/icon_junit_successfull_workspace_modifed.png
+SHA-256-Digest: modxQ84oe90Ftx+1wIXooBRXF8Q6cDQZpQ95O3TMwcc=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/env_tab.png
+SHA-256-Digest: hcd59Q/w2swpdez3+4CpWsoF5qTfZQw2OXOXGosEFhw=
+
+Name: reference/preferences/run-debug/ref-view_management.htm
+SHA-256-Digest: A9KZAO63ctOEiboLx++B9zrapxBNSsKFM0D5TGldufI=
+
+Name: gettingStarted/images/java7/add-safevarargs-to-declaration.png
+SHA-256-Digest: gS/Lyprx5AMr7ok4nGF8qKleS2HMNYonepOirAwQ0YM=
+
+Name: gettingStarted/images/workbench_java_browsing.png
+SHA-256-Digest: LtKDJmOXJTmq7UrWc3CL52O1sZMFLYBALczawW8f+AU=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout50.png
+SHA-256-Digest: 5HVOuYB2qk3thZ+KccYb/CNfgJPjhuSCI3kKRutSPwM=
+
+Name: reference/views/expressions/images/ref-edit_dialog.PNG
+SHA-256-Digest: WyEkvw9wIwiqDdvIl77KnhWV6AfCQ8NlXpWzSfYSIaI=
+
+Name: tips/images/convert-to-lambda.png
+SHA-256-Digest: T8wbbWEwWqaVPjm+HPnw8P2VY/pcfB1BM4YoE/0zi+g=
+
+Name: tips/images/warn-deprecation-x.png
+SHA-256-Digest: q+svitiJdF76LUkKYQlC31KesBRK81v2x29W01gMeNM=
+
+Name: reference/views/shared/ref-allreferences.htm
+SHA-256-Digest: 5lyxWGv9W+v7UiFohlQE2VEig/nFre1JeAvculOHCjE=
+
+Name: whatsNew/images/string-concat-to-text-block-after.png
+SHA-256-Digest: vmN8niE0Ab7qUCY+cWSJp8EHnDKTYemfdPDK16BlYgU=
+
+Name: images/org.eclipse.jdt.ui/ovr16/static_co.svg
+SHA-256-Digest: KyheMNeTB8uJgl7ko9zQ1hr4yN8pfXg62BW7OP631xI=
+
+Name: images/org.eclipse.debug.ui/obj16/brkp_grp.svg
+SHA-256-Digest: TfmDBBBltKVT6CPrx7yu5Sf5HAN+047m56MwWjXUVs0=
+
+Name: images/org.eclipse.debug.ui/elcl16/writeout_co.svg
+SHA-256-Digest: yIY852Dcekxo6opgCVf7u24ZUxw8Y5kuGM4ZrSLNaGk=
+
+Name: reference/ref-menu-refactor.htm
+SHA-256-Digest: jCzClHTyV7Ghmtd0fykxFwAsbYsf4DxjPAxk5fw1oHw=
+
+Name: reference/images/launchconfiguration-commontab.png
+SHA-256-Digest: dmz2TGeHwb1lH9dFY4ec8upNU67jfJu4XQcpcvKq2UE=
+
+Name: gettingStarted/images/view_outline_delete_import.png
+SHA-256-Digest: G9GO02PRo/ExuzCJWvgsy4cHEtX1xfG4rlDnOt5wD54=
+
+Name: images/org.eclipse.debug.ui/obj16/expression_obj.svg
+SHA-256-Digest: /Roz26Dxt71p3wzBOwCC61OqasslkUM1c+8nyvh6904=
+
+Name: reference/menus/run/ref-toggle_watchpoint.htm
+SHA-256-Digest: DnNMAJgHx7rhFzZdHktD/t/uoOW3UBlYV9jNIbPymeM=
+
+Name: reference/preferences/java/compiler/ref-preferences-errors-warning
+ s.htm
+SHA-256-Digest: osNf1a2DGDAhfhjdSKD+i7U9Xf4iUkA1XYAUSPe22Fg=
+
+Name: reference/views/debug/images/ref-properties_dialog.PNG
+SHA-256-Digest: +aBywa6C52gZI5pZrowIpMf1xCcw6XgOMTTCHpGw0aE=
+
+Name: tips/images/camel-case-nav-7.png
+SHA-256-Digest: 83/9IpE+mlVM4MCiNlI24uvfGuEslVYXvqcFU5pF5QU=
+
+Name: concepts/concept-java-views-filtering.htm
+SHA-256-Digest: A85APRriaqb/8KKk0w/pWGWJn0E+pNwd9rfrTXHma8o=
+
+Name: gettingStarted/images/pref_launch_operation.png
+SHA-256-Digest: KrmpGQ+DL1IkLudpG/2a3K893FOrqN0Hr0wXlkFaS+4=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/args_tab.png
+SHA-256-Digest: 3m4nBxS2hwig/zlZDYV/Lncc93Kr70Akt6X0gE3ja2M=
+
+Name: reference/propertypages/ref-properties-rundebug.htm
+SHA-256-Digest: M3To9Dm+1kqquaIB92hLKlf8u0yBdGEceudcSUZ8ZvI=
+
+Name: reference/views/console/ref-console_view.htm
+SHA-256-Digest: /oqtcUwldA0W15T+FZMYMzfM8qzuYwpPK512mBxdpIg=
+
+Name: gettingStarted/images/editor_testcase.png
+SHA-256-Digest: 5Um8MVXP/9hjl+I+7rrv8t6SKYy1kiBih7pzdIxChK8=
+
+Name: tasks/task-avoiding_resource_leaks.htm
+SHA-256-Digest: OXjgrXnJFhAtyDNU0V0v10W8ChyzeJ4Dj/Ay3kzAFmQ=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/text_edit.svg
+SHA-256-Digest: 0vDuI0GTGWuEeW1bXOzQ9Y6h/qwxjf7fETkVsmO7+nE=
+
+Name: images/org.eclipse.debug.ui/elcl16/edtsrclkup_co.svg
+SHA-256-Digest: dr6uU1OzuXLPHyEX7+hb0rKAF6/PVimqQRvN7AibvlI=
+
+Name: concepts/concept-java-views-presentation.htm
+SHA-256-Digest: 1qCN1Yc2Emp54MHHnZnf53wLRxMB7uCJX197/oV85eA=
+
+Name: reference/preferences/java/buildpath/ref-preferences-user-librarie
+ s.htm
+SHA-256-Digest: e+FkvA0pagOE1Uop7lmxw2BvRmo36gRTYizY/oOQIhU=
+
+Name: tips/images/new-class.png
+SHA-256-Digest: Oshkc8kWQVvlI5EMUlTOOgasynpc5PHz+J8N6a5d9oo=
+
+Name: reference/views/shared/ref-horizview.htm
+SHA-256-Digest: RmBdk2KId6Xc2LOPvUo3FWIVbw0CNeg5KejrG8M5o48=
+
+Name: gettingStarted/images/navigate_open_typehieracrchy.png
+SHA-256-Digest: yBqmBaF7wu1FqVjMpYfoOWgBBpKP7UyQL6uZZAI+Hdw=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout65.png
+SHA-256-Digest: MG4tchWR1vpQ3AJWzVJTgn9zRbW7TQhKbrCaOjgApnY=
+
+Name: reference/views/shared/images/ref-detailpane_dialog.PNG
+SHA-256-Digest: b4gT9UJ4DxlkrqWtwC9t5MMYJDEOH6jKVAgAHr1qxo8=
+
+Name: reference/views/shared/ref-viewdisplaycommands.htm
+SHA-256-Digest: kEtYtqEmQhTH7EaDea7Pdx+0Ni4FABqu/S6MXWOZZXk=
+
+Name: whatsNew/images/compareObjects_Results3.png
+SHA-256-Digest: NIZc/XIcs7Fal/QRNctkBfdLpSnCOOjGuStba7+qSMc=
+
+Name: reference/views/debug/images/ref-properties_dialog2.PNG
+SHA-256-Digest: FtsXR7kZx/+AFp60i9O24lZsL56/5dB4wu/Yem2KiaQ=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout22.png
+SHA-256-Digest: KNqEdegrQ51ytNELIEx+0JQWYxWSq5ilu7OpP6e7Io8=
+
+Name: gettingStarted/qs-with-j2se50.htm
+SHA-256-Digest: Zk/JV0nveeIhB6ZpJqXeKf3HmkdffEumUxV7Ey5gbjo=
+
+Name: reference/views/ref-viewsandeditors.htm
+SHA-256-Digest: s9FfxJgAFuZI84Y+bxwEFkwdAqdQJI1BT58GKzLBJyA=
+
+Name: reference/ref-apt-config.htm
+SHA-256-Digest: kX2Vh06s81QPv8aIIcysgIWlqkqmqnmObpuNkXnAMGU=
+
+Name: reference/ref-properties-build-path.htm
+SHA-256-Digest: FlEUfMZwS6q8A5h2h7dzUGkKtsk1+5dL2kr+KxGNSYM=
+
+Name: images/org.eclipse.jdt.ui/etool16/opentype.svg
+SHA-256-Digest: oXen0jUHIrIPjsT1WJXT0e6kLfgOcS2uFJVe5LVSvw0=
+
+Name: tasks/task-using_external_null_annotations.htm
+SHA-256-Digest: t0YHCV86AOJeXzu/NTlnA91db8ZxZUpwkEo7MYehKBo=
+
+Name: images/org.eclipse.jdt.ui/obj16/jworkingSet_obj.svg
+SHA-256-Digest: ioBca98y6fghpaMIm2bI7NBbIJwJTvYrTiQg09s3iCg=
+
+Name: images/org.eclipse.jdt.ui/obj16/translate.svg
+SHA-256-Digest: EUdWlHEFYrsToJmia0be5wy+S246wNIi2OZXeYiMBDc=
+
+Name: reference/propertypages/ref-properties-buildpath-modularity.htm
+SHA-256-Digest: 7imcDlTMYwESgb0eCeieqgeSuPYZnF3JSfVsdc6/IwI=
+
+Name: tips/images/call_hierarchy.png
+SHA-256-Digest: 5OgFfQGtcNr9MpD0+KZo1IGznVrtio1WZoDM3paZA1o=
+
+Name: tips/images/quick-fix-unimplemented-methods.png
+SHA-256-Digest: CUbo4fefP3eNzZfkzY+SMWLx9IEjcZ1TxtOPm3SZoS8=
+
+Name: images/org.eclipse.debug.ui/elcl16/import_brkpts.svg
+SHA-256-Digest: wfcsEM+gxa733hrU1tqRPHBSTSTBCzgsn79WWHTaOGo=
+
+Name: reference/images/ref-breadcrumb.png
+SHA-256-Digest: CYeedSDrDjs8piVrZy0XmeQrKDnlnSbmkcIWC46sQAM=
+
+Name: images/org.eclipse.jdt.ui/obj16/jar_src_obj.svg
+SHA-256-Digest: jgQrt4ER08zGI7vJiPBTqdNp66wWPWcUAtYOWS2PTcY=
+
+Name: gettingStarted/images/java7/twr-warning.png
+SHA-256-Digest: 9TYMDKxY9TYEULZ0/xXEqYR3IWqgCnZPnQFdvL2neWo=
+
+Name: tips/images/unavoidable-generic-type-problems-example.png
+SHA-256-Digest: zPQhqwWVDl8vHUwPkVwiGLtywHnvf/kkq5D20jhhJQU=
+
+Name: contexts_JDT_JUnit.xml
+SHA-256-Digest: W5qWj1okk7z3QXs1W2UbmG12U+pLGoT/6mkSoHNmzJs=
+
+Name: reference/views/debug/ref-editsourcelookup.htm
+SHA-256-Digest: 9/lpaEzM+dd4nsis3z86bS3AfAGlpv5A7v9Lht4ab2A=
+
+Name: whatsNew/images/compareObjects_Results1.png
+SHA-256-Digest: LSZ3igKxNQK8BcDYwmRAfUAr2+w52iaU/+HYXm3gmUc=
+
+Name: tasks/task-inspect_evaluation_result.htm
+SHA-256-Digest: i4DFvNdgEeW0J1CW8G3M5rBaJqV+Xbiscn75RZd0LLQ=
+
+Name: whatsNew/images/detailFormatters_Primitives3.png
+SHA-256-Digest: 8/GtbADz9d3XO6MTGWu9eqZhCveQ7ZSB2pYD8ZpWluA=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/deadlock.png
+SHA-256-Digest: fJ8TO8z6NAuOrz2kMihp1JSz2wcdqd4OZJKZB6tKuP4=
+
+Name: concepts/concept-string-externalization.htm
+SHA-256-Digest: kG1T6IFcUbN2u+sxVruUL8p+8Yq6A7UMRNEd8UM+LsU=
+
+Name: gettingStarted/images/j2se50/infer-generic.png
+SHA-256-Digest: vDQ59rkJo/Nvby2/k48Y+e6Dl6CkVfIyorOcltTUAHg=
+
+Name: tasks/task-suppress_warnings.htm
+SHA-256-Digest: djVqHtXVjuiVBiartb/NxvW2ljlqm+UEL+6XXnMeeJ0=
+
+Name: gettingStarted/images/wiz_new_suite.png
+SHA-256-Digest: wJmWmo/Z4SqK7EFBjfoeGBiqw0cYaf5m6aJH/ZdEwqU=
+
+Name: reference/views/breakpoints/ref-remove_viewaction.htm
+SHA-256-Digest: XK71ABlGco0U9RY3uccQZa+RQ+FiZRfHEhGx/U8J+lo=
+
+Name: gettingStarted/images/view_outline_testrunner_run.png
+SHA-256-Digest: qQ2j2jgTJV5f7iYT8QVF6zghhKabrVX2ObFcibPAX7c=
+
+Name: images/org.eclipse.jdt.junit/obj16/failures.svg
+SHA-256-Digest: NGu+7lhOGedenuX/amkdObZFIWveoM93NfKACZ2JZhM=
+
+Name: tasks/images/tasks-excetpion-filtering-page.PNG
+SHA-256-Digest: I+Pz/cGuCbTRVFgc5Tn11CiLJMMHhW939VJp03kEzVM=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/hyperlink_step.png
+SHA-256-Digest: VGlI4aTGW+FavpbU9/hroqWx9XrUkp4W3hMQvuEfrLU=
+
+Name: images/org.eclipse.jdt.ui/obj16/quickfix_error_obj.svg
+SHA-256-Digest: BmPrJNuOWbLSGsCveYozybbuagpgZHhnhTFF2yQl5kQ=
+
+Name: images/org.eclipse.ui.console/elcl16/pin.svg
+SHA-256-Digest: wz7nSSBJK+l2d2D4rqMzXMKkznM+AmtlSE8FT7Gs2q8=
+
+Name: reference/preferences/run-debug/images/ref-default_launchers.PNG
+SHA-256-Digest: r03286PQAMRZ5COkAV0eY1VpnbyxX/mvFiRtHIkeQF4=
+
+Name: images/org.eclipse.jdt.ui/ovr16/over_co.svg
+SHA-256-Digest: XkzS4oBCYDmj9rR+Abdtq40Hp4J2NR+3M8oZ54FQ50w=
+
+Name: tips/images/colored-labels.png
+SHA-256-Digest: p1JO3PZkd/OMGKBiWTPUncGjVnQB1xqPTqcwSNsZISY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout51.png
+SHA-256-Digest: X4lGeHFDoeRTIaagBKbKdLnwyXzoGf93Y9SjHL3rgXM=
+
+Name: images/org.eclipse.jdt.ui/obj16/impc_obj.svg
+SHA-256-Digest: PlzNf9WgoeMdmHUHlzxTsPD4WRWWSizIm8URxI4gvAA=
+
+Name: reference/images/formatter-disabling-enabling-tags.png
+SHA-256-Digest: Puq+WX5+Ek+9ly2dLTD3qYyNguOtz3D38vT2AMaMg+Y=
+
+Name: reference/menus/run/ref-toggle_breakpoint.htm
+SHA-256-Digest: CF8eRjj8BHuWyVKeKC0IVvbM+OWbYCidfd84wdRuwgs=
+
+Name: gettingStarted/images/editor_vectortest_toarray_template_exp.png
+SHA-256-Digest: ai74n31aL8FmU06JFzrowv/4NsoMv0ZDei9zmJR6qNU=
+
+Name: images/org.eclipse.debug.ui/obj16/lrun_obj.svg
+SHA-256-Digest: Lqdm4FMi+uq8K4F/OhFDha4+ZMXi0LKiFsOG9c5Xfxk=
+
+Name: gettingStarted/images/view_typehierarchy_testcase.png
+SHA-256-Digest: CdyzAj77GmoXkkaT0hvJdmOgvqT1mYEOkpga9ikcQtg=
+
+Name: images/org.eclipse.jdt.ui/elcl16/add_linked_source_to_buildpath.sv
+ g
+SHA-256-Digest: tq1UlTTzdSuNfjQCQZRcg3fZ41qQiq5PHq8lPe7/YZE=
+
+Name: whatsNew/images/ui-unused-lambda-params.png
+SHA-256-Digest: lcOP+U5jWhIMdSiOzFc1Svt/pexzJxKozf/oWTobd4w=
+
+Name: gettingStarted/images/editor_vectortest_content_assist_t.png
+SHA-256-Digest: gcS5rUzJBhx988yABBVlKFKmbjZXsrRBN6Qgb4+UQJQ=
+
+Name: images/org.eclipse.jdt.ui/ovr16/volatile_co.svg
+SHA-256-Digest: YZjFyQXkWqyaVqmIKWX5G7CrjOnEDzBwM95042eDi4U=
+
+Name: tips/images/camel-case-nav-5.png
+SHA-256-Digest: J+fIpXeD4tfcU7FPvZapsrKNqZlNNX6GKT2YIz0PjHI=
+
+Name: tips/images/typing-preferences.png
+SHA-256-Digest: E+3phAI8WjM/ftonqMwK0yL9z6IF71R5PLl1UuUYmd8=
+
+Name: tips/images/show_command_line.png
+SHA-256-Digest: huuyhT6Na/+5tKfttfpdojG4U4K/MyaNJKFCTxdj+1g=
+
+Name: gettingStarted/qs-LocalHistory.htm
+SHA-256-Digest: eJn4RnFIzVHdoIQzdndD+31oQNSFQWyxlxKt7KHnR00=
+
+Name: images/org.eclipse.jdt.ui/ovr16/enum_tsk.svg
+SHA-256-Digest: NxgjGXTFG6/vUeygzemBDsTYGjfH7iJcvBdmrMdEVN0=
+
+Name: reference/menus/run/ref-debug_history.htm
+SHA-256-Digest: T3xOUNQeE0FZegx72o1q52s5bOV91SA16Dd+OPPGYqQ=
+
+Name: gettingStarted/images/editor_testcase_error_getname_quickfix.png
+SHA-256-Digest: 8jR8VfMePSe7hF7YUeaAsu24mnnVLNVXp6g7Ued+4LE=
+
+Name: tasks/tasks-206.htm
+SHA-256-Digest: HFMiMq0kbXMNUhtGagR4JGzPoLWsg31zOu2+Y0PyDeQ=
+
+Name: gettingStarted/images/editor_myscrap_sysytem_get.png
+SHA-256-Digest: RJk4uWPzLXNkuRCN0p8AYVKL9vtN2zjdJCIo0leakZk=
+
+Name: tips/images/camel-case-nav-6.png
+SHA-256-Digest: Ypj+KuVOZsJy2idsfKIerExD8dJpCSCx+9FBi9DtZXg=
+
+Name: gettingStarted/images/active_break_point.png
+SHA-256-Digest: 60tKtg57/N6eQh7Xzwxso9H2JFILpWJRS8npV6W32yQ=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_groupbyadv
+ anced_dialog.PNG
+SHA-256-Digest: A31s9nu9iG1jtGSjNVqcbCdt+cg1QV41ZLv6e3KO8js=
+
+Name: reference/views/shared/ref-changevarvalue.htm
+SHA-256-Digest: nPR/CXo5CObqutdS5CyfuSfn03mvtZq6Ql+yKNIHmuc=
+
+Name: gettingStarted/images/qs-OrganizeSources1.png
+SHA-256-Digest: 0+qdFP+4IaswS84ieJ+g4D4GGwZqVhls60GyJ7BvbXk=
+
+Name: tasks/task-memory-multiple-views.htm
+SHA-256-Digest: QBlzwF9DzeaJ5sMi41RfvNU8ZSr39p22fv6C8ENu5vI=
+
+Name: tips/images/spelling-correction-proposal.png
+SHA-256-Digest: uf9J4TYeX/kcQlk2iVQ+Dm000i3kjjU3n/mxIn51EFs=
+
+Name: gettingStarted/images/editor_mytestcase_import.png
+SHA-256-Digest: QRnVWaVDuJg8BJE/3p2AZDTeY5gdgjEfrv9xsJkqE1c=
+
+Name: concepts/concept-java-builder.htm
+SHA-256-Digest: 3/Z/cESXx4698Knz1V/ySJtybmu1v8yEmcMy/QLsZ00=
+
+Name: concepts/concept-classpath-variables.htm
+SHA-256-Digest: TM5+xkKqE7wKZ8Xqjs6S7LREGMe6tqzZHz+xFiVEqdg=
+
+Name: contexts_Debugger.xml
+SHA-256-Digest: 3047xJZl1SrMVbsewsu5DYeTPj55gRYTIVK8JJ/wDFs=
+
+Name: tips/images/advanced-highlighting.png
+SHA-256-Digest: GRcRwLx5KJEE50YfknDvolv0DYCRc+4aCzIU11tT6C8=
+
+Name: reference/preferences/run-debug/images/ref-string_sub.PNG
+SHA-256-Digest: LPi8pbsJGuBgS0XiNBHEc2895lXQrUXAU57xQ+Xpywk=
+
+Name: gettingStarted/images/editor_vectortest_toarray_template_integer.p
+ ng
+SHA-256-Digest: bk4otFhTj92rA2N00UTKnMgzcEmVijeFikM5czrcu94=
+
+Name: images/org.eclipse.debug.ui/etool16/debug_exc.svg
+SHA-256-Digest: lXhdGG1baEm5KVS4w+2Q15kyqTHgixodeJRn2QSE5Jc=
+
+Name: topics_Tasks.xml
+SHA-256-Digest: /42chcEO+irzHgOllm7Fu3YC7+p3CU5Gax6eTpGHg0w=
+
+Name: reference/views/console/ref-format_action.htm
+SHA-256-Digest: RMm0L9uhpg0vOiukE9/NwS2oAI1m3lc3QJfKmrYB0Fk=
+
+Name: images/org.eclipse.ui.editors/etool16/next_nav.svg
+SHA-256-Digest: yQCfnPr5Pqej1W/Ye1I/qppxSFHEY6lHX1NavpqTF4o=
+
+Name: reference/ref-keybindings.htm
+SHA-256-Digest: ShiiTOCZqvZTjXoujOfpqzdYVzVy7jv9PGxzxYSi/fw=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/warning_co.svg
+SHA-256-Digest: xgXnxK+YeIC86z2eOwxKDKlQ6QikouYt/CU1KzPc9ko=
+
+Name: tips/images/file-associations-page.png
+SHA-256-Digest: ApUKXGeHpqt8/fui4ROM2Kfe3pB6x3l9CwUTtxFAELI=
+
+Name: tips/images/package-abbreviations-on.png
+SHA-256-Digest: D979Ll5jH+2q1MVA7n8nU3hwuW8JuJEEKD0Vfj83eMU=
+
+Name: tips/images/sort-by-def.png
+SHA-256-Digest: KnQCEsQ5qKJesO0xbnXKwupXOUk5TC/Ufm9A43vnTlQ=
+
+Name: concepts/clocdbug.htm
+SHA-256-Digest: 8Da9CwKK6148vIhnUTjlILxYDsbvwlUAAeiKiN3Qb8M=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/owned_ovr.svg
+SHA-256-Digest: KnAkjpaWFk+RZ4YAvtJKwmtcmaJyGwPSPRQrgILnkBA=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/installed_ovr.svg
+SHA-256-Digest: GY0Q+2zIHZymOM0zQ9vZyq2+yX9FH257UXk7u5Nd6X8=
+
+Name: tips/images/quick-fix-create-method.png
+SHA-256-Digest: WRAlG8nndbKWpWWF5leiBj9j7FpqRVYC2fLRHQqEY2E=
+
+Name: tips/images/code-assist-anonym2.png
+SHA-256-Digest: T7rRmPew74PQC6zhFNCacNdctZkdymkq/zqfE6KnRR4=
+
+Name: tips/images/localhistory-restore.png
+SHA-256-Digest: YvTSH1WWcEpBAKWLv3a72jXxbX+uKzVBVa1OBl0K8vo=
+
+Name: reference/breakpoints/images/ref-breakpoint_exit.PNG
+SHA-256-Digest: ON0e/M8ILWpOwSo/5eAdJ9rEKDMHmA1k1dZiXrzPVWU=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout23.png
+SHA-256-Digest: Jjy8xJrnY0xdXGVSvHdpx0GAKU9oBxb8qS2muDx0sZI=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout66.png
+SHA-256-Digest: 8j8E3dNJ9CyegStCwudZyn5+Zx8bgjhU+nis3Zaa9jI=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/conditional_ovr.svg
+SHA-256-Digest: YaNxni64aLOwu1XoPCQvdu62jVkF03TMsUMfs7bAe8M=
+
+Name: images/org.eclipse.jdt.ui/obj16/imp_obj.svg
+SHA-256-Digest: HEAT9dHfanKGV7tnsKH1GIya/RBHZ6R/t435jxgVJmw=
+
+Name: images/org.eclipse.debug.ui/elcl16/skip_brkp.svg
+SHA-256-Digest: AkOgfb9aRdHue3BxwrlsJsVVjymyiAarvPfQ2y9fhfE=
+
+Name: reference/views/console/ref-show_err_action.htm
+SHA-256-Digest: fnEcPAltb7S6Jp6XWcFZwUbel3A75Jq+e6lkdEanR24=
+
+Name: tips/images/folding-preferences.png
+SHA-256-Digest: KLIc/umA3x/tCk8OYfVcjzRiDkychAtLFH0M2GHV5dk=
+
+Name: reference/ref-properties-compiler.htm
+SHA-256-Digest: NKzzQgIzCYtWCumQCwZjsisou76tScPY3Jrr4IQWXEg=
+
+Name: tips/images/organize-imports-on-save.png
+SHA-256-Digest: wcpv4w8Yqom66IZ6rOFSjE0DDTeUUw02nRT8T6ur5Js=
+
+Name: reference/menus/run/ref-add_class_load_breakpoint.htm
+SHA-256-Digest: TWgcM/pHDeh/gk/g6qIbbIt16rUxMlXWGYYZOgmLZl4=
+
+Name: tips/images/step-show-methodresult.png
+SHA-256-Digest: krxm+D2p6VFZkUroXcYY3tMwmAQCcx4X/8pRwVf62gs=
+
+Name: reference/preferences/java/editor/ref-preferences-folding.htm
+SHA-256-Digest: 6GXRkKJGJmzBjDByZD84Brc0Yl4vORhX4XJI4v9yDoA=
+
+Name: cpy.png
+SHA-256-Digest: vGSPFWIX26gxUjveDnMcE49o9kS/MsOE/a05EgixQWk=
+
+Name: images/org.eclipse.jdt.ui/etool16/newclass_wiz.svg
+SHA-256-Digest: EP55yzRjkAZfhtPLrWijTCV15HzVRYTIAIm3FXWfaCk=
+
+Name: gettingStarted/images/search.svg
+SHA-256-Digest: mHKA8dZpB5koA1KEvlDcVvF3hC4kpImo+NmuQdxADJY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout24.png
+SHA-256-Digest: 8gjq87/Hq3J6P1sM93Yi6L4AeMoeHYWEzdbFYSdJLUk=
+
+Name: gettingStarted/images/view_debug_removelaunched.png
+SHA-256-Digest: fUTpYhx/OBKa7u2bmI3V/S3NYqhNlSPnVcGBXS3PCQs=
+
+Name: reference/preferences/java/debug/ref-primitive_display_options.htm
+SHA-256-Digest: AvkpidQWf4qEmwID1i8tpA+Cn3vvApU5r8oz0j/ArR4=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/word_wrap.png
+SHA-256-Digest: 93slluMKZTD87vofaUNljOMWS8jw6B4k3H+Cnbgwn0w=
+
+Name: gettingStarted/qs-junit.htm
+SHA-256-Digest: DtChGEWcc6nVQAiudrF9KDZdsJb4Ija6e9DWYDv8t84=
+
+Name: reference/views/shared/images/ref-changeobjectvalue.PNG
+SHA-256-Digest: Xd/ciAATaYjHQuhM1n7f/5goqyclY0AX8rZCI+wnKcQ=
+
+Name: tips/images/quickfix-create-for-loop-collection.txt
+SHA-256-Digest: j8eRbif79BQdnhy6GsC7M9rhrW5JOsmYg7kj7nDpdQs=
+
+Name: reference/breakpoints/ref-enabled_option.htm
+SHA-256-Digest: nx3l4DfE5xk8LipsbjGwG5uZ/J0LWOcuI/CztfHFxjc=
+
+Name: reference/preferences/java/appearance/ref-preferences-type-filters
+ .htm
+SHA-256-Digest: dH00BE80HiKc/KmyysK2CX2AlTfLZxvBGTuDNuBaOoI=
+
+Name: gettingStarted/images/java7/combine-catch-blocks.png
+SHA-256-Digest: avcb4OrvED+l8k9F53D10MTI62fScELRzxK8s8NPQLQ=
+
+Name: images/org.eclipse.jdt.junit/etool16/new_testcase.svg
+SHA-256-Digest: WYOY3Rwcx0Z1gSa+YEvWpvXyDm5x5Lcie81uQDHqZIM=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout40.png
+SHA-256-Digest: a6D0nAACdrEB9sCt+T5JsUjbekCnRSP8P4Jyl8Eosno=
+
+Name: images/org.eclipse.ui.workbench.texteditor/etool16/block_selection
+ _mode.svg
+SHA-256-Digest: HYlZQoF4u0yBNu7K1hPJYyxZFGeLZc0VPg4d+WQUukA=
+
+Name: tips/images/inplace_outline.png
+SHA-256-Digest: zjAXu3IwQFs5yL8DDWWstIhV3lcNPVoklPo8FAE986g=
+
+Name: gettingStarted/qs-with-java7.htm
+SHA-256-Digest: bbXczkSrIDmHIyhRoJjER+Kmx5yjDCy2g9vypIjG+58=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/jdt-debug-edit-logical-struct
+ ure-context-menu.png
+SHA-256-Digest: 2PTDV9umi71k2iFXJsmGYULd7+zH8awU1/49Ytq3zrk=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/stop_in_main.png
+SHA-256-Digest: hvRITTLiVM7z2lQ0xA2tkaa2VyLVwLTOH2wvmgpp+hk=
+
+Name: reference/views/debug/ref-stepreturn.htm
+SHA-256-Digest: wDKoXTArZwDop8jsrVe/Zm05WfI4fY2+gyCPGSj6/KQ=
+
+Name: gettingStarted/images/previous_searches_dialog.png
+SHA-256-Digest: f7TTQE7mDHnzEydcWKdmag+0J3zUadZn+jamKSiMky8=
+
+Name: tips/images/toggle-trace-point-run.png
+SHA-256-Digest: AqdQzEfUPYiabfQJAEOFxr4lMOzfKkLZCcCFgUORFHc=
+
+Name: reference/ref-jdt-actions.htm
+SHA-256-Digest: t0DElHUCaCAOOr9MR2Rp8driewHfyz/PHK7kIhcn/Yo=
+
+Name: reference/views/breakpoints/ref-entry_contextaction.htm
+SHA-256-Digest: O1RGTXSR6WtfpBVqkcSHMryY1hg+1eXvRrjZMJd741Y=
+
+Name: whatsNew/images/ifelse-to-switch-null-after.png
+SHA-256-Digest: q0LU/aXrZC+g0TtSwlAFVoBcttGrmK5OVPIsaq2+mms=
+
+Name: gettingStarted/images/view_console_noarg.png
+SHA-256-Digest: KGUw9VsHXv6tsnQ507RBSrfEHMz5yO5PKm4XzsLF7yM=
+
+Name: gettingStarted/images/quicktype_dialog_setup.png
+SHA-256-Digest: JToGuy/BRULJvGReVS0NyirgYzkbPZeRhK3xuj12JOI=
+
+Name: gettingStarted/images/editor_vectortest_for_template_exp_e.png
+SHA-256-Digest: yZmWhtMqqLij4w4cOm/863UC/TWYnPfo2D83oXbVv2Y=
+
+Name: tasks/task-stepping.htm
+SHA-256-Digest: B0RXeaSYhIeWEd9708ObJ3vc2LGa/hoSPlRChS2IzNE=
+
+Name: reference/views/debug/ref-editlaunchconfig.htm
+SHA-256-Digest: bxS+XoLajV6pu2cd2XqQTmvGHnTjtA891P4Hkp7RC7U=
+
+Name: tips/images/code-assist-fieldname.png
+SHA-256-Digest: If04nGTzGC91sRvHZD8ypeYJg37ZYnjvIb4wyqA381k=
+
+Name: tasks/task-add_line_breakpoints.htm
+SHA-256-Digest: 7hKaKYbUnYQfM5/jpN/AxvS+s+aBqshzj5jbc6s+J2I=
+
+Name: reference/views/display/ref-clear.htm
+SHA-256-Digest: EZ60aPZjobb9hyplvrVxmqvUU47FGP1LVZ0DFYRajfc=
+
+Name: gettingStarted/images/view_search_runTest.png
+SHA-256-Digest: Cr19g9HkBs1FUQrnIuWMV4dv5DOMvlEw1I4sHfvBeBY=
+
+Name: images/org.eclipse.jdt.junit/obj16/test.svg
+SHA-256-Digest: ter4O/I9zYhjxz6h6LzQQ1+kFO7zBkA3gm+VsrFzI1o=
+
+Name: reference/views/ref-call-hierarchy.htm
+SHA-256-Digest: kOb54yZEVWy3W+XZiaMm0M/32ifQarp6CPOratDQkaI=
+
+Name: reference/views/shared/ref-forcereturn.htm
+SHA-256-Digest: LDjNSunxU1h2WOX5WyNb4G9oeu0fH5qqhdV5NNDF0Bo=
+
+Name: images/org.eclipse.jdt.junit/eview16/juniterr.svg
+SHA-256-Digest: I5npDUCUvLgLKMXRXx10UWcDriNRDSYs/u+ZXOGQn4w=
+
+Name: reference/views/shared/images/ref-find_dialog.PNG
+SHA-256-Digest: EDfhdb6tsc68AhsC1lJfGT9OaAZ0hbFFOhEdlf8Sy5I=
+
+Name: tips/images/code-assist-with-import.png
+SHA-256-Digest: mBHta4Igw8HEhKs60J8QNJrKrb8VB6UX18wUzvWFV8s=
+
+Name: tips/images/convert-to-method-reference.png
+SHA-256-Digest: BJBoML+jCxEZiKwa6UQctEDXXNRShmfxFKg/pqPKdJQ=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout32.png
+SHA-256-Digest: GQU8FCdKF+mXSai7cA5vexfsMp/Y5AHbfYUXO74CQg0=
+
+Name: reference/views/console/ref-open_action.htm
+SHA-256-Digest: bCSMFHfh1BkNXgHS5NrlfI0cBWpFJ6XL/El9QO7bD8I=
+
+Name: gettingStarted/images/editor_vectortest_problem_hover.png
+SHA-256-Digest: H29axJfBbz0agJ0ciNsNeFBNMb9oEa+FDFK2W4VRiZ4=
+
+Name: reference/views/console/images/ref-open_console_menu.PNG
+SHA-256-Digest: B5iaBylT7emUlEMxzNID1Aw2qy2NuSJGtRcLN/I75+0=
+
+Name: reference/ref-wizard-interface.htm
+SHA-256-Digest: ktDmUPwIyQVd1lrmaYJONpJLt35iRZte06rKxwgrhUo=
+
+Name: tasks/task-ensuring_switch_completeness.htm
+SHA-256-Digest: zW9cIiFEEM+qe2LQUaOrjvUN80vHs+yZtl3m1B222j8=
+
+Name: tips/images/quick-fix-localrename.png
+SHA-256-Digest: +0qdRwrwtlnuUxZEV7KzDCFsCnADBNkmfSDHSVLGQIM=
+
+Name: tips/images/quick-assist-remove-surrounding.png
+SHA-256-Digest: MFCSHo9v/h3JhgneNLEkvN9czFpe2xUhzOArCu179xs=
+
+Name: reference/breakpoints/ref-suspendpolicy_option.htm
+SHA-256-Digest: XKi2inDWJzenvVcChwbHeoue4VtMOW06DSQC2eUTrL0=
+
+Name: tasks/task-improve_code_quality.htm
+SHA-256-Digest: WbMz0injNuXcxQWS+H1RzPlRo7EIX9r2AW8ckUUQVMc=
+
+Name: images/org.eclipse.jdt.junit/obj16/testfail.svg
+SHA-256-Digest: vYyG5M9Gkq+YKItvy+yXROLBBsOrnFex0XJ61u86cNY=
+
+Name: gettingStarted/images/j2se50/autobox-coloring.png
+SHA-256-Digest: +X+eRwIT7nkatfD7T9nBva9ncdbZoOcNnR8wpqtJUwM=
+
+Name: tasks/tasks-73.htm
+SHA-256-Digest: 8Z6Osia09nCXyHvC3Q6n5/lTghMKzrTQ+Gf81KHLEXk=
+
+Name: images/org.eclipse.jdt.junit/elcl16/select_next.svg
+SHA-256-Digest: bXmk1kQUKXs/4MldBPQLQLj/10xknKGPoCoNhmApQBo=
+
+Name: reference/views/shared/ref-showstatic.htm
+SHA-256-Digest: WbOT72dC0S3n6Vx/Y9hxhzhKpR5J5RGWiBi1YOrwixE=
+
+Name: concepts/cremdbug.htm
+SHA-256-Digest: xLZRCr/eDNp6xmHnRuKZf8P4BqB0mQ7wDX3pt5I8jkA=
+
+Name: reference/views/display/ref-debug_shell_view.htm
+SHA-256-Digest: YzwjTQYCv++XWbYz3vRlebONvnJNome3stNCPCK8fV8=
+
+Name: reference/preferences/java/editor/ref-preferences-content-assist-f
+ avorites.htm
+SHA-256-Digest: VwfxTI7r084XdKogw4WwJI0T1Ypmnx3M70qEfE/Wp4I=
+
+Name: reference/views/debug/ref-filtertype.htm
+SHA-256-Digest: iH9Sv5mtT7vnGjGC3PbvS6ax4MjDGLylvNxjwquX4xo=
+
+Name: tips/images/convert-to-lambda-1.png
+SHA-256-Digest: 2Pd4Uon/4ibDV/lHk75xw06mt8Go7k+6WHcLxpLis6I=
+
+Name: tips/images/mark-occurrences.png
+SHA-256-Digest: o/zW93R0kcNENAGRJ6QhrL3UrFWdSo5qvKB2UPdm71s=
+
+Name: whatsNew/images/compareObjects_Results5.png
+SHA-256-Digest: +3nMvf5HMFlncrjXR7OwUmUkY/Zphb9QC/9qKbyVzdw=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/exit_ovr.svg
+SHA-256-Digest: vR2FKlsbNncY5MR/3iguPkGhewJBtiFTsEoAptqmVkM=
+
+Name: topics_Concepts.xml
+SHA-256-Digest: 515Hb7vcLDMANdIwAQBu2T3CM5r+T8dV2zQptm+Ljgk=
+
+Name: gettingStarted/images/view_variables_1.png
+SHA-256-Digest: YSZz2t4qcyYEiaqAjpiviV4aGBXajrE3zGVVQ4xrbYU=
+
+Name: images/org.eclipse.debug.ui/elcl16/det_pane_hide.svg
+SHA-256-Digest: WcGsONLJZQ2eDvc50FvIai1FYZCAB1nAUFbZVsln+Cs=
+
+Name: images/org.eclipse.jdt.ui/combined/exports_packages.svg
+SHA-256-Digest: P/CA5IUudNBc8Gl8FiQ1nEVnMXpdJ6qlzr+rcy+UzdI=
+
+Name: reference/preferences/java/compiler/ref-preferences-javadoc.htm
+SHA-256-Digest: Wylg3viAeryegoMmG10OpOcXdLhwVfz0EiphqKVLWyc=
+
+Name: gettingStarted/images/java7/convert-switch-to-if-else.png
+SHA-256-Digest: Fk8UgQBy2R313BdMl82ncAVMFrME2kNPykRGt9v3k3g=
+
+Name: images/org.eclipse.jdt.ui/combined/system_module.svg
+SHA-256-Digest: uDjxX6+Yb73sPEQRLUq73r0LExUdxjWGcaE8i15UkSI=
+
+Name: images/org.eclipse.jdt.ui/etool16/newpack_wiz.svg
+SHA-256-Digest: 7wg2TidTUUogwAn2u2EiDYCav23M09CrPaNxX2BTzfM=
+
+Name: reference/ref-java-editor-code-assist.htm
+SHA-256-Digest: /dPvjdzRiJOkdD4HIZpE0o+dsvdUf4O8kKIdP5RZd2E=
+
+Name: tips/images/new-project-with-ee.png
+SHA-256-Digest: j+mvoHPKR+a1jAmoEzXFaWawiLnWT/gQ/BiMYpghTgs=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/def_vm_args.png
+SHA-256-Digest: 2PJy+kfPe6Np1uxtkyBpv5mm9Pm9v7QY5jfOpTQCJ+A=
+
+Name: reference/views/breakpoints/ref-workingsets_viewaction.htm
+SHA-256-Digest: /MiQKPBxFQlaad9ZvqHa1Ge1aHT6XDF6EDqk9oaxEwk=
+
+Name: tips/images/substring-code-completion.png
+SHA-256-Digest: n7yfKSos3fvXB0eXQY61iQsJLj/m6JivzOo+lFY6eAw=
+
+Name: images/org.eclipse.jdt.ui/obj16/int_obj.svg
+SHA-256-Digest: gezJi7ypZjKp/L/XeqDWR8GWktho5kXbYEicxFDTURw=
+
+Name: gettingStarted/images/editor_myscrap_display.png
+SHA-256-Digest: Cff5FDJoiK1i6rilCHgQHVsL4FBXyjVOHq2+TgSbjEQ=
+
+Name: images/org.eclipse.debug.ui/elcl16/suspend_co.svg
+SHA-256-Digest: XC6wkv02mBKTI/9qDkLoz9/TnEqEgaMXgkmeFD0M0e4=
+
+Name: tips/images/matching-brackets.png
+SHA-256-Digest: ykJkAFlsqFYwWc3XxMXfitvl1mn6yF/z5kpgvGl9iDQ=
+
+Name: gettingStarted/images/editor_mytestcase_moved.png
+SHA-256-Digest: 50ayZbFHRPuEk5kUeRrWWWUcFK//rMNZS6aSXp3Nr98=
+
+Name: tips/images/hierarchy-lockview.png
+SHA-256-Digest: DK2TXV6KGvsXjfkDNzbiuMuEfisxaP2RuZnzg2yKEYI=
+
+Name: reference/ref-export-javadoc.htm
+SHA-256-Digest: s5B/r43ksv6X9JRM3vGnGO3niBPYUZCzSsi29fkBufE=
+
+Name: reference/ref-java-editor-formatter.htm
+SHA-256-Digest: yz1ftLt8TIbrDzvKxKtEoBIFMfFC+NLNiPGgq3RC9bU=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/error_obj.svg
+SHA-256-Digest: NwrXbzfe8smSnmlSqIE9rg2R4/AhCNA+XazztmGkzIk=
+
+Name: reference/breakpoints/ref-suspendsubclass_option.htm
+SHA-256-Digest: Y2JGCmbwB9A10NFz862aWIm6NkHdsTW+aLDGaEZifmI=
+
+Name: images/org.eclipse.jdt.ui/obj16/cf_obj.svg
+SHA-256-Digest: wdI0EVTsvEuWuBW888zZuI03WY6Ked3T7PnBQdFhiZ0=
+
+Name: reference/views/console/ref-stacktrace_console.htm
+SHA-256-Digest: 0YyXT98HmRCua/WukRl0XZ9o6PdMtfjCrXNm0Zs2MZg=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/jdt-debug-show-logical-struct
+ ure-by-default.png
+SHA-256-Digest: 2LCUXjo4gc715CFlGFiFBvVP+MfrFRFu9Zo/JBKEgqw=
+
+Name: images/org.eclipse.debug.ui/obj16/stckframe_running_obj.svg
+SHA-256-Digest: YptVNL14fiDSvJKR2Q4VLMuMhYUCAufV8se44qXgYaU=
+
+Name: gettingStarted/images/java7/select-ee.png
+SHA-256-Digest: yXW/SSdfODdTF2S7U9g7a0H677oLtBbPRn9V9NWZm3w=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/context_menu_launch.png
+SHA-256-Digest: /QcfM9Pv9qQ2u0gL8Klo4F5aLIlXk5E40Yo8zi63Pp8=
+
+Name: reference/breakpoints/ref-modification_option.htm
+SHA-256-Digest: fwN4FkqYhLHm4fOqDxEzT3XkOp/dFVtK7z/F0zb2iGk=
+
+Name: images/org.eclipse.jdt.ui/obj16/occ_write.svg
+SHA-256-Digest: ijHK01B2043Z4AGPGF1SGui8Gu0VbtVL8ZDGfq+yIQA=
+
+Name: reference/views/breakpoints/ref-removealltriggers_viewaction.htm
+SHA-256-Digest: +Lse7x0WB0OsYdCUGvXyeR0BPmvDm8JaxpcRV9wwsYQ=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/watchpoint_condition.png
+SHA-256-Digest: HKTAZq1MxhJTuhp3V5Du2aShNC5WGIwEDgrbBDM+T10=
+
+Name: gettingStarted/images/edit_undo_refactoring_menu.png
+SHA-256-Digest: kyhIxRkwmqP7OZ4gYIRtFswTcxJeMD+1jBNjm7VAnFU=
+
+Name: tasks/images/task-memory-link-panes.gif
+SHA-256-Digest: sstlrUuU0dc7VCpYbAYWsOYZ1hMVNtcyGz/24JQdLpc=
+
+Name: reference/preferences/run-debug/images/ref-lcd_string_subbed.PNG
+SHA-256-Digest: +SzeN6lp7rIut41STU64TSxn3LiFiXBGkVPr1RtvyW4=
+
+Name: reference/views/shared/images/ref-detailpane.PNG
+SHA-256-Digest: MlpT4rnnxO3zoikj7R3qCp0JoNHe48I315gpcLegDpY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout25.png
+SHA-256-Digest: 5gO2uGuRV0RktUfpZu4q0ZRPLyyb7VpMXbc2GsjTwYg=
+
+Name: reference/ref-toolbar-run.htm
+SHA-256-Digest: E7nJIHtIKxi8YPIYoj6E+e3kWhrqHNX5YMeaA3SBqVg=
+
+Name: tasks/tasks-debug-launch.htm
+SHA-256-Digest: kfWeTNPK0K7xen9rZusZ9d6ntdEHCnhk41cPNduvwec=
+
+Name: reference/views/ref-view-javadoc.htm
+SHA-256-Digest: N+aQyY8U8FCmZjm7w63TmJ/fPve19gIJG2466dt7iQg=
+
+Name: tasks/task-memory-remove.htm
+SHA-256-Digest: T7gCxzMIrQhf2Dg6UVddcphbsQtqRql/olsMD5mO/Eo=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_small.png
+SHA-256-Digest: kPCNgu2vElSPAM73mkrTON1ZFLc+E5xFuEvM7ef0riI=
+
+Name: reference/ref-wizard-refactorings.htm
+SHA-256-Digest: Tr4QztN+ZvFsx1/TcwUFIRZWO0afYfIo/bJujNW2+iw=
+
+Name: concepts/concept-refactoring.htm
+SHA-256-Digest: bM6U/J+H60W/9xVagfXEaMtwJWEOWN7n2AHoMxG9JE8=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout31.png
+SHA-256-Digest: BmoyTtaUohOlf1D3g+FzvlOX4sww4ufbUum8xLrrIhg=
+
+Name: images/org.eclipse.debug.ui/elcl16/resume_co.svg
+SHA-256-Digest: gxdjENyMciO57aThA77T+8mSbKfNeuI+G9HkaykzZUA=
+
+Name: gettingStarted/images/editor_vectortest_content_assist.png
+SHA-256-Digest: BCBDfXwe6+6KNVHl4inyJwGAx38g9W75/+Ssg3LCbEc=
+
+Name: whatsNew/images/pattern-instanceof-after.png
+SHA-256-Digest: NK77DcSFKuuG0V/3O8GQ2qY4McSQInmQQMBfnUVW9h4=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_workingset
+ _dialog.PNG
+SHA-256-Digest: zUEZt2rtPjUDHh/FNB0ZE/jh5uNQ7UAxg6ZiaWq5dgw=
+
+Name: images/org.eclipse.jdt.ui/obj16/java_model_obj.svg
+SHA-256-Digest: qrvCzOA/d/MmXpqguawaV428D1IkP+jR6MLu3O5MqWE=
+
+Name: reference/views/console/ref-removelaunch_action.htm
+SHA-256-Digest: bysQc+sTY5fABOltbkkWADRGG0/LUxvgXKBwC2PRp1c=
+
+Name: images/org.eclipse.jdt.junit/obj16/exc_catch.svg
+SHA-256-Digest: 1rBkf7awXCRAB9YzVm32R2BCxBV32LF0VKduNFF5+tc=
+
+Name: images/org.eclipse.jdt.ui/elcl16/localtypes_co.svg
+SHA-256-Digest: f7BSZBkd2VDpsZLmtVSOSOaJAgjsf4bv++3IfbKC528=
+
+Name: gettingStarted/images/packagefolder_obj.svg
+SHA-256-Digest: RqQ+JuydycsgTLuNvoUO7KYAxhuMe7LXoTL5bSnBOpc=
+
+Name: gettingStarted/images/java7/twr-example.png
+SHA-256-Digest: 1s7eysR9ZchMrEkBgXt9IdBhZ/relo0tVlFCVGGI7fs=
+
+Name: gettingStarted/images/icon_junit_successfull.png
+SHA-256-Digest: krEG6xbhUX32gW37Wov57nzoRbxBXZSNvnUspGdjsUI=
+
+Name: tips/images/hover-on-lambda.png
+SHA-256-Digest: 3iIPRp5J/FbCjjihFcG7vrq0L7BGymToUEgxaeM8UoU=
+
+Name: gettingStarted/images/pref_editor.png
+SHA-256-Digest: R2HlgZ21jtyHbetyxTTcQ6866BLXvyjMTzWSIHx8efQ=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/class_obj.svg
+SHA-256-Digest: i76Xt3fWZBfO3+/mZ9CJqFt8h/Y4GAcxRnBTvl5Mu+4=
+
+Name: gettingStarted/images/select_java_app_dialog.png
+SHA-256-Digest: 8elT0F5+nkC4vF1PwdWx6xdVAsZeZSf2qY9UDF1lKcc=
+
+Name: reference/ref-apt-factoryPath.htm
+SHA-256-Digest: WLTdPltfGgEQfDF2k2Np9I3HxRFHYdO++t9CwxAl9aI=
+
+Name: images/org.eclipse.jdt.junit/prgss/ff4.svg
+SHA-256-Digest: AxB7UD5wsS+glGIhQFxxo1BCwiZK75LDPJDjsLKhUgY=
+
+Name: images/org.eclipse.jdt.ui/obj16/javadoc_location_attrib.svg
+SHA-256-Digest: sQ6U5pImulAAh0QmtwjIh8ex3W9rFtHQUY5NjAVJMBE=
+
+Name: tips/images/quick-assist-assign-statement.png
+SHA-256-Digest: CNjrm0nAN8QZYxtbnMoB0WHjlbtiBfQF9uzd5Wc7A4s=
+
+Name: gettingStarted/images/restore_local_history.png
+SHA-256-Digest: EVoD28JDmbUixWOUmFAXoWyT2g7bnfiuJX0+0aKCiR8=
+
+Name: images/org.eclipse.debug.ui/obj16/debugtt_obj.svg
+SHA-256-Digest: zzoAIkWwDM/dx3CvtkMjSU2IyeYuB51M/QP9xd5r4d0=
+
+Name: reference/views/breakpoints/ref-export_contextaction.htm
+SHA-256-Digest: 4WQZM0r0PtfP1Yqg/k+ft+dPQvOiTmHdZsN8UWPaYd0=
+
+Name: images/org.eclipse.jdt.ui/ovr16/run_co.svg
+SHA-256-Digest: SoCAF0J4ZA4fS1l1vpY4SB1y62oJ0EMRSP869EJkTAY=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_modcontext
+ .PNG
+SHA-256-Digest: yrZhWX5U3UzXAxb3v6uhhCeM2RcxbxohU6JorT4BjkI=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout15.png
+SHA-256-Digest: 51T+yXLf8vl8qP525t1YxRhfhLweRrEi9cG3w5mXs+Y=
+
+Name: reference/ref-dialog-working-set-assignments.htm
+SHA-256-Digest: vRrcpbiJDJgr5R36DiMaA0UVcMbB9TvK6kqGIt4P36U=
+
+Name: reference/views/shared/ref-assignvalue.htm
+SHA-256-Digest: IEvjlJeH1PlE1F5dzcXh4s5Ix6zIQK/8p4tKYw/gpHI=
+
+Name: reference/breakpoints/images/ref-watchpoint_mod.PNG
+SHA-256-Digest: JLuukpark/4MDCtpUCNtGM1V/JEHp4knFiXT+BWdmBc=
+
+Name: gettingStarted/images/add_linked_source_to_buildpath.svg
+SHA-256-Digest: /pN6uzTGwoNVLxu0zjI8NTbHk835ah9FjwnWlGDfGx0=
+
+Name: images/org.eclipse.jdt.ui/elcl16/clear_co.svg
+SHA-256-Digest: mNV5AUFwslXtAZwbdToZ+q5LqF2k8tgs+MFQkeFZRSs=
+
+Name: reference/menus/run/ref-toggle_method_breakpoint.htm
+SHA-256-Digest: sT2tEJvs84tTSIVHikWVP27ihmOSNEsZ4rRcHyQcEFQ=
+
+Name: tips/images/new.png
+SHA-256-Digest: CuZkZILwBg3wNZudhYao8vrfg3jMg2oxpfZHDcl96rQ=
+
+Name: images/org.eclipse.jdt.junit/elcl16/hierarchicalLayout.svg
+SHA-256-Digest: PtLPAQbP7CZ195clq062PmerScIVJEnlHKK7VeBacfI=
+
+Name: tips/images/enclosing-brackets.png
+SHA-256-Digest: aCi60yowcROuGPG+YFwB+XQ2adsKEhKQhxgL0TvmFe4=
+
+Name: reference/views/debug/ref-layout_automatic.htm
+SHA-256-Digest: FDO4e8k2KJ2Gtz3ZxQ/GXOCcGukAater7pHxIvi+klA=
+
+Name: whatsNew/images/ifelseboolean-after.png
+SHA-256-Digest: NT0/Rrvfcvc0sLoT3oeejVbFgpQhxgomnCT833sAp4c=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_multi_fix.svg
+SHA-256-Digest: d7RWWnNLeAJThQwJKTSZqjsipqnDlnyDumz3UI7st7c=
+
+Name: gettingStarted/images/editor_testcase_error_unsaved.png
+SHA-256-Digest: dDcil3jxQ/rti23grDsSr9a6VZzvPDEARwcRDJq3NBg=
+
+Name: tasks/task-view_runtime_exceptions.htm
+SHA-256-Digest: D9wr1cCPzLReO4Ym1Bcny9I1v5pxBiB6bfKNhWuBj18=
+
+Name: images/org.eclipse.jdt.junit/elcl16/select_prev.svg
+SHA-256-Digest: 0IohA3UPe8+OpPB+70VNFAdjuB3GAU6jcWRsClXl+ss=
+
+Name: tips/images/content_assist_participant.png
+SHA-256-Digest: oCq/cWoVzUzeF3RnnfeEPb1CI86FikA5B7gX3ABzxiY=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_linked_rename.svg
+SHA-256-Digest: d67LzJDnNA2IGQ82JoDpMFXWf1By1xUoLsBkHVS2LgU=
+
+Name: tips/images/null-reference.png
+SHA-256-Digest: vxn7liOWgRHDKaFkcwjtzxrqicvZdzciL2R1jeRcuso=
+
+Name: tips/images/packages-compound.png
+SHA-256-Digest: cB7JGIdq5mubjbgGFlbW1FoItl8L4elf1q4rzp13pOI=
+
+Name: whatsNew/images/markdown_javadoc.png
+SHA-256-Digest: VtENbqvl7ndhAkACtB7Y/FyMi4YkIuIdUnhMSaepSm0=
+
+Name: reference/views/console/images/ref-removeterminated_context.PNG
+SHA-256-Digest: z3iwCQJv7NFTfPYqnNTXwlliFvdoaGxflI1MsYhGM/I=
+
+Name: reference/ref-menu-file.htm
+SHA-256-Digest: RM5b3Q8CcDhzNOBl63j8Kkz1mHC4sZEeAJLvRJ05rB8=
+
+Name: images/org.eclipse.debug.ui/elcl16/rem_all_triggers.svg
+SHA-256-Digest: prKVoNeLjN2QFpqo1bkwP2Y6DcqQbfzXaqar92RMeBg=
+
+Name: tasks/task-executing_an_expression.htm
+SHA-256-Digest: 723rsmhpU+9Q5rqdGUrFA6+1WEkJub5kg03XpBQp0Hs=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/method-breakpoint.png
+SHA-256-Digest: 2RkZLsHut2bWQMgOX638RTx2YBwY32yyOI9D6sAEi3Q=
+
+Name: images/org.eclipse.jdt.junit/eview16/junitsucc.svg
+SHA-256-Digest: isTi7DAkiF1c/e9GDxhx6nlZ4TzmlD7uGnlkA6QyQ8g=
+
+Name: gettingStarted/images/view_problems_goto.png
+SHA-256-Digest: kJEqYiJXZcTp2dNgr0rTl3hckRg0Mjx96K+dfQ3jlIc=
+
+Name: whatsNew/images/sealed-circle.png
+SHA-256-Digest: IF/dp2GdSct4bKZnAjjWH/86zNBJxkcepihZkSosueI=
+
+Name: tasks/tasks-74.htm
+SHA-256-Digest: w6YClrNglxIFb1K7HLUwHTdW7o5EZZ3t6NT3exPjNK4=
+
+Name: reference/views/ref-view-outline.htm
+SHA-256-Digest: gn4H1mA6JFBf9GSNWOFI8cSN4ectUWF5ls/6zbiGxdY=
+
+Name: tips/images/project-specific-settings.png
+SHA-256-Digest: 1I29I6geol99XNDixSlGNyDNaL78kjpEnr3IIAUtTZA=
+
+Name: tasks/task-memory-add.htm
+SHA-256-Digest: ZD/pUDgEtzgLPBDvo96p3u0WF5oXGocl3ut0f1ceIKg=
+
+Name: reference/preferences/java/compiler/ref-preferences-building.htm
+SHA-256-Digest: 7JyzHxriRxOokzc2hfUM1vR5ogyR5bw/2sCVmfPn6NE=
+
+Name: images/org.eclipse.jdt.ui/elcl16/external_browser.svg
+SHA-256-Digest: rGE37spdMZsMo/enrNXwHVxlOZwZT/uwtdzIlh8a3v0=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_workingset
+ s.PNG
+SHA-256-Digest: fthxCvGlnn8kGxCLFnyRR4NAdh1DGz0GKIMbg54WFwk=
+
+Name: reference/views/debug/ref-removeallterminated.htm
+SHA-256-Digest: fb7diCWmK2650dwMQnUMOuEtVQ0TGcrJKpHF+D/P5Es=
+
+Name: whatsNew/images/compareObjects_Results4.png
+SHA-256-Digest: EtZ6Fas7mGxFc/zHrcBxfLkeILVlmkpeBENSO5b3fzo=
+
+Name: gettingStarted/images/editor_testcase_error_getname.png
+SHA-256-Digest: fK/JJ7t+QatTqaY9BUjUxWJs7TFttmfXJVEHqgE3mPc=
+
+Name: reference/views/shared/ref-findreplace.htm
+SHA-256-Digest: H3Q22DUMXOL7srN53Nvr9VTfWinkh+1EutAqgvCmOfU=
+
+Name: images/org.eclipse.debug.ui/obj16/terminatedlaunch_obj.svg
+SHA-256-Digest: AMhX5EGH14woxNNwPQmZClKI+lqEC/WwWACB2RvwkcQ=
+
+Name: tips/images/surroundwith.png
+SHA-256-Digest: 5Io8TFGLCtAijAgQkCOe4tQUxWgCsj9OE+IGRaruMGI=
+
+Name: images/org.eclipse.debug.ui/obj16/threads_obj.svg
+SHA-256-Digest: 6EK2XkF/VkN/RyvUF7CxLxT//W8hqrnBg5FjbzwZa0o=
+
+Name: images/org.eclipse.jdt.ui/elcl16/static_co.svg
+SHA-256-Digest: VcW8vizXcyT5wpVUM4HM/BFBT5Z8s2iLGC+PU8gDhX8=
+
+Name: reference/views/ref-view-scrapbook.htm
+SHA-256-Digest: yfw5djQDuIA+NIC1fiySS4b32evnztlJNzfdHlRrShE=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_move.svg
+SHA-256-Digest: BoJtI8UAoykrtOX68kBZ0Nzb9a4ULaqGsfl1J25eBwU=
+
+Name: tips/images/rich-problem-hover.png
+SHA-256-Digest: 090CuRzcXJYHxr8aZKALZHEjyYSEeUktWG+en8gh7n0=
+
+Name: images/org.eclipse.debug.ui/obj16/readwrite_obj.svg
+SHA-256-Digest: Cdk4dKOwIV/IcqFMt3hjYjSRVeUPaFVWyfNs9h900Z8=
+
+Name: reference/views/debug/ref-relaunch.htm
+SHA-256-Digest: Xp7RMDSCyY1AyIGyRR9V0bC8dweWAKek2f+us9C2K0M=
+
+Name: tips/images/gettersetter-quickassist.png
+SHA-256-Digest: eMyrbuvG81KIVz1AvgfYcVPlbGQwVafdUCREB+5BBVc=
+
+Name: gettingStarted/images/view_search_editor_runTest.png
+SHA-256-Digest: I24vXj5NgAXmTOogCcCJsgTD6GI3mTgOSsYK2Eb3LAc=
+
+Name: images/org.eclipse.jdt.ui/obj16/intf_obj.svg
+SHA-256-Digest: A4ct++ls6b5OsLzJ+mWTcwFpU7CcVzy/QItTshIPrOM=
+
+Name: tips/images/quickfix-change-signature.png
+SHA-256-Digest: VI6i2Sov14R+PQd66CWGNQUBrpwtLUnLcEiwVxQNS9g=
+
+Name: reference/views/expressions/images/ref-edit.PNG
+SHA-256-Digest: stapc/PDnJQDVC/pyK9LkzMX9XClmdnQABMwIcrliVs=
+
+Name: reference/breakpoints/images/ref-breakpoint_triggerpoint.PNG
+SHA-256-Digest: YrE/ZiXevKzejYV3JUFYiDdF7J1Ydd0qgaRMYKTsX0c=
+
+Name: tips/images/create-hashcode-equals.png
+SHA-256-Digest: F2AZUyoHvZZbRQFvuCXWL7kiA0vBrDHMsvEpVoGjTCE=
+
+Name: tasks/task-memory-monitors.htm
+SHA-256-Digest: AbzWZxQgiHKhWOJpEwp3tKXByOMvk8gtoVcfIEC4sGU=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/monitor_obj.svg
+SHA-256-Digest: gGKe0ZSXxyEAQ+vCD6FY6Aj7TCgM33nvmBpz/YHLirQ=
+
+Name: reference/images/c-quickfix.png
+SHA-256-Digest: xpBGtMt8J4iGpF7j/j1reM/PKm5iWvKUGx0dxOyix7Y=
+
+Name: images/org.eclipse.debug.ui/elcl16/terminate_co.svg
+SHA-256-Digest: KekECbCw73ux2JUqEtfL3zoHzDfgPKMrSd/Bu3tM/sE=
+
+Name: images/org.eclipse.jdt.ui/elcl16/super_co.svg
+SHA-256-Digest: VicHnO4kB5J9StPce4quAHPkL6HxlMtve7qfAhXoZDM=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/write_obj.svg
+SHA-256-Digest: gxIlthioPHmcgRlqbqUa+fZLOLXegqQUoqDIL/fa6ZY=
+
+Name: images/org.eclipse.debug.ui/elcl16/runlast_co.svg
+SHA-256-Digest: OS4csGF99MpLhFKD7B5FOKwy//j+LGSmqMQ7kVg/N64=
+
+Name: reference/preferences/run-debug/images/ref-ext_string_subbed.PNG
+SHA-256-Digest: 3/WVxsDGoPMJr8B/bRmv+sGOkSTbEshxblva8gZkylM=
+
+Name: images/org.eclipse.jdt.ui/obj16/methpri_obj.svg
+SHA-256-Digest: r19BFcRLMRPhQhr9ix1sRowNXU0K6NRQ7VRfnIY7ajc=
+
+Name: images/org.eclipse.debug.ui/elcl16/debuglast_co.svg
+SHA-256-Digest: 9UqsIvKAvKRGJOganaX9dCCjLBMET7/8BqqL36+8iHg=
+
+Name: reference/preferences/run-debug/ref-console.htm
+SHA-256-Digest: vCZr+on6IkqMVpwhdh7mXXjRIFKZiMEdHngupGXgReY=
+
+Name: reference/views/debug/images/ref-lookupsource.PNG
+SHA-256-Digest: dYmLFCGoHpaQh6B3dyJzsqqq3/w22twReattLrY+68U=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout34.png
+SHA-256-Digest: RVvztdIWVBOEGzzjrYg6ct+zxhdpd9DxU9grq0rSmNk=
+
+Name: gettingStarted/images/search_file_dialog.png
+SHA-256-Digest: kcaD8Z6KY/VEAVB4CUepsJKSkgXM8XENT9/pcCUh04Q=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout26.png
+SHA-256-Digest: Xc3WefyNgXm3bNUdWEzPcQYwQvMDEb1JFDq+Yw1zz8w=
+
+Name: gettingStarted/qs-ProjectConfiguration.htm
+SHA-256-Digest: vRDKqAXyh+byUwbQG89g1OkqIsQU2A4uxc2JhSN5d04=
+
+Name: reference/views/debug/ref-lookupsource.htm
+SHA-256-Digest: YLtevJYk4n0lru4NMfLfxdSHfVfdk+ou2+wxRlPx1EU=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout69.png
+SHA-256-Digest: YDY5iIR4ygZ5WaPHKK8f7VIlHpOdMpj9xTUfRlKy4bw=
+
+Name: gettingStarted/images/view_package_explorer_junit.png
+SHA-256-Digest: MvwDnPtTOGxbPgQDSjyEIMLjOzURHziDZpeTGHXclsI=
+
+Name: concepts/concept-quickfix-assist.htm
+SHA-256-Digest: cHYirGK+hmStKJO4yFK8sDSzVNXFPMKWRw7QKwh27Q8=
+
+Name: gettingStarted/qs-15.htm
+SHA-256-Digest: dc5PKc+VEmi3IUxyGeKUtXCcLP6GQeIT/FF/RxI2cK8=
+
+Name: tasks/tasks-188.htm
+SHA-256-Digest: VnvXricdK1obRdtP1AX7VVONQHQFJ4nzCv2APcoefWY=
+
+Name: reference/views/console/images/ref-cvs_console.PNG
+SHA-256-Digest: EkbNDi47x5wAEczJxvz9R0Qj4fSnIZh+mG/CFrVWYQ4=
+
+Name: gettingStarted/qs-2.htm
+SHA-256-Digest: 2DSMy4Cso4lld4fWDuCN5NOVsi3LMTjD9joLeokSaDQ=
+
+Name: images/org.eclipse.jdt.ui/ovr16/abstract_co.svg
+SHA-256-Digest: KLbwKY6iHTYidlt814dYrH5Bh7+rlrGqE7tetg88f5w=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout14.png
+SHA-256-Digest: JA5zxp3fJu4t9Vf/g7O2/zpLjApsU+3XXsaCTaAxn48=
+
+Name: tasks/task-launching_java_applet.htm
+SHA-256-Digest: AdUAx8Fnm8u6yX7B1XJMuzQDWZiMLz8XX3FNXg7c4i8=
+
+Name: tasks/images/task-memory-remove-monitor.gif
+SHA-256-Digest: WVOtgHfSZFmsrameTXJxwQmHaBPLUdGx2C4h+AyuH9A=
+
+Name: concepts/concept-java-search.htm
+SHA-256-Digest: nVMD1AemUdzY4nIocyb2omzj7iIW+Lj0wcsyLmg0tmI=
+
+Name: images/org.eclipse.debug.ui/obj16/inst_ptr.svg
+SHA-256-Digest: DloIcG2lvB3jPylY/vgX8ovp5rEqX2euWoNf1cToIvQ=
+
+Name: gettingStarted/images/superclass_selection_dialog.png
+SHA-256-Digest: 9yfba1f1Vl53o5FM7RNu8YfTJ3aLxVmN1Mp5EiIAMbU=
+
+Name: tips/images/javadoc-prefs.png
+SHA-256-Digest: 6KOmfim+65NZS9T8smw1XZ9PWXOGKE9meTcSoK9xcsc=
+
+Name: whatsNew/images/exceptionObjects.png
+SHA-256-Digest: utawlmKMGtyvrT54KD+rjBeHflL/3JRPAQGSpS/Qsdo=
+
+Name: gettingStarted/qs-OrganizingSources.htm
+SHA-256-Digest: KeFhyZhZbvRsTzaGPY7XI2MhMYngFBjxTwG1l+Gv228=
+
+Name: reference/wizards/ref-export_breakpoints.htm
+SHA-256-Digest: /WZ/8o831ANrmfS/K0F8EX32KnkDv+56H8Tl0x8fu4w=
+
+Name: toc.xml
+SHA-256-Digest: Bp6WRja1Mz6CVQM8E5kQJsSZ470Jxs2wwBgImtnD8YM=
+
+Name: reference/ref-dialog-override-method.htm
+SHA-256-Digest: 7FvSWcBmLy/kVH6uiVBCmAmFpeSKiiivxPuEUmshXOI=
+
+Name: images/org.eclipse.jdt.ui/obj16/occ_match.svg
+SHA-256-Digest: uiecXetRhOrkC5NVOIyckhMgRH9yqgAqfeg9Y79WvpA=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/localvariable_obj.svg
+SHA-256-Digest: YjG1hlW3/ijy2KL99PWhqNcOPDOsZxuu3J189jEjnLM=
+
+Name: images/org.eclipse.ui.console/elcl16/paste_edit.svg
+SHA-256-Digest: vTp7mLxSKucbp8NHBBe6Yy1l4hdBzPGl7THE/oBO3dw=
+
+Name: reference/views/debug/images/ref-properties.PNG
+SHA-256-Digest: LPOizanR+jIYU/KQ2j12LQjewNnpWusx3v0/Odl32js=
+
+Name: images/org.eclipse.jdt.ui/obj16/access_restriction_attrib.svg
+SHA-256-Digest: /YwcOkNz4eVUuW4pgU5qpCIINuccVTVqxMpjK9iEMBE=
+
+Name: images/org.eclipse.jdt.junit/elcl16/relaunchf.svg
+SHA-256-Digest: BjKakYbd6TP1OetLNeziSKWwm9d8Hch6bysMl6Q+PNI=
+
+Name: images/org.eclipse.jdt.ui/obj16/class_default_obj.svg
+SHA-256-Digest: c+/n9z3TUpLu7rChSygZngjE99jCmg83WXCMa0cSFf0=
+
+Name: tasks/tasks-231.htm
+SHA-256-Digest: BXh3hd1bwFN4S09BjOoAUZq3I6PdrylhELnAeuOijLw=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/inspect_popup.png
+SHA-256-Digest: A/VW0dx0cZ72oTliG7EWqsV9Y0JHeRLXaACmbkcFeGo=
+
+Name: reference/views/expressions/ref-enable.htm
+SHA-256-Digest: vsCXM+pAia7JGDyn8y8qaxtCUwaledVc/fxtAqzQC7k=
+
+Name: images/org.eclipse.debug.ui/obj16/ldebug_obj.svg
+SHA-256-Digest: YX44xcXJu04ZMzOnmpTyW3yhT7VP4x4cC8S/B8Hdd4k=
+
+Name: reference/breakpoints/ref-exit_option.htm
+SHA-256-Digest: jrq9selngnecKcbkJM1FoNM7aj1JHZsaAC89nt29Vxo=
+
+Name: gettingStarted/images/java7/unhandled-exception-thrown-by-automati
+ c-close.png
+SHA-256-Digest: jCiVTD0bkNSBHI1U/0MO9XGHiUDIb2ljovkul22aTCE=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_rename.svg
+SHA-256-Digest: +NzfpQhMYiuo+RAQ0Nm577e/2N4bqfdg0qVtGJ45ZY4=
+
+Name: reference/views/debug/ref-debug_view.htm
+SHA-256-Digest: r7fT2QS4xz0N1BDlOD5FxZ3KWuk5qJDM7oRBMsiRBvs=
+
+Name: tips/images/quick-assist-shortcuts.png
+SHA-256-Digest: oqWctxCLMgyrDvAb4CG6op9z+C3L7wWYBTvw2hqa85s=
+
+Name: gettingStarted/images/j2se50/autobox.png
+SHA-256-Digest: UIjRdeVgO2BLFfQVD/1A1jLWkcVIKpbLNfijMzKmFi8=
+
+Name: tasks/task-view_compilation_errors.htm
+SHA-256-Digest: NcWcJkSURH5nLGzixY2OF5/juu4qyarp4g1KBoj/dKs=
+
+Name: images/org.eclipse.jdt.ui/obj16/quickassist_obj.svg
+SHA-256-Digest: KqRDAwme0Ydwj+K0W/ILNmn5xIrmqeHtPd2w0S7F1LY=
+
+Name: tips/images/javadoc-quickfix.png
+SHA-256-Digest: noML8qw24823Ot8+ZIxjRxNSxMqZsQETcaqUvsGaGDs=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/view-mngmt.png
+SHA-256-Digest: iSpnmf7CaNQAATpGXyp2mSSFDRdSiUK249NeVRz/xxU=
+
+Name: reference/breakpoints/images/ref-breakpoint_suspendpolicy.PNG
+SHA-256-Digest: P/AAMZ0pmgEkX2Ya+h/0BlkZ+FKZ5loHBTC+XX23mZM=
+
+Name: gettingStarted/images/editor_vectortest.png
+SHA-256-Digest: ITY2qPrq635ZAz7LeOZqCW7JaAWUTsNTiWt+jkVUfNY=
+
+Name: images/org.eclipse.debug.ui/elcl16/changevariablevalue_co.svg
+SHA-256-Digest: 3cnG+WjmxkKsRVVTIl7X7zusm2kMUR9xtNe946frzpo=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/contention_ovr.svg
+SHA-256-Digest: blR8L0PdvefMe9DxLlc58PNKyfVr3aSj5OmOJTHsrQw=
+
+Name: tasks/images/task-memory-pin.gif
+SHA-256-Digest: QnoJEXM6rRZLDA0GXnGXR6v0Wzj9ZACoZEG2eeIY5Ng=
+
+Name: tasks/task-disconnect_remote_debug.htm
+SHA-256-Digest: QfXYnpIhukMFLIXgluGCJwMNY2ePoHppKjVsfN/jfm4=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_focused.png
+SHA-256-Digest: eiCplXFKgkb5vQg37FStzB2lDwtChCzqiXX9zn7TGEk=
+
+Name: gettingStarted/images/editor_vectortest_debug.png
+SHA-256-Digest: bxGoQifC6rBu3Nrx8HzW6cKMENloxlvFx9HgwZxQDwk=
+
+Name: gettingStarted/images/view_outline_testrunner_main.png
+SHA-256-Digest: qTMjQtH418mL8C44PefQLULMvglKjmJP5IalL2pM+YM=
+
+Name: gettingStarted/images/wiz_new_class_dialog.png
+SHA-256-Digest: w3wsutL5ATnLH/gAIdJ5EqCb8dhgW9ou0TrWlwaes+w=
+
+Name: reference/ref-java-editor-breadcrumb.htm
+SHA-256-Digest: DF7yGAHKK4MwZY09PkLYRqt2ibLmQSacYIv4yN8Vrx8=
+
+Name: reference/images/formatter-join-lines-before.png
+SHA-256-Digest: C0pYfRdrSNQ5nieQ28lGIloudszszM4OD+PPZhO4QxU=
+
+Name: gettingStarted/qs-ExtractMethod.htm
+SHA-256-Digest: O2yOFo0lLcnEpR+vlvsbGhUPOegFBrLF/6PSl1G8i+s=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_groupbymen
+ u.PNG
+SHA-256-Digest: uT9v51QlfB8ZwNXNoFfOd0QJHcmDk59uGJJq8yHM/Jk=
+
+Name: reference/menus/run/ref-rll_run.htm
+SHA-256-Digest: Pl/yn5kWAjQ/+RQpsoDR/k3BDy4EClrTWI64LLVWnrQ=
+
+Name: tasks/tasks-64.htm
+SHA-256-Digest: XDBRZ7bLJ2ZQuy8Is0z9rEBvNVZJIgL15TbWDN9um5g=
+
+Name: images/org.eclipse.jdt.ui/obj16/cu_obj.svg
+SHA-256-Digest: 2Zl15REA41XAXdO6cwR9jKL7zNkrNQstboeH91PCcgM=
+
+Name: gettingStarted/images/debug_button.png
+SHA-256-Digest: RcwTbPjmq66nN2XPaCJKfSVb8xl2ccYcmVh4y/y/yb4=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/run_sbook.svg
+SHA-256-Digest: V3oeM7jc8/VpwsoiSNkd5sijq5O95z5DlrzX0i4/C54=
+
+Name: images/org.eclipse.jdt.ui/obj16/jar_l_obj.svg
+SHA-256-Digest: RDu61u2OOfzwvsoZhV7FPhWZURQl+3bgSAqYZz/w1CE=
+
+Name: reference/views/debug/ref-editstepfilters.htm
+SHA-256-Digest: +TMPTXwbGhcSnSMAGgemZmX5QROWTNd2T9cRTi/A1c4=
+
+Name: reference/views/shared/ref-contentassist.htm
+SHA-256-Digest: LlHI8o1E/xLp9InsERBfHHDZ/DQPcgBlnSuemPVs3cU=
+
+Name: reference/ref-properties-source-attachment.htm
+SHA-256-Digest: eWkHDwLVnFYMnGTHsqAmAb1+UrX9aJcx6BASgaQ7kZY=
+
+Name: reference/breakpoints/ref-uncaught_option.htm
+SHA-256-Digest: 2lZwTGY8K5PkypKNeTNnNSEO5E+GBSb7MWywtCX51bU=
+
+Name: tips/images/assign-to-casted-quickfix.png
+SHA-256-Digest: M2R+78L5aR8pX7nN3Qh3cfaDzmJgGvy3xi4bK8ecz+o=
+
+Name: images/org.eclipse.debug.ui/obj16/osprct_obj.svg
+SHA-256-Digest: tTf4qZVcyXwt0y7r83KAgUDxJMuBTgpP8jApNfzTAMk=
+
+Name: images/org.eclipse.jdt.ui/obj16/empty_pack_fldr_obj.svg
+SHA-256-Digest: yarEOsZFbez5C/wxKmYOcdqrw1jlxZR87R9GmCda6G8=
+
+Name: tasks/task-scrapbook_content_assist.htm
+SHA-256-Digest: q/9sVuW+p5yG5XX3wBY4GY/57BBqn6JgXmwu6eBEYbY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout41.png
+SHA-256-Digest: 4Kwi8rdYof8jQL6RMoYVrE5nOSs7YwzEePAm4lG/Qro=
+
+Name: gettingStarted/images/java7/use-separate-catch-blocks.png
+SHA-256-Digest: 56GjHVak1gs/TWpxSYuka81MTzn/x828yioTv+tl+Bo=
+
+Name: images/org.eclipse.jdt.ui/obj16/methpro_obj.svg
+SHA-256-Digest: /Gkm/i8HlFqMQg1gGjRqBTwLQwEKacq9tXZmO3CErFY=
+
+Name: images/org.eclipse.jdt.ui/elcl16/inher_co.svg
+SHA-256-Digest: 0vDxOlGVlhJ4XEMRmzDO/3xUd1v6yo1xojxWR3BLwLg=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout33.png
+SHA-256-Digest: W5krVWTcrV5ZHRWWSdqq4qjeziAXjbTpRNwheeaC+qs=
+
+Name: tasks/task-remotejava_launch_config.htm
+SHA-256-Digest: 0V4EocRlh8sGcHdR5tOe9qga3OefRFdKHcxr3a7qSMA=
+
+Name: reference/preferences/java/debug/ref-debug.htm
+SHA-256-Digest: olHg4ddmgQL/ExIZCWiCfKr3K4Ef8mmtQZpqhlzuR0k=
+
+Name: gettingStarted/qs-14.htm
+SHA-256-Digest: blq9m/gdUYCZ0mcMMEUjfPf+K1MK0lAioRS4e4+mt8Y=
+
+Name: tips/images/open-declaration-on-var.png
+SHA-256-Digest: VO7+GNV4Iwa71XnvlCy8e45zgRPpbvB5dPDuzW61sUU=
+
+Name: reference/menus/run/ref-menu-run.htm
+SHA-256-Digest: gH0uJ8WKWMwk6Im4kdXfJuxGHRdTdf6KKbivYJe/MJc=
+
+Name: reference/views/debug/images/ref-breadcrumb_drop_down.png
+SHA-256-Digest: dcgrEioEJfRqHufXJoDDcQV87NvZN/GPv4Y0v5o15Jc=
+
+Name: reference/ref-wizard-class.htm
+SHA-256-Digest: MrDaYEjoMt5XswkNzQ7U0RWALi2GDfl0KMOL5WkrTq8=
+
+Name: tasks/tasks-202.htm
+SHA-256-Digest: kksJen8qEA2KyFU3hYOYGnciPSebGqh5uwf0RkmYLiw=
+
+Name: images/org.eclipse.jdt.ui/elcl16/remove_as_source_folder.svg
+SHA-256-Digest: I9l7g78kKY+4GbnLgG2xQQj1T5y4CE02EVOrAFwoHmk=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_skipall_ex
+ ample.PNG
+SHA-256-Digest: X6+w8vUxzJRxfLR5jYePzKgQ8e6Y7dsxjva2szOf0yY=
+
+Name: reference/ref-dialog-gettersetter.htm
+SHA-256-Digest: fPZJMlDMYFMKc+Y0mIGdo+5PTLIcRr6jNMe1iBN7aj8=
+
+Name: reference/ref-wizard-scrapbook.htm
+SHA-256-Digest: Gj5eShCofnDibvfFqfGFLyh/eChKX6eBNLOQ+ixE6rE=
+
+Name: tips/images/code-assist-type-arg-guessing.png
+SHA-256-Digest: aPuFyXIwe7wa8+o4Z2TwoxEHphVaKTITcnuQJHJsVXc=
+
+Name: images/org.eclipse.jdt.ui/ovr16/transient_co.svg
+SHA-256-Digest: 2+KPjOjB6emLApNkUOwFm+wCH593OvGPfT5sW6dMiro=
+
+Name: notices.html
+SHA-256-Digest: PZyFp8fNSOudNazUfDeGR42zgpwg0PYbPIQeBghNtk0=
+
+Name: reference/ref-wizard-package.htm
+SHA-256-Digest: 9/knuow98UAx2KqKhtWwiSeVJytaGyC9Aq9LMGgtUIM=
+
+Name: images/org.eclipse.jdt.ui/etool16/newannotation_wiz.svg
+SHA-256-Digest: 3Q5/guMSPqGhGs7RA6aaUJNchieELn5+bvGJAn8JKBg=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout27.png
+SHA-256-Digest: olAzD95QHPAC+J62LMCfJXNHNvdQ/6iV8q8eLS7ZrJk=
+
+Name: reference/views/debug/images/ref-configdialog.PNG
+SHA-256-Digest: j8QujbIIdsSl7CzDBkv3g9zJPu4CaqtiyERbqL2MYT8=
+
+Name: reference/menus/run/ref-addwatch.htm
+SHA-256-Digest: xvB90MV/Cw1p5XZCfFXlaojk/G9f/n1T3Y+aZCI+8EI=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_sortbymenu
+ .PNG
+SHA-256-Digest: qO6hI7++lCYwmBCfgHOJPkXUzMshHBodiyso5sSiJaE=
+
+Name: tasks/tasks-230.htm
+SHA-256-Digest: kivYw68zlODtgJmGb8uWZ/9oqZHGTjoKixhZVAbNusw=
+
+Name: reference/ref-menu-edit.htm
+SHA-256-Digest: nMUsPHX44YOdLI8tTo/tJpwmdDxALaY8lI7OUhn7XLU=
+
+Name: topics_GettingStarted.xml
+SHA-256-Digest: lVo6aGkaQ92FT7E2E+pStMs9sMhnSAsjaBHfB37fysc=
+
+Name: concepts/concept-jdt.htm
+SHA-256-Digest: Bmqpp6VDM1UtyBIJPTkWN25hZL3JesxJjm+puF+JkvQ=
+
+Name: gettingStarted/qs-3.htm
+SHA-256-Digest: G6u+mPsF/eHE7y84i2VCoTj/ZLt8dHK3k4iVAGxGx3E=
+
+Name: tips/images/override-dependencies-button.png
+SHA-256-Digest: U4HkJybtOUhB+FAaV63rgbBr2Hk6nBU8JuNN+tTvB/E=
+
+Name: tips/images/warn-deprecation-i.png
+SHA-256-Digest: PYKq4GgXS7miPqbq4dNWBV9sCYhZdUAJj6Kc6hkq6xA=
+
+Name: images/org.eclipse.jdt.junit/obj16/testfile_obj.svg
+SHA-256-Digest: 1mVuLEbuZ7QwSODwIkSkxoblQQnIfKLb5eEfccnstr8=
+
+Name: tips/images/code-assist-argument-proposal-inserted.png
+SHA-256-Digest: Bg0tC588776me/phsfuSN2CZ5rYgGkrI2b82mSFPRO0=
+
+Name: images/org.eclipse.jdt.ui/elcl16/configure_buildpath_filters.svg
+SHA-256-Digest: aX9uSUXUR60npgPOQVf6805IN3bQ5Sbqf4jRO+0qaaM=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/breakpoint_condition.png
+SHA-256-Digest: FOFj5JNSAecpK+MNt0An2NxTTCEM2BGyN0k8dcV+JHE=
+
+Name: gettingStarted/images/rename_cu_dialog.png
+SHA-256-Digest: NV9mH7TYKC9kWTEHTjXkyOOUje358qe9148Rdt3LhIs=
+
+Name: reference/preferences/java/editor/ref-preferences-code-minings.htm
+SHA-256-Digest: PbHjkMbAKd+E0HWnms59yfWUHN3uUiWTQ+GMRqpjqWg=
+
+Name: reference/views/console/ref-openlink_action.htm
+SHA-256-Digest: Ev93peOr6cS2TPoJPKYgAmWfElx6xiOIp1h6Win+QHE=
+
+Name: tips/images/quickfix-create-for-loop-collection.png
+SHA-256-Digest: eQ5IkpePAtwO44BgKPO0eUYsy+v8qeExbEISB8URor8=
+
+Name: reference/views/shared/images/ref-javapreferences.PNG
+SHA-256-Digest: gDszd4nq8OCzTxRoc8o7WuXo0UcpiCuQhNZjTk1wbOI=
+
+Name: images/org.eclipse.debug.ui/obj16/brkp_obj.svg
+SHA-256-Digest: SwGh4tNC8l1nv26dAuO/tJNwXSd1hyd9bzI/ocaTRZ4=
+
+Name: reference/preferences/java/editor/ref-preferences-hovers.htm
+SHA-256-Digest: Notc3qTY4nEabIZj6vp3MYj8lLlBSwPbUylIGKMhyf8=
+
+Name: reference/views/debug/ref-showmonitors.htm
+SHA-256-Digest: laYmFCu9vKUbN+o7qsdj0vzGb8XKBii4pRFCiSgu26s=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/all-instances.png
+SHA-256-Digest: KBbytcg876gqxfqyHyVdSBjE0rrKKEuTsQhOcScUU+s=
+
+Name: tips/images/hover-on-var.png
+SHA-256-Digest: 990tN+FfQ9DsdJU+jGVKS+Negtu7UOdsPj8LZ+d2YQo=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/show-references.png
+SHA-256-Digest: DFKx4bf8UTx5r/F+SPotIA/Baom1EO42lfcxcA40tmw=
+
+Name: tips/images/jdt_sort_library_pref.png
+SHA-256-Digest: +kW9DmaZ2YUFuzC8f6I5Wm+V0ef3EKXjDAJkmS3xunY=
+
+Name: reference/images/formatter-prefer-wrapping-outer-expressions.png
+SHA-256-Digest: m6gClyfbyDAjCHKNNr+sskVgX1N1fkijTHE02F3yA64=
+
+Name: tasks/task-enable_disable_breakpoints.htm
+SHA-256-Digest: YlOQQkBpjpviHWR04W/mcXrZUXQhcKKLZL1gZMOdTCY=
+
+Name: reference/menus/run/ref-toggle_line_breakpoint.htm
+SHA-256-Digest: 4o/BS8TeqpjKz1kQIZpPluTxyJSo6X5X7J2j6MFDig8=
+
+Name: reference/preferences/run-debug/ref-console_ansi.htm
+SHA-256-Digest: bDMgCALDO4i/lHJJ3m84eKOTWSZAZmb8V6Kw2KxLzvw=
+
+Name: gettingStarted/images/j2se50/foreach-inserted.png
+SHA-256-Digest: KZOPbdkZR8KyFEFB2/P3u4pmZ78+W5GStTHgD3zLhP8=
+
+Name: images/org.eclipse.jdt.ui/obj16/skip.svg
+SHA-256-Digest: FrcpNrvKw+r0tFx5rTaH+D+ccd1y5EGvweFuqR3Ix6E=
+
+Name: reference/views/debug/ref-terminate.htm
+SHA-256-Digest: 1RC7eZqtAQbTaaLlr10aPs52vUoNwdReq8/0++XgNAU=
+
+Name: reference/ref-apt-processorOptionsInput.htm
+SHA-256-Digest: iHf80SsmAlC7ibSL0SawXzqmD/UfuAwon7uCSVIfCBs=
+
+Name: reference/views/console/ref-cvs_console.htm
+SHA-256-Digest: rAtR1WV+TFR4qhfqiTNd32ZdMGJgFatdhDWGrZ46jbo=
+
+Name: images/org.eclipse.jdt.junit/obj16/testassumptionfailed.svg
+SHA-256-Digest: mJ0yS0cfScRkOKeMDPFUUVr1s2Jxj/7Z/xPytH/czsk=
+
+Name: reference/preferences/java/editor/ref-preferences-save-actions.htm
+SHA-256-Digest: ljZOBuBEbmHqYbsovuuNE0tmnzaHkRguxt3uSkx17pc=
+
+Name: gettingStarted/images/view_debugshell_inspect.png
+SHA-256-Digest: wohmsbBxnC+Vt4nPhyw027A0TvndHPW7NTTuc8a9vD8=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout59.png
+SHA-256-Digest: KBTK3Yq6vHwykjAJvddOAyt4XP+I5zKGHdsd0KHWLN4=
+
+Name: reference/views/debug/images/ref-opendeclaredhier.PNG
+SHA-256-Digest: NIt0701l97C9BVhEEBV8aRH/SoGYpcem2KnJPU/flI8=
+
+Name: tips/images/create-getter-setter.png
+SHA-256-Digest: 22HiQ1DAP7t3iskBo+gtaEgOKQChfRzvhIIGfUWvIX8=
+
+Name: plugin.xml
+SHA-256-Digest: vHDjjhn9V9gEXTVwPxUtcMpOsSGO7L+7FhLOvec4PIs=
+
+Name: gettingStarted/images/run_dialog_junit.png
+SHA-256-Digest: rsiERTl/MdJHVxSNtOqBYdBElfKu+gWRZ64HelFFdJY=
+
+Name: reference/views/debug/images/ref-filterpackage.PNG
+SHA-256-Digest: 6Urj022OfnueLZeSNiRZe1LYmW8lDT07aacpjlCUkzU=
+
+Name: tips/images/open-type-camel-case.png
+SHA-256-Digest: 05NLY3atd81nnIA9srcNDAUFacqRC279I3/RyiFvlwA=
+
+Name: gettingStarted/qs-4.htm
+SHA-256-Digest: bVuIv1mvfb+0/EU5AhO9PcA5y90fCclYrw9SZLtadpA=
+
+Name: images/org.eclipse.jdt.junit/elcl16/lock.svg
+SHA-256-Digest: 4paOEl3ZoXwaQTf//YvvPtTynf2e/JaJGui1/XEEh3s=
+
+Name: topics_Reference.xml
+SHA-256-Digest: bLc/jHGP4jGgOF+9S/H33Anc3woeu+DCOnaGuAP/H0w=
+
+Name: images/org.eclipse.jdt.ui/obj16/html_tag_obj.svg
+SHA-256-Digest: FBBuWvQ/A9mIaMokj/VbA31Zjsb5axSmqkillOOiMsY=
+
+Name: tasks/tasks-62.htm
+SHA-256-Digest: WpZVj32vgDTDfelyn7kzhbeq3U92ZDQtFjrsXXH7L6w=
+
+Name: whatsNew/images/sealed-after.png
+SHA-256-Digest: zcRFtZP4cIvASSwZ0Ogzcf/fESgiFZxmapa99oyv0aQ=
+
+Name: book.css
+SHA-256-Digest: drdWh14i2skVvyb9PozOcjPWWL4r3Ah+4UBnAs7YIJU=
+
+Name: reference/ref-apt-factoryPathOptions.htm
+SHA-256-Digest: 7SqslJkhpC4jrx8wujCYX0tbQK9+h72xzLb6fvBCXwE=
+
+Name: gettingStarted/images/java7/assign-vars.png
+SHA-256-Digest: JEG5kFyzfJSGBKhFJzEeN+HGefyU4PjaFjfV3k7Gaxk=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/thread_and_monitor_obj.svg
+SHA-256-Digest: X9tr/RTtpXh9Q4kgH2NyUfmynk8g5vjeXj7NvSXGtyk=
+
+Name: gettingStarted/images/editor_vectortest_organized_imports.png
+SHA-256-Digest: xKWD0p8jSa3OCEPitu0WJmAAkMWEoXvE8WJdPFulWSo=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/scoped_ovr.svg
+SHA-256-Digest: hOR1PL6wBHnmtycqkl2SJld/pS6A0zodp9b4qppNVyo=
+
+Name: images/org.eclipse.debug.ui/elcl16/rem_all_co.svg
+SHA-256-Digest: pmBbcLm7Q2Nb1V4GXcjY5Iqz3zqNY73+ezxn7aZv9h8=
+
+Name: reference/views/breakpoints/ref-skipall_viewaction.htm
+SHA-256-Digest: IjQ23QhSJh89kUr3SE6soNH64Z/I74eNlmyzdtcWq3A=
+
+Name: reference/ref-java-editor-quickfix.htm
+SHA-256-Digest: LL3f+52h72mv9DD30zqkibb/9ErGocHBVmcrLNBX0og=
+
+Name: tasks/tasks-create-exception-filter-expression.htm
+SHA-256-Digest: a1ylZYmn15HUjZxEg46OAD2F/PJPAYj9MkA9tDRMs2A=
+
+Name: whatsNew/images/ifelse-to-switch-null-21-after.png
+SHA-256-Digest: RrHTldrnIF+t/LAd0Qi2P9g5Kyq/dZSLkbLWVYdfIEw=
+
+Name: whatsNew/images/unnamed-quickfix-before.png
+SHA-256-Digest: MCQIxW2hkMftpGUO6iBEYP/5qyKMykNFvkjjhPPUbBc=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout44.png
+SHA-256-Digest: 2GPkIn1GeRJS4ev4YBKC8USTNGxYPwyvLvMh7q+iL04=
+
+Name: images/org.eclipse.debug.ui/elcl16/terminate_all_co.svg
+SHA-256-Digest: rViQoU3h1uQ1hjBmYFYDk+raxv4qlSR5eJc1cxxL/Z0=
+
+Name: images/org.eclipse.jdt.ui/elcl16/goto_input.svg
+SHA-256-Digest: EWm3ZF09M3s/p5gX0cKqhL+8BD41iR6B290gZIOmf5I=
+
+Name: images/org.eclipse.jdt.ui/obj16/jar_obj.svg
+SHA-256-Digest: eV0ziXmyfW1A/125GzDj2reRw5rlkwPdXn/IzgFEOvw=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoints_view.PNG
+SHA-256-Digest: nLZGS7HQUkMiUTrVp8TaDZy0u+JO0hQe47f8N0ezd/8=
+
+Name: images/org.eclipse.jdt.ui/obj16/compare_method.svg
+SHA-256-Digest: 8iPjHvlLWpqmaWytiED1KOb4TyKl/X04HVmWQWURgSM=
+
+Name: reference/ref-tostring-listcontent.htm
+SHA-256-Digest: LsqLafaw8sWIpLncepsbk5kPtmw8CsxnSF28HwOqAnc=
+
+Name: reference/ref-dialog-configure-working-sets.htm
+SHA-256-Digest: Pt3ha6/CXCZ8p7b3+qFGNAbfx5QpRISyNy3Vn1luw2U=
+
+Name: reference/views/shared/images/ref-showreferences.PNG
+SHA-256-Digest: vDkmId29Suq1LnvO4Sw7puHWY3Kg8X7SDWj6ydvhrG8=
+
+Name: tasks/tasks-deleteJRE.htm
+SHA-256-Digest: JQ33GtyPkIKtvb7Kbs7NH5rV/gjRbW3Xsg6V+VdS/7w=
+
+Name: tips/images/hover-on-method-reference.png
+SHA-256-Digest: +DfP0chfDQwSDHqBnu6jT8iPaB7B8lAt8xCHwdWS5wk=
+
+Name: reference/ref-wizard-externalize-strings.htm
+SHA-256-Digest: 5pBpwGL9wZR0es4+Klchphjn5jKbX6DHJuyGKV3mKeg=
+
+Name: gettingStarted/qs-13.htm
+SHA-256-Digest: J+Dm6FBn718jqKA/CI56FH7A8HtsZPmBhB+wBCUsLVs=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout28.png
+SHA-256-Digest: usw6WhZ4yVPm+vtHkzmiVgVh6dbYWhxKorQj0yi23gY=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/jexceptiond_obj.svg
+SHA-256-Digest: 0ogdnxj7pHMSmUpMqm+wGbWCk+fVOviMmAZ7nIKpqGc=
+
+Name: whatsNew/images/detailFormatters_Primitives.png
+SHA-256-Digest: oUwxndRCFpvurqkyi9e5QZWQmtm2CP+LLayDYQNgVrU=
+
+Name: reference/ref-dialog-type-selection.htm
+SHA-256-Digest: /KFcXyrlxKyFwZxqSiKoTKfMAFcW+wqs0bsOzb5i38k=
+
+Name: images/org.eclipse.debug.ui/obj16/thread_obj.svg
+SHA-256-Digest: etl4hOO5Lus1o5LgaVP7QoRCObOe9OnX9db3w+LFCAU=
+
+Name: tasks/tasks-63a.htm
+SHA-256-Digest: VJsc7dck1OOGQt75OM3eoq9nh14XnNKT/715lTI7oA4=
+
+Name: images/org.eclipse.ltk.ui.refactoring/elcl16/filter_ps.svg
+SHA-256-Digest: IFPGwjn4zi8ndbafMsFUVOjOyuQ19xCkw6LjkQqdv2U=
+
+Name: reference/views/console/ref-process_console.htm
+SHA-256-Digest: 9prJT/a5CK4yfBgo/3gMHNqFR9mChihgKm7zHPzIpe0=
+
+Name: images/org.eclipse.jdt.ui/obj16/cp_order_obj.svg
+SHA-256-Digest: 9ZO/bLcCfQCprtcuySm4v3U7wLxyp7TZdzt7lWPfbMQ=
+
+Name: reference/views/shared/images/ref-viewdisplaycommands.PNG
+SHA-256-Digest: yP8Fac40S4OTVvlBbJZ6gaa+AHdtTPt3irb9wRjR7C4=
+
+Name: tips/images/DeclarationView.png
+SHA-256-Digest: QpmNaUQ7Qt5SB9UMKllFp7pEOjO9BbGO4EQycLaVaS8=
+
+Name: images/org.eclipse.ui.console/elcl16/lock_co.svg
+SHA-256-Digest: qGF+H4ybN20rhC67aMMChB6I1wftqOXh64OR95MopF8=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/select-columns.png
+SHA-256-Digest: 7SMm964v6OWNig1t5N3E5zEaeNsV4hZtcbmLB3EUNk4=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout4.htm
+SHA-256-Digest: 0hqI0tyLV4liGOX8qdF+6VHiZwaie1/9SgMe8t8GERo=
+
+Name: reference/preferences/java/appearance/ref-preferences-member-sort-
+ order.htm
+SHA-256-Digest: X2zdGul/EPW6/SSpLLfb15yOD4INgXgf+KKnan7padk=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout13.png
+SHA-256-Digest: IqiIngkFDaFiyd1z7GaR6Txoh6ZNqB9Zohoejtx8ajY=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout60.png
+SHA-256-Digest: nBuoROWblciZHEQIVc65fJy+BfE6lToB0V/6r628BAY=
+
+Name: tips/images/warn-privates.png
+SHA-256-Digest: H90U3SgbOlL1XE1TkNttsIU44Rho8pbYzG3G668kbf0=
+
+Name: reference/views/debug/ref-terminaterelaunch.htm
+SHA-256-Digest: ZCoUwFnthW8nRGUHf8oeihaQLnxLgeQS7DYRUuyWDMA=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/composite_change.svg
+SHA-256-Digest: i1dQpeg4wGlaf4lPgjKCiieBW6dlkE66SOnaBWR4ej8=
+
+Name: reference/preferences/run-debug/ref-run_debug.htm
+SHA-256-Digest: xXjYM2D5AtYhBqT9yiEx1Fwyjo1xib13z24PsbRPIwQ=
+
+Name: tips/images/project-specific-jre.png
+SHA-256-Digest: INSnUUucVnmiit1ZgYd6oOT5xHz0X9PVGrHGseN/Xgo=
+
+Name: images/org.eclipse.jdt.ui/obj16/inclusion_filter_attrib.svg
+SHA-256-Digest: 1gnLnH+Ubwq068Lb00jPQIlVj2mOaUY30a4MtOn9zoA=
+
+Name: tasks/tasks-77.htm
+SHA-256-Digest: ma9mumXrjADQCny2yM0G9n0foE/o/aJNdoW8zEY+VD8=
+
+Name: tips/images/warn-deprecation-y2.png
+SHA-256-Digest: 5ZiJOU/NNdK9ewzUwaj6jZXLIedACVYkPsz+0WY74CM=
+
+Name: images/org.eclipse.jdt.ui/obj16/over_co.svg
+SHA-256-Digest: txHhtnmedKzV9ACsWBb5IRZQc0kDKsUgEr4RJ9qi3K4=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout6b.png
+SHA-256-Digest: tRiNcJSPisNGcxCzm0FJXQlufEM5ol48CJ8nqY16ox8=
+
+Name: reference/ref-dialog-java-search.htm
+SHA-256-Digest: EBtmMP+hML9TLCI7oF5UIfYBrWCzlCLbd9lYe6pBr9w=
+
+Name: reference/views/debug/ref-terminateandremove.htm
+SHA-256-Digest: EZnjKOy5XNR8dyiSYEH+Q/VIpw+UbhlFuYniXnQrWMA=
+
+Name: gettingStarted/images/select_how.png
+SHA-256-Digest: GXHREviOjdIJ8217jPRX4QfCi4zF+fjp1fWMqJi7HIM=
+
+Name: reference/views/shared/images/force-return-action.png
+SHA-256-Digest: R9ITumDeDEPMFCu7bWg31FZch7Qze6mJkD2njsG3SzA=
+
+Name: reference/preferences/java/editor/ref-preferences-content-assist.h
+ tm
+SHA-256-Digest: cC73XEsoiTTKZudXcdDc8LRy+BksZbgblj17JU3A0yA=
+
+Name: tasks/task-set_method_breakpoints.htm
+SHA-256-Digest: EgQVftFUaUC2wVEE6bbwdp9oWvvR0UEHUFyDMYX6z0Q=
+
+Name: tips/images/code-assist.png
+SHA-256-Digest: sxkBmsOirWeJQO5qQRsTe3/G2GSEXY33FKDpvo8ZYBg=
+
+Name: reference/breakpoints/images/ref-breakpoint_condition.PNG
+SHA-256-Digest: 5Pq1RF1qQbi6kUZc2yFnAMq5xquVPdZodKlz0+wqTD8=
+
+Name: images/org.eclipse.jdt.ui/obj16/annotation_obj.svg
+SHA-256-Digest: Ygfrajfmxk0JaC5S7dfutR9QwFexj1+/50MDCHcLos0=
+
+Name: reference/views/debug/ref-resume.htm
+SHA-256-Digest: jURhKzI3yARx6NkviVZ6UPqEghi5KILxmFUjsBAZ9Yc=
+
+Name: reference/views/breakpoints/ref-selectdefaultws_viewaction.htm
+SHA-256-Digest: Diftf3RtDwfTO9xCZIbBoeNhwDePNJUPXxyf3LtBJxg=
+
+Name: images/org.eclipse.jdt.ui/etool16/mark_occurrences.svg
+SHA-256-Digest: 7SivXxmZNICVn5a5zU7nyO5PXsvCCQpYADVrenaRvz4=
+
+Name: reference/preferences/java/debug/ref-logical_structures.htm
+SHA-256-Digest: 01yCwbl7QejrsF7fIyeJUy5dU8MZpZ9sJzHDYP9mZIE=
+
+Name: reference/views/debug/images/ref-editstepfilters.PNG
+SHA-256-Digest: caX1c42xGWGWyf0XW/HpEJ92DUetaT22br7KvNiyl70=
+
+Name: reference/views/shared/images/force-return-code.png
+SHA-256-Digest: xHCrYltfLgG/i/SAJHeuNVrhpcb5WTTgVK2dej1jl6E=
+
+Name: gettingStarted/images/j2se50/suppress-proposed.png
+SHA-256-Digest: Hfzii9FWj1MicnF5hclishc3mbxJTvf6zuQhYxwwz8k=
+
+Name: reference/views/console/ref-terminate_action.htm
+SHA-256-Digest: Mfb5VPev7r9jWqD/uruvBeeOu551PiP0TzQVAn/76vY=
+
+Name: tips/images/build-path-error-decorator.png
+SHA-256-Digest: XJ5RuVRhXHvxgqW7PAdlWFY0pHqRbfZicQQvBWCeJew=
+
+Name: reference/views/debug/images/ref-monitors_supported.PNG
+SHA-256-Digest: I+Tzny4wpCmxdkXBlB+e0Y+UV+ajcwmStjCmYvkKWLY=
+
+Name: tips/images/java_stack_console.png
+SHA-256-Digest: 4eiI7NEwVw+tGiHa87v+HT5jK3+rkL9Vd2Jan1fbCxk=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout43.png
+SHA-256-Digest: dGKjIEcX3Z6vZ2KlB9BJY4RbHccHDnz30ONa2wdoouM=
+
+Name: tips/images/instanceof-compl-proposals.png
+SHA-256-Digest: 02/Ixyfbm0c94NNRLeswAoQYiT1SIClyoVFXd/7RK9Y=
+
+Name: gettingStarted/images/pref_jre.png
+SHA-256-Digest: cyIztXole9k+tNEgqByWbF/ORl3kkrbKHWwvY4zimTw=
+
+Name: gettingStarted/images/run_dialog_arguments.png
+SHA-256-Digest: RDrcgNLdXUJ4OxYVOku0GW64809yNNwTu14rsQRITig=
+
+Name: images/org.eclipse.debug.ui/elcl16/stepover_co.svg
+SHA-256-Digest: fyyp/0mzt/KHi7Tpr9hnXjYFA1k2tj2Xkr6IEF7RGIE=
+
+Name: images/org.eclipse.jdt.ui/obj16/localvariable_obj.svg
+SHA-256-Digest: DoPITUhTPBA5tBVbXmuqLdSdCcsQg8gZaLA5UBiNHzE=
+
+Name: reference/views/debug/images/ref-filtertype.PNG
+SHA-256-Digest: /ajeDkxNSETPAmdqY0JO4/6gHIQyubsqrFuDR0VQtYE=
+
+Name: images/org.eclipse.ui.console/elcl16/new_con.svg
+SHA-256-Digest: JOJrM3n2rIuPNzma/GiHeSzJpDO/IgowsLa3RUhPckg=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/detail_formatter.png
+SHA-256-Digest: TVQuAFcWJRRJzR6xERHsig8PMNSIXhQHrzGhtwDi+7A=
+
+Name: images/org.eclipse.jdt.ui/obj16/search_decl_obj.svg
+SHA-256-Digest: tdvCT/DlXQrD9OIjwVxq4EJSfaJF1O/s6di6GzBoZN8=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_change.svg
+SHA-256-Digest: OTCluyCZlj+/HSW29nc1MvDebsCj90xa359NY3Q9/v4=
+
+Name: gettingStarted/images/view_search_previous.png
+SHA-256-Digest: 2B+aa1COVRaYXgkk3gKpplNQDy8e92dUg24f4mNGE/8=
+
+Name: reference/views/breakpoints/ref-modification_contextaction.htm
+SHA-256-Digest: zIF2sYA39KLpicGSxXKyeQTeajf6dSOof9fzdZYKOZw=
+
+Name: gettingStarted/qs-12.htm
+SHA-256-Digest: UcB1OJ/JqTUptGfo8+fKvq1hXVa9kQGqVwms3ePmd3A=
+
+Name: images/org.eclipse.jdt.ui/obj16/jcu_resource_obj.svg
+SHA-256-Digest: idePoRXmzJkI6kajuO0bt22E1sUYVZT+mr5H0smax+w=
+
+Name: reference/views/debug/images/ref-opendeclared.PNG
+SHA-256-Digest: WwHVZAjsW80IpJJD3rJeuGigx2eFsnvLl1DDNrfHWPY=
+
+Name: tips/images/trigger-breakpoint-view-ruler.png
+SHA-256-Digest: t+PO22sNAXe2PkUPeXd8SqxlH4C3rw1ryWlEsHuxEwg=
+
+Name: gettingStarted/images/j2se50/view_search_listInteger_inexact.png
+SHA-256-Digest: YWwq2fzIH9u+QLLKpzlnVpC9uNiLDQBAgqcl1Eb09o0=
+
+Name: reference/breakpoints/ref-condition_option.htm
+SHA-256-Digest: c5fVEGMHMl1N9UyrSnhRhGXKUIWUQ0PtkS4jc44zvN8=
+
+Name: gettingStarted/images/java7/move-exceptions-to-separate-catch-bloc
+ k.png
+SHA-256-Digest: L2Zi5W6a8VYdDp3aBihrRbJLsphpri3uOAHRIqWYo/o=
+
+Name: concepts/concept-access-rules-combine-rules.htm
+SHA-256-Digest: za60nbA1Mom2qLqDyT4MIre5npdkDdJugyZrGNbF4R8=
+
+Name: gettingStarted/images/move_dialog.png
+SHA-256-Digest: ApRymnhvP0pEZjkyOGFg8DlDf1fZD0V4ja2RpAAswzo=
+
+Name: gettingStarted/images/editor_vectortest_testSizeIsThree.png
+SHA-256-Digest: DLul2lnJvlDBdPnAU6ic+jbdZRhV1ge+GOFBpIg5W0Q=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout58.png
+SHA-256-Digest: yPvT5ulc8PsGnY6LWAOuFZeQoQXjxXstmzMqaCxEygM=
+
+Name: reference/views/shared/ref-togglewp.htm
+SHA-256-Digest: A99klBm0YG9JDUQSTUCDbgyWbLwI0InRu7hufsBness=
+
+Name: gettingStarted/images/java7/pde-api-pref-page.png
+SHA-256-Digest: w8KvQiE6km6exh1yQ2ndXtItZayVsJ4IfKqvm9XxrwQ=
+
+Name: reference/breakpoints/images/ref-breakpoint_suspendsubclass.PNG
+SHA-256-Digest: 2YPiLoCt+1a3BCH/PAQls4IDRz/zP8C9wbnt4yKrxPc=
+
+Name: images/org.eclipse.jdt.ui/ovr16/synch_co.svg
+SHA-256-Digest: swzGjiuQTBt7tP2nFNvq6Szxe13XP6MK15HkQYUOttY=
+
+Name: reference/breakpoints/images/ref-breakpoint_uncaught.PNG
+SHA-256-Digest: uHEYo/Es/NVuN0vNaC51RATl6KiuiLPSMmZMpNnD4hw=
+
+Name: tips/images/javadoc-view.png
+SHA-256-Digest: 9yKNmeidewJ8nKoBlO4Tx2jAj14QzyOit7Lq+s7hK6o=
+
+Name: tips/images/hovergenericsignature.png
+SHA-256-Digest: qiAjswnoPGBZhOjBV9Abvyc9D9WdkrmElfvk3uBND94=
+
+Name: reference/views/breakpoints/ref-import_contextaction.htm
+SHA-256-Digest: onFtXcf6TvuL9usJ75qO0YMLFM9kUKk0xdInxlyt5k8=
+
+Name: tasks/tasks-JREs.htm
+SHA-256-Digest: XBHflRt34xWLrWJ3jzI/xXZtvtI+R6sQZvP1UNwhv0E=
+
+Name: tips/images/type-filter.png
+SHA-256-Digest: D61B5pb5FTlByG3FLxxXUOyQuBlMVYbBuPtswsVhRQY=
+
+Name: gettingStarted/images/override_implement_dialog.png
+SHA-256-Digest: 2Z3YNoWzYobbNZCJJIE7+uf3R2S34BJC51BX4gnrQVE=
+
+Name: reference/views/expressions/ref-edit.htm
+SHA-256-Digest: oatW2JX6h39QrLv0om7ULP93g6z84iA/HaedZhe0Fa4=
+
+Name: reference/views/expressions/ref-reevaluate.htm
+SHA-256-Digest: Y91nNxK9EhAPfIJPiH9gVj43keUREi2yT5rR1iU8inA=
+
+Name: images/org.eclipse.jdt.ui/obj16/file_obj.svg
+SHA-256-Digest: FLi0LJKAaPAWRcdvwA6/xaJLzaj8LvBnS70bjKgrJ44=
+
+Name: reference/wizards/ref-import_launch_configs.htm
+SHA-256-Digest: 8ifF11s76cMgBaF2EdmCs7w+BqpURgWeejk+eWDTdw4=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout5.htm
+SHA-256-Digest: qLxiWexKW6qD6KDVtJYEFrmoZMo2qt/emirF++jeAg8=
+
+Name: gettingStarted/qs-OpenJavaEditor.htm
+SHA-256-Digest: mfSaJKMPW/xgo59gYaZYuscaDT5dR5j2Dvejb3C3mZI=
+
+Name: reference/menus/run/images/ref-run_dialog.PNG
+SHA-256-Digest: 7rwn+1IecvMU0cA4bQgMrIeHam7taYYyhvTZwq7RiFA=
+
+Name: images/org.eclipse.jdt.debug.ui/ovr16/ownsmonitor_ovr.svg
+SHA-256-Digest: R3pC2CDIdMZ6XjjH4DT3hIFAmxpAzF7uj6WBu9A6qow=
+
+Name: tips/images/ignore-warnings-source-folders.png
+SHA-256-Digest: CCGkMc7CvZBTNaCXF/MJbBczcQQemCIzZz7H4PIzPl4=
+
+Name: images/external-link-ltr-icon.svg
+SHA-256-Digest: gQRvNhxnGHpmUPxGOIZXPGenKAvQU42aWjs/f3QRY4A=
+
+Name: tips/images/override-method.png
+SHA-256-Digest: O5uL0LKFdkDFiejJKiEqP2VVwDD1h49j0lRSIEsEq/g=
+
+Name: tasks/task-remove_line_breakpoints.htm
+SHA-256-Digest: lwH8KlD5kf1uE554w5sIR/xgLp3KIY1KXKNd61LNaMM=
+
+Name: tips/images/quickfix_convert_to_static_import.png
+SHA-256-Digest: RBgKk1d4ySV01PyFhIwkSPW46/J+n+eazp6k7pHxCJw=
+
+Name: images/org.eclipse.jdt.ui/obj16/template_swt_obj.svg
+SHA-256-Digest: 6is1bUNNYPzZtoPiNLvs2OCbAvg1Xug4Go9DXGgAmY8=
+
+Name: tips/images/code-assist-argument-proposal.png
+SHA-256-Digest: 0FkqM56H65pqpvhv3MPZGZ2UnNM77H6ySIw5WaVnjuI=
+
+Name: reference/preferences/java/debug/ref-step_filtering.htm
+SHA-256-Digest: RRFv6xrA3lNmPRot1P7fmWASsEp6Wl853E+lbPWiFhs=
+
+Name: reference/menus/run/ref-dll_debug.htm
+SHA-256-Digest: 4MhUhVZlcjEB5F+2Y9zAjNzkh1RgkMrhPxB4El+F6EI=
+
+Name: reference/preferences/java/editor/ref-preferences-mark-occurrences
+ .htm
+SHA-256-Digest: /tTmwl375XnH00vn4hsEay+9soFL18vSqEw4UoGPhmU=
+
+Name: reference/ref-icons.htm
+SHA-256-Digest: cDlrRPzmDYA6XiDgyp5Nwb5V4iwUa3vSLr/hShJnzps=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout6a.png
+SHA-256-Digest: SrLYH9obJl7YswhgMbQKG26YmMaWosYVI/PPdxWGyKQ=
+
+Name: reference/preferences/java/ref-preferences-properties-files-editor
+ .htm
+SHA-256-Digest: nH7jVAmeZxRdihrFZKvZC4LSUuewTy80fC4pZnJXdIE=
+
+Name: gettingStarted/images/workbench_testcase_errors.png
+SHA-256-Digest: uo8xRFLlr8jddUFe3NnhqvDPKSTE9aQq4cVzr9wSrqQ=
+
+Name: reference/menus/run/images/ref-debug_as.PNG
+SHA-256-Digest: xbmtkMeRsPA3NE4LilGb7Bm17yGBCyypaclwkDa5qto=
+
+Name: tips/images/completiononcamelcase.png
+SHA-256-Digest: WO2N/kchaEs8/LTuvt9jwrlts6B6U8t1kFbJF8xdAuw=
+
+Name: gettingStarted/qs-OrganizeImports.htm
+SHA-256-Digest: 2v2uZnikKttk2gBcDX/gUfZRVpQnEl7yClMRyo7kEGs=
+
+Name: images/org.eclipse.debug.ui/elcl16/stepinto_co.svg
+SHA-256-Digest: 390KCozeP6xbPShrEkYxto55KMJRHNykoqlRjacU1JA=
+
+Name: gettingStarted/images/j2se50/suppress-applied.png
+SHA-256-Digest: A0FnieH5gvQWkNi8RKrj28zzOt/nx8VdcB8rHCtajh0=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_exitcontex
+ t.PNG
+SHA-256-Digest: MLqoix5GOG/SIovpjEjNBiGKE2dnWzfzUnKcpCqRPWg=
+
+Name: reference/views/debug/ref-stepover.htm
+SHA-256-Digest: LwZlURuR7KIo6IzdoJt+qpgHoHWjbX1cDhz+H+aKKV4=
+
+Name: images/org.eclipse.jdt.junit/obj16/testok.svg
+SHA-256-Digest: DnTmFGeccoFiXLSyTofNfwaitCn5kMKe4R+wYCkGvHM=
+
+Name: reference/preferences/run-debug/ref-perspectives.htm
+SHA-256-Digest: 22cliRboXQVyQ+ld18L32IrHTMEH7LicpQ1FG7srEAI=
+
+Name: concepts/concept-build-classpath.htm
+SHA-256-Digest: m+6SAZc72rwAKBXLjCiiLeg52tXe3J5U917Ba30WxbE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout42.png
+SHA-256-Digest: jX/lOdZ66c0Ad6xYtHHNqM96ppJfNygotjBaR5ziYuA=
+
+Name: tips/images/code-templates.png
+SHA-256-Digest: SbE+342VtgkWAzCiTDRM/w5eh0QYctKo6RQ2BXNg9+k=
+
+Name: images/org.eclipse.debug.ui/obj16/osprc_obj.svg
+SHA-256-Digest: WFmCefXBhL6+ybu3AIto6CIA7xPf/zZ3xjMOlnamzVY=
+
+Name: reference/ref-menu-search.htm
+SHA-256-Digest: nEfMNsK71vHeVPvtSZ1z944ChXhr/08pfqJ6qC5KkZ8=
+
+Name: reference/views/shared/ref-paste.htm
+SHA-256-Digest: EoUa/B9+XiVxqG9vIds+BiyjSfdBjmZND7Ijrm8Ezfs=
+
+Name: images/org.eclipse.jdt.ui/obj16/exclusion_filter_attrib.svg
+SHA-256-Digest: D71ewigf38usYfiGPT8dMgEN/OZlUEURToNtWnQ7CI0=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/perspective-prompt.png
+SHA-256-Digest: NAU8r2j52GsYnqXfX1sm+2wAxYJoM0FoxllTm6CMDV4=
+
+Name: reference/views/breakpoints/ref-enable_contextaction.htm
+SHA-256-Digest: FkbDkg5/JGHIIN8wMouXCjKw24GH0L9e0SrLyatNVbs=
+
+Name: tasks/tasks-63.htm
+SHA-256-Digest: vtygJYs8f+SkM13WYML8GuLlDl7e5v6blINs9eyvAAM=
+
+Name: whatsNew/images/markdown_hover.png
+SHA-256-Digest: 3vTsq2hAi9a2Kd+LFAsOJaEQDgvroSgMLhsTWxOoyE8=
+
+Name: gettingStarted/images/j2se50/view_search_listInteger.png
+SHA-256-Digest: gc8WAnKgBIay+A+sNlkAo9c8dBqv61bvBm+UqrioWyY=
+
+Name: tips/images/code-assist-newmethod.png
+SHA-256-Digest: gQ3cn/hMM++bkkG1izfW2JysrOxD3dvSsC8CD20eMOA=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/sethitcount_co.svg
+SHA-256-Digest: jPl6/tn0yNUsGJtddi1i1LQdupUAbBJh6+WdiqIdF6M=
+
+Name: images/org.eclipse.jdt.ui/elcl16/hierarchy_co.svg
+SHA-256-Digest: crMMQe69S/Zh55BHqvF90AG50Dbc8ebVD10b6TSCCCQ=
+
+Name: tips/images/code-assist-with-import-result.png
+SHA-256-Digest: 4E5S+Ji+6PRgcb6CqVuqUv5qQxV8C0Va8wc5siXZXFw=
+
+Name: reference/menus/run/ref-debug_as.htm
+SHA-256-Digest: tp1o6xqUoxhqLthSyxfuyyDnQ+431nqsZm7irgK2OK4=
+
+Name: reference/views/breakpoints/ref-suspendpolicy_contextaction.htm
+SHA-256-Digest: ThYFYNc+meFr3c1gWt3aNmDKMNbxjRWPbid96kISEiE=
+
+Name: gettingStarted/images/java7/add-safevarargs.png
+SHA-256-Digest: 6UefXqjfyl5kqf9upPPigrPsKBb7B3r5qSYNY55htEI=
+
+Name: gettingStarted/qs-Quickviews.htm
+SHA-256-Digest: G/LFyVkCRdZqYY6CITACrJ3ORBs4PYg0Y09XoOluUrk=
+
+Name: reference/views/debug/images/ref-breadcrumb.png
+SHA-256-Digest: UQ7fbhhXF4UsapYSjNSQXw4hpJlFrn8Z1k1p0V90xsA=
+
+Name: reference/views/debug/images/ref-find_dialog.PNG
+SHA-256-Digest: Ni9N2v73I5ETIyVmZqmZPNPdjjjeqdklPFFRWE/b0m4=
+
+Name: whatsNew/images/exceptionObjects2.png
+SHA-256-Digest: kID4C0YzeUVlsfQrhvnHCFDk/61cvxJ6ngVaLy77fn4=
+
+Name: images/org.eclipse.debug.ui/elcl16/drop_to_frame.svg
+SHA-256-Digest: 1loEFHiR8gpO1C9u99F/drznn6te5F+u5oeCmkNkMro=
+
+Name: concepts/concept-java-views-decorators.htm
+SHA-256-Digest: TG8/a92xND+OeK7myJEqhtbx2+blO/4NOBu4aI00yvs=
+
+Name: gettingStarted/images/wiz_new_testcase.png
+SHA-256-Digest: 1jNHMBOND0ybWuMw0CzKCfulUPGfDP4yZvO+YGAm7Kk=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/all_instances.svg
+SHA-256-Digest: SzjrLkCb0HaTNTOIyhGo2u094OSQG5BOlTn8l0EGrwc=
+
+Name: reference/views/shared/ref-vertview.htm
+SHA-256-Digest: jja6LYjk2o4tdKXK/CsR8jMwOt43UKwf5eqV9eLMc/Y=
+
+Name: tips/images/is-modular-configuration.png
+SHA-256-Digest: Akqmt/7XhQyNtDnAVSZMn+8YxJVZa7YF+xNWsCH3PdI=
+
+Name: reference/views/shared/images/ref-contentassist.PNG
+SHA-256-Digest: 61k4exLysNi4LP9yH3DGBcppcHI6ppPYTF0RQ3SqLHk=
+
+Name: images/org.eclipse.jdt.ui/elcl16/filter_ps.svg
+SHA-256-Digest: t7ALc5QlBIDzVp9yo8V0kvq0fn9r4p+jjBfnJMRkFCA=
+
+Name: gettingStarted/images/qs-DetectingExistingLayout2.png
+SHA-256-Digest: lJ9bEqnEuWX82tmMvzxPl2W9l6tsivu49/Pr8jjTWFk=
+
+Name: gettingStarted/images/editor_mytestcase_field.png
+SHA-256-Digest: md3L6fKq4UHxuvt70bqkzkNECVinmumf8VXiZIb4kQ8=
+
+Name: reference/views/expressions/images/ref-reevaluate.PNG
+SHA-256-Digest: lvHj4Jy78qe7QEZMYCMWeW5wdjP4DDZmWX/eXcxvHGw=
+
+Name: images/org.eclipse.jdt.ui/obj16/field_default_obj.svg
+SHA-256-Digest: mck/uB4h5GQM7PY14itU6ymg7lAG1Gub8wT68ImYNCw=
+
+Name: reference/images/contentassist.png
+SHA-256-Digest: dImL89lUg3365/8OoiG9ByV9KmBVxuW0iyhDcCHz6+8=
+
+Name: concepts/cdebugger.htm
+SHA-256-Digest: P9AdXAOFS1i8vj96l4vBjZEX8V5gQa5hCv9aHsiqz80=
+
+Name: images/org.eclipse.jdt.ui/elcl16/sub_co.svg
+SHA-256-Digest: YgQFnvgqWmqad3gq9A6zjC4CFJFohOzDcylYmQP0NlQ=
+
+Name: reference/views/shared/ref-selectcolumns.htm
+SHA-256-Digest: EiyV3sB9TcJmYEFaecQXjlknvKDlgI5SRctZjkcB/pM=
+
+Name: gettingStarted/images/view_search_research_menu.png
+SHA-256-Digest: /c+aTmKwoutrcW4l99phEuqa69WM48ydY+uB1mlqxlU=
+
+Name: reference/breakpoints/ref-access_option.htm
+SHA-256-Digest: kd12puGeGJG8ZmDcaah2Ie7CzDdxjontzutPiEhLUKo=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/logical_structure_toggle.png
+SHA-256-Digest: XPpDbTXyGAWVxheAkopDOfKUjwA1FGOw0OZ6vlBOT5o=
+
+Name: concepts/images/qs-37a.png
+SHA-256-Digest: 0J2y0+6dJn/PvAC2sGG5+SA51pP+r1+6kcLEFombJFI=
+
+Name: images/org.eclipse.debug.ui/elcl16/stepbystep_co.svg
+SHA-256-Digest: 3ivNNc6loPdBaZsSIaG+dlv5SoFj83F+tqhR5GAJZ5U=
+
+Name: tips/images/warn-deprecation-x2.png
+SHA-256-Digest: njditZzeQWGl8zXWNltKDpeUok/FyMK4uz2pVVHTfwg=
+
+Name: images/org.eclipse.jdt.ui/elcl16/definingtype_sort_co.svg
+SHA-256-Digest: 8hJrbAnAMn2K3xpdh2hgDcEvxepHRycTMCzHFDiD7nM=
+
+Name: reference/menus/run/ref-run_history.htm
+SHA-256-Digest: RTZck6K0bCQMTSQfnwqk+SOMGYPlvN1uOr3bUYTm9fI=
+
+Name: reference/preferences/java/codestyle/ref-preferences-formatter.htm
+SHA-256-Digest: LBRiRquUQKfQQc+1JSU2Kng2j84xTBz1LFqvkQ2nCTU=
+
+Name: gettingStarted/images/editor_mytestcase_outline_override.png
+SHA-256-Digest: RVHsq0p/jZog+RpRTh+sNQ11q49hs+Gr6sHm+ISC4Wo=
+
+Name: reference/views/shared/ref-showlogical.htm
+SHA-256-Digest: IVKdEyXZCwRBIesafIn594vFlnv1qhfVKcXkc/jT8vA=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/expressions-history.png
+SHA-256-Digest: XI5Df3HkEON03XXVPm2yTXysDIE3YIdO8HU/X4ahmZ8=
+
+Name: reference/views/debug/ref-executioncontrolcommands.htm
+SHA-256-Digest: mz210pPBhsTuZ7AicB0cqG0vS24aEyez9VgdiY5yqHI=
+
+Name: tips/images/package-abbreviations-off.png
+SHA-256-Digest: iSOoiW0nEAxVtks2nvb77lU0wdBVbq5irRGq5157UNE=
+
+Name: reference/views/expressions/images/ref-java.PNG
+SHA-256-Digest: otQKoSxnMNddPIB1ct38jT8l5+UC8KFOxCcGUWuJDcs=
+
+Name: reference/views/console/ref-removeallterminated_action.htm
+SHA-256-Digest: 8o5XfREa4nHJ4UCbgZYScT1hk94e1xJ5mcMXoZ5eTYs=
+
+Name: reference/views/debug/ref-usestepfilters.htm
+SHA-256-Digest: DMTcpLy59BtRWcadGlFV9yA68fTZKaeRbNKp6RVhtsM=
+
+Name: reference/views/debug/ref-stepinto.htm
+SHA-256-Digest: LXPCvq/Ks0Zp5lagv85z3YG4UADCobQUGKmvdEEs+MA=
+
+Name: gettingStarted/images/editor_testsuite_outline_collectinheritedmet
+ hod.png
+SHA-256-Digest: LuEN20IYbiqkqeR/W/yL7AxLYJRhOYTpk+iirSEcb5Y=
+
+Name: tasks/tasks-consoleAppearance.htm
+SHA-256-Digest: pWoH312YcUAOYr3qBtdwpYB3kt7Iicc4IzCz1FPqpdE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout46.png
+SHA-256-Digest: ccdzUIdSA7p0VaR5wlI5hrBQNwd8eac/vYxh+FZ3rfQ=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/term_sbook.svg
+SHA-256-Digest: hAYI1Gq6rZ2UtDrS+HgMe1xZHY5BnfB8OuBh6U3h/tk=
+
+Name: reference/preferences/java/codestyle/ref-preferences-organize-impo
+ rts.htm
+SHA-256-Digest: co0H6t7xQXIWlZyLXAHaxZDiJ1Xn6TT6O/PZEv3QRAU=
+
+Name: gettingStarted/images/j2se50/enum.png
+SHA-256-Digest: CqFEGj13Q7vfHIH1nCMMTzqmwJgPjQThZrnBLoj3jp4=
+
+Name: tasks/tasks-75.htm
+SHA-256-Digest: QGyxLr87MDzrBQHY6jCmEcNVOJ2cpf7jvdcx/4phkco=
+
+Name: gettingStarted/images/wiz_new_project.png
+SHA-256-Digest: omLQLyCwyIWHGSVkqNU9QHrHXOKFoq7KqtjcI+bCOj4=
+
+Name: images/org.eclipse.jdt.ui/ovr16/error_co.svg
+SHA-256-Digest: zxw9pahuGiUyTOgoumNKQM71KcbK/gIQnnR+bnvUiS8=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/stack_trace.png
+SHA-256-Digest: anerCFY7fy/Eq7/BCdO/qp6ftZag4mKdd+VNBG2IJgk=
+
+Name: images/org.eclipse.jdt.junit/obj16/testrun.svg
+SHA-256-Digest: KRih1XAm0HnewkSFG1955lYe9CkRARJidNX70pFjEQI=
+
+Name: reference/views/shared/images/ref-findreplace_dialog.PNG
+SHA-256-Digest: eMruuF0MpLmAJOPk67P3lVzeYeyjB4dct+pRcn2Yivg=
+
+Name: gettingStarted/images/j2se50/quick-fix.png
+SHA-256-Digest: WLS3B1jakAbv0pbHF8n60FDavCt3BBLYNHTjJNIT5bM=
+
+Name: images/org.eclipse.jdt.ui/elcl16/ch_cancel.svg
+SHA-256-Digest: D2vuzHepiBhzt9i1mj7kaIqV2mfSEo/8ZRyffv2IOsE=
+
+Name: reference/breakpoints/images/ref-breakpoint_triggerpoint_overlay.P
+ NG
+SHA-256-Digest: X5nLFonn4D+GTWNM91w1vHwutFQNYb4eWUNLJTUYdXs=
+
+Name: gettingStarted/images/java7/redundant-specification-of-type-argume
+ nts.png
+SHA-256-Digest: A1Ja4dLJeC9ZrUpr2mX/gLc/Tvy+8etG3qY1c1AHyo4=
+
+Name: images/org.eclipse.jdt.ui/obj16/packd_obj.svg
+SHA-256-Digest: 0QAMepvQrBlbN1FbQ7isZwpE73BC3O9G/1WLd3Okdsw=
+
+Name: reference/views/shared/ref-wrap.htm
+SHA-256-Digest: uqjL1CunWO72N3d7xOz/QTm7txMuiVOWjVi6GAVc9VI=
+
+Name: reference/menus/run/images/ref-debug_dialog.PNG
+SHA-256-Digest: CJZeR2Q2J7FwhFkm6W58Fm8QZcg578VLtqRiItU44qg=
+
+Name: tasks/task-relaunch_program.htm
+SHA-256-Digest: ycl3ETMjPde/VeCtRN2jWCYMYy9GLIi0m+Z/bj5mHpU=
+
+Name: images/org.eclipse.jdt.ui/ovr16/class_abs_tsk.svg
+SHA-256-Digest: TgqRI46oOjiWALOucEqXpiHxMES7d58/ZRi7iEZYMbg=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/run_exc.svg
+SHA-256-Digest: qAe+hQsg0vylXojbDL3ZsMAhu3qxi6XEscRHXGutjPY=
+
+Name: tasks/tasks-java-local-configuration.htm
+SHA-256-Digest: MZOyuN8NIU+wb5SX8zfKvKm79fiTOwBmFwWLmDv4IO4=
+
+Name: tips/images/codeassist-getter.png
+SHA-256-Digest: m4uP5P0k8cdsht925xJGXYhMVKezHQCr2Zyp0MqtqgI=
+
+Name: gettingStarted/images/pref_buildpath.png
+SHA-256-Digest: YZjW34/dGALJCcIGoBWlO8mUazlWUa8SymhNL7MLDQs=
+
+Name: gettingStarted/qs-9.htm
+SHA-256-Digest: QcZWl2o+DFRX87LVad1lPuOYAcua6LT6ENalyW0HsSE=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout30.png
+SHA-256-Digest: PfwJLmWT+rkLagdv4v7X9PltpXAmFuzR5YDz2V7gI1k=
+
+Name: reference/views/debug/ref-showsystemthreads.htm
+SHA-256-Digest: wd/jykqpw5FhunzsnHBzrY1CRvH0uVZYl4SoQJeXW/4=
+
+Name: images/org.eclipse.jdt.junit/obj16/tsuiterun.svg
+SHA-256-Digest: 3RF+HFWUt+210GownxaxIFV28w6OwZxJUojTo5QzukI=
+
+Name: reference/views/expressions/images/ref-enable.PNG
+SHA-256-Digest: 1OG7exCjgMY/SJYVk7Pa/pabpkeoxrA4S/d8U42CvzY=
+
+Name: tasks/images/task-null-annotations-qf-bundle.png
+SHA-256-Digest: trXdVgomYLhNA4fb9QdqykN3HERQMUcc7IGE+0FDqD8=
+
+Name: images/org.eclipse.debug.ui/obj16/debugt_obj.svg
+SHA-256-Digest: RkoVQ3iFTineiNkbhIak3v/DFafGFY1bqwJeIcpBR8U=
+
+Name: tasks/task-inspecting.htm
+SHA-256-Digest: A6unmStxDYnFaPTv5QRAqfTBpRP4cUJaogSh3Aq/MhM=
+
+Name: images/org.eclipse.jdt.debug.ui/obj16/package_obj.svg
+SHA-256-Digest: OyRuSJ/sNs9Ps8V0+4y1TpKHUcFAXsk+qvJECDSF0CY=
+
+Name: images/org.eclipse.jdt.ui/obj16/never_translate.svg
+SHA-256-Digest: fRhddB1t45HDCRhxjAqedwlo0eVn2Tebsxl4mFKaZAA=
+
+Name: whatsNew/images/move-filtersbutton-to-top-other-way.png
+SHA-256-Digest: O7QbitZcuyTnTCTjGewzXIxKGT4HnuErXM0ThDDaTas=
+
+Name: tasks/tasks-32.htm
+SHA-256-Digest: OWPmJdP5z75p241rixjppzw3g5FLVy/bY4VDp4cV+rk=
+
+Name: images/org.eclipse.jdt.ui/elcl16/synced.svg
+SHA-256-Digest: Ml0GJSB5yEreXEHrSMfiv9+ijX193hZI2Hl0IcYsm2M=
+
+Name: gettingStarted/images/j2se50/view_search_listInteger_unfiltered.pn
+ g
+SHA-256-Digest: JLmf7Bnl7ElRIMIGqTaKuhF6Oh7wC11o3C3Be8rOchI=
+
+Name: images/org.eclipse.jdt.ui/ovr16/deprecated.svg
+SHA-256-Digest: FKA09utYCm8qZhG0uTlTh/J9UbrGKIgPO4Itf7zEPuM=
+
+Name: images/org.eclipse.ltk.ui.refactoring/obj16/file_change.svg
+SHA-256-Digest: 3+tEeUvCfdQTGW/aCr7eHozomqeTbkLQ5JdVjWI8lJo=
+
+Name: tasks/task-scrapbook_error_reporting.htm
+SHA-256-Digest: 4msTQ08XykeQZRGISd9Eoy0y29JaFHdkFe/uBRGF7To=
+
+Name: reference/views/shared/ref-showcolumns.htm
+SHA-256-Digest: n3i0FH2aPqXTM1ztUO/YrHOo12xSdh1FCgrKXvbHO1U=
+
+Name: reference/views/ref-type-hierarchy.htm
+SHA-256-Digest: 3vIA4MfT5p24xDkD5YgO2vOcJHB1XhIxWOEN05Y6cMc=
+
+Name: tips/images/quickfix-create-for-loop-array.txt
+SHA-256-Digest: R7lgij5xX0/XHbDQi45MGrCaFtlpgpy0uTtYrVC/D54=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/class-load-breakpoint.png
+SHA-256-Digest: xVEyuMcie8uDWv10/0gQONaW9nH2hShVE0wm3KbI1YU=
+
+Name: gettingStarted/qs-WorkingWithExistingLayout6.htm
+SHA-256-Digest: uaOVBuOboL7fir5OYpFCOIQgZqfEKtUCKQSVWwfeBEU=
+
+Name: reference/preferences/java/editor/ref-preferences-edit-template-di
+ alog.htm
+SHA-256-Digest: lh0rA375MaGvI3Z3dmjwKeKrkWWQoRadQdx7XbNyFnc=
+
+Name: reference/views/shared/images/ref-inspectresult.PNG
+SHA-256-Digest: Td7992KdDmn4f39o+zz4F1abpzvMwxXLgEuvexiCpXY=
+
+Name: gettingStarted/images/editor_testcase_search_references.png
+SHA-256-Digest: TYErFkrSW8TFXc6Xxj+ZToLkSPg25+df81dANOSa1Dg=
+
+Name: reference/preferences/java/editor/ref-preferences-templates.htm
+SHA-256-Digest: mIvWiUCvExAQy+0TIuInBOe906Gk87QwQDnAsGj/V/I=
+
+Name: gettingStarted/images/extract_method_dialog.png
+SHA-256-Digest: 2GAeZkQIgXbVgCAZMVCJo/dSZZyazEoaMl/MuCvlZBk=
+
+Name: tasks/images/tasks_201a.png
+SHA-256-Digest: ewu87HFx9YNk+bKnjm2XqDY6+hciNPRq6nnlHQu9I28=
+
+Name: gettingStarted/images/pref_compiler.png
+SHA-256-Digest: aFlj3O2n0fMnUlRV3NTkuL0/wJThUYlr5hZvn+2lWZQ=
+
+Name: contexts_JDT.xml
+SHA-256-Digest: SghEDoWhx7ulQgtV72WKTdUEh1Pc3ygEFoEabSFu9hg=
+
+Name: tips/images/working-set-selection.png
+SHA-256-Digest: Gr0sk6qyv9VgADjFoa/5k6B0EoFh36KN1RqEHxbjvU0=
+
+Name: reference/views/variables/ref-variables_view.htm
+SHA-256-Digest: /r59HJGYxndQ72jWqa+FBpYWRoUh1/xUc5kUXdxp0Gk=
+
+Name: reference/ref-jdt-faq.htm
+SHA-256-Digest: DtBDU2RvqyDY7TZAROleCFwJFoUG0zcUbc6/tRMg2q4=
+
+Name: images/org.eclipse.jdt.ui/ovr16/info_co.svg
+SHA-256-Digest: hIkqn2U+l4XxzFIDDMkw98b30DQ2B4exwTmuu8d58HA=
+
+Name: reference/preferences/java/buildpath/ref-preferences-classpath-var
+ iables.htm
+SHA-256-Digest: buNuo9iNcoQzgH8eq/bk+gj6WALw01QULxQb0aowg+w=
+
+Name: reference/views/debug/images/ref-sourcelookupdialog.PNG
+SHA-256-Digest: zqM/3hHBfSSrLcnbxAvJEMLBZ48tIyIn45e2xtE7MUg=
+
+Name: reference/views/debug/ref-droptoframe.htm
+SHA-256-Digest: uQyWkCxJKhvYOAQ+soEdX9lhMlezWAttedyqHpdldkU=
+
+Name: tips/images/show-junit-failure-trace-in-console-view.png
+SHA-256-Digest: oDKWCZUIfsKlsKSpdxilMQtJu/oWdS5UQQf9KyjwP10=
+
+Name: tips/images/org.eclipse.jdt.debug.ui/process_properties.png
+SHA-256-Digest: YVJEusBCiEFQ18BCd7ou6hthJpUWJDtbErFr/tBK9x8=
+
+Name: reference/views/console/images/ref-console_view.PNG
+SHA-256-Digest: zpZ08fdiCPbwG1N69mKHc7Kbt5+HbqOyYZYEpVFVLvo=
+
+Name: reference/views/shared/ref-preferences.htm
+SHA-256-Digest: FhVLerka9usJ4MaCAFeldnRWAWwFJcgwwx6BU99Kzqw=
+
+Name: plugin.properties
+SHA-256-Digest: 08kX4PCaOx2pMZpASkcdlZDVfmMXd4ztBGhN5Tl3pv4=
+
+Name: tasks/task-resuming_threads.htm
+SHA-256-Digest: aQu9dTiiq4dW9IoFZxt+D+IYF67nhJICR9fG+dHMUKU=
+
+Name: images/org.eclipse.jdt.ui/elcl16/forward_nav.svg
+SHA-256-Digest: VJUPWGLxZzmICLPCYSUeC66FORTs7DYkufuCH+QQ6/Y=
+
+Name: tasks/task-manage_conditional_breakpoint.htm
+SHA-256-Digest: CZFgs+x3IhpVutjL2mQDqX7uPL392ZH3uW5CT3lmNWU=
+
+Name: tips/images/quick-fix-uncaught-exception.png
+SHA-256-Digest: FGnWVm1EXlazC6xV2Y0kKFePhBDZG7FLMAdM6pWez80=
+
+Name: images/org.eclipse.debug.ui/elcl16/expandall.svg
+SHA-256-Digest: vI++kkfqbbz9foGwI1xhBORkOcP2hd18uBYm/gPebwM=
+
+Name: images/org.eclipse.jdt.debug.ui/etool16/disp_sbook.svg
+SHA-256-Digest: DiD+lLPT4cnQ+gAy3CHL5ZdGP7EdR2zNQLRDuJMlVyY=
+
+Name: gettingStarted/qs-AddMethod.htm
+SHA-256-Digest: l5h/q/6LSwFPUmBx3S4j//8+F080Q9sRMgmWR5lwqjY=
+
+Name: whatsNew/jdt_whatsnew.html
+SHA-256-Digest: ujLJsxSAZ3sHurIO1gjZmcvAXtww9UsrkPTJA8HINGA=
+
+Name: gettingStarted/images/quicktype_dialogs.png
+SHA-256-Digest: PhAY87/ujJ2QS1NcOfLeqvlxwbg7n9G35xpHQjw9frw=
+
+Name: images/org.eclipse.jdt.debug.ui/elcl16/static_co.svg
+SHA-256-Digest: XCLChY4mP8hYyxxhBNIWCmrJqXrJA/GqqO+DPqNwtw8=
+
+Name: reference/views/breakpoints/images/ref-views_breakpoint_properties
+ .PNG
+SHA-256-Digest: 6rIoDFrsThXW0QERae/lGMVdgG6SYYPHNuuoSLZZUJc=
+
+Name: reference/ref-dialog-tostring.htm
+SHA-256-Digest: okTt4IzrTA6Ts26MtVJPeshYZ0NXwB3Cnsc55lm8yf0=
+
+Name: reference/views/shared/images/ref-changestringvalue.PNG
+SHA-256-Digest: k+wjMmsB7r/ZFm7rTI/o3EKEZMveupxLm7BtEUScos8=
+
+Name: tips/images/toggle-trace-point-conditional-breakpoint.png
+SHA-256-Digest: yiyXaFGmqcS1vr5/Vpssw3c3/4MuvxFhPX2C6bn7AfY=
+
+Name: reference/ref-tostring-styles.htm
+SHA-256-Digest: 6A+1HbIg7vwPFk7/baJ2zkaV0nenC1d7aTbS6/HZPXM=
+
+Name: tasks/task-memory-preference.htm
+SHA-256-Digest: nbfQx1hSNxxo5nwIeV2DF3SpoaJqsaz2QhQ0NCqnKDU=
+
+Name: images/org.eclipse.jdt.ui/obj16/template_obj.svg
+SHA-256-Digest: v2rY53jp3Fkb6lwnXbb9jIUTNygD1WiEEtNvROa4SOs=
+
+Name: gettingStarted/images/rename_cu_preview_dialog.png
+SHA-256-Digest: As0CzH+SxCzi5L2vFnVjCVQhJ66m+1R97gmHT3XOikI=
+
+Name: gettingStarted/images/view_console_success.png
+SHA-256-Digest: i1EkKtNMPQeM+H6YaYHZrAf+gIiuAHzerJeIgoqYJQY=
+
+Name: gettingStarted/images/qs-DetectingExistingLayout1.png
+SHA-256-Digest: bduX0t4CWaZCfweH+yoQqyn+99jN9VipoyyIPIG5ldM=
+
+Name: reference/preferences/java/compiler/ref-preferences-task-tags.htm
+SHA-256-Digest: lYKYbgSo/Ifqma1D0hsohTsqQvpFtXgmZ50/1nTv/IE=
+
+Name: gettingStarted/images/generate_getter_setter_dialog.png
+SHA-256-Digest: XQiMmXFtL/aNnIbw9QzB4V/VLbkwn2KoQUca5FRboXk=
+
+Name: reference/menus/run/images/ref-debug_history.PNG
+SHA-256-Digest: SsurP2XVnp3q8rComSO0i2wYjNEpw5uT+dAlgfDmH38=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout45.png
+SHA-256-Digest: aeGyw5QdZWj58vBFm4rMHPAZz7otp2p92SuBBj8dCYg=
+
+Name: reference/menus/run/images/add_class_load_dialog.PNG
+SHA-256-Digest: ZNY1MUfGXOQ/J27wwBd2vfe1afpxIwnpfxiDGbQFUcg=
+
+Name: concepts/concept-template-variables.htm
+SHA-256-Digest: shunlj1aLRNPfiaEEd12IPAB+oRKefE3+70/HmIWoAo=
+
+Name: reference/views/debug/ref-opendeclared.htm
+SHA-256-Digest: VintDe2OsmoKmElMitf039wuwtI4dw1tTmwHQ8aUTGM=
+
+Name: reference/wizards/ref-import_breakpoints.htm
+SHA-256-Digest: Ylvk8DTQ60kq9elQB7cKPpOMwLuBRG6T22uxjGlg4mE=
+
+Name: images/org.eclipse.ui.console/elcl16/cut_edit.svg
+SHA-256-Digest: cur2rnAaPiCHnejLdRmkJFY/fRrBW23LPdvVKS9RfEo=
+
+Name: images/org.eclipse.jdt.ui/ovr16/maxlevel_co.svg
+SHA-256-Digest: MZo1wHu65oGr4jegBsPHyC4S7U5tNgIchBSHEb1EWDM=
+
+Name: tips/images/quickfix-create-for-loop-array.png
+SHA-256-Digest: bp+WpLf1i3cg3c1lpBeIO6HD1fHEpKt8MAQA9Fd52v4=
+
+Name: tasks/task-assign_default_jre.htm
+SHA-256-Digest: 6C6kHGEJczM7ZDw3Ur343r66XHoVH/4KkhbXn4Zt6iU=
+
+Name: tips/images/focus_ovr.svg
+SHA-256-Digest: 0GspAfIUNYD0S6O62x0ymyuoXepDi3wWp5+l5EhPGA0=
+
+Name: gettingStarted/images/qs-WorkingWithExistingLayout6c.png
+SHA-256-Digest: JoONcXDpA8eSznRAIl4FxAOuv2/5aO8ANNd4Nmy6EdE=
+
+Name: images/org.eclipse.jdt.ui/obj16/correction_cast.svg
+SHA-256-Digest: WFQkg9S0B2DP7Qb2lVfzqC+7Zwhjn6WB9AtYebrRs6U=
+
+Name: tips/images/convert-to-lambda-2.png
+SHA-256-Digest: zGWvX1yjnJoj/Fa6l1OKGqGl5Kbm+H8xSDg4EsHVj+s=
+
+Name: gettingStarted/images/j2se50/unused-warning.png
+SHA-256-Digest: VUyayCTAJTwFH+Mno5ZpqUEfo5SRDfyVaADOQqVgyEc=
+
+Name: reference/views/breakpoints/ref-sortby_viewaction.htm
+SHA-256-Digest: jVA06NVIJi3O7goQsOarqZ7zIGWx7ya61clU8SfpNE4=
+
+Name: reference/views/console/ref-show_out_action.htm
+SHA-256-Digest: 5hQ9ltpDZRxlNurFLxaUWE8H/lDHwWvfy26l56ToGq0=
+
+Name: tips/images/quick-assist-assign-statement2.png
+SHA-256-Digest: wkH18vGUU3bijPN5xRAKlS4tt+qv+svN2kSXb4feAY0=
+
+Name: gettingStarted/qs-BasicTutorial.htm
+SHA-256-Digest: p+fz20VpGwadO7P14BKbhP5V8wga8Gc0aG/zf1jBBPg=
+
+Name: tips/images/postfix-templates.png
+SHA-256-Digest: CCmpASoOlkfk1xfmkDHKdVS1J8/6ouNPDVuayWcs9q4=
+
+Name: gettingStarted/images/editor_vectortest_for_template.png
+SHA-256-Digest: QyxGA8vjXea0wXD11RfNgt/gCaTguJfIm+IuoltQ+wc=
+
+Name: reference/views/shared/images/ref-displayresult.PNG
+SHA-256-Digest: /snO+9n3JC7jb0dGmLrRQLZXwTOb8sBCSDjhpHdiQa0=
+
+Name: tips/images/jdt_library_entries_sorted.png
+SHA-256-Digest: QMwC8vnEcxprRuy74Yl+bhcRjS/8gnQ8+yj9UfYoGkI=
+
+Name: reference/views/debug/ref-opendeclaredhier.htm
+SHA-256-Digest: lMZ7Y+IOv0ncJqfQMruhG+nPnzkCLV485Yhn0Wlz0nI=
+
+Name: reference/views/shared/ref-cut.htm
+SHA-256-Digest: tyCVBCvYTxTzFRMLkJWaPinhRrxSPlrcpqpC1hvf2qo=
+
+Name: reference/preferences/java/ref-preferences-code-style.htm
+SHA-256-Digest: Wdpw4vbJjju4NnfyKwWULKG8sVThIAWbCQA3aWRrOWc=
+
+Name: images/org.eclipse.jdt.junit/obj16/tsuiteok.svg
+SHA-256-Digest: 742/KpDaks8PUeMNMsVcrIw04Ycc7RsUlF+1Wif3Vx8=
+
+Name: tasks/task-running_and_debugging.htm
+SHA-256-Digest: 2U+1OXZ9KA3laABcvQLK2gc41qlKqhJB9iEUYFx46IM=
+
+Name: reference/views/debug/ref-layout_tree.htm
+SHA-256-Digest: 36LPB5aslLzrlAZbgKNOzKAdHiTmnTfzrPvfkvmr77g=
+
+Name: reference/views/shared/ref-copy.htm
+SHA-256-Digest: 2Olz3HcIadB/ovjCY/SiS/NNsoVqT2xAFH7KPtX9eqw=
+
+Name: tips/images/suppresswarningsR31.png
+SHA-256-Digest: HtXZZlvjQQvjeAqsH7hR4OtPTilY1b/DxqDDUMj2doE=
+
+Name: images/org.eclipse.jdt.ui/obj16/compare_field.svg
+SHA-256-Digest: BqeQpXSdqEK5a8nLOgow3SaBhdOwJAFf2+wMYaiFp14=
+
+Name: about.html
+SHA-256-Digest: ncO+WCNUIJ0JLCOl/ot53yopwTqvvtVu0qSgblesdYo=
+
+Name: reference/views/debug/ref-suspend.htm
+SHA-256-Digest: SWqwUO9fPV4iJWy5TGTZgaC5d696Tr0+bTPKitJ4HKY=
+
+Name: reference/ref-menu-source.htm
+SHA-256-Digest: S3N0mzuScj044mpIrlgdvq+rrQ40PWuz8ne+cJ0ygNY=
+
+Name: tips/images/build-path-actions.png
+SHA-256-Digest: G1znualXaX5YdWwNj224F9KFbA9d1hdadzRznrZOnCU=
+
+Name: reference/preferences/run-debug/images/ref-string_dialog.PNG
+SHA-256-Digest: xptjXywlPU6JDojy+55kSBLekrKF95U1VL6+F0Y3hgQ=
+
+Name: images/org.eclipse.debug.ui/elcl16/terminate_rem_co.svg
+SHA-256-Digest: 9h4YzC1kDM0g9/uQJrrvPQw5nRJS5A6fZU1GUVgxDiA=
+
+Name: gettingStarted/qs-8.htm
+SHA-256-Digest: Nf5yMlJOADZn5a2W5rE3ghGV6KHLiBUWfHcbfjZhIcE=
+
+Name: reference/preferences/ref-preferences-java.htm
+SHA-256-Digest: hHn4wkY/46qzZQ+nl1JEdBtBXhB9+f5q6VqI6baJhg8=
+
+Name: reference/views/breakpoints/ref-addexception_viewaction.htm
+SHA-256-Digest: zVZWyccjmwn4XeFZkBCx8MKHlmj/mv8zacmo/1JzOaM=
+
+Name: tips/jdt_tips.html
+SHA-256-Digest: wAuwehwqHuykEvGZt+S4cdVfGZqije3oR2CKXn5sTmg=
+
+Name: reference/preferences/java/ref-preferences-appearance.htm
+SHA-256-Digest: AtcF16hyoAa+gF0KcDhpR8c3l+nVzajr5Q43zvwODhI=
+
+Name: reference/ref-java-editor-quickassist.htm
+SHA-256-Digest: HwACvVY429lSks4OGWit1xV35WtULmcb7+P82cZ4aM8=
+
+Name: gettingStarted/images/view_typehierarchy_testcase_menu.png
+SHA-256-Digest: /WDWlx0UI5olNINIgITWjyIzaUuNJHK0SUdN+EYb+z8=
+
+Name: reference/views/console/images/ref-stacktrace_console.PNG
+SHA-256-Digest: BkvMfBaNbP7jHV8SADgXdSvcj2TKVNcqVawtggF19Kc=
+
+Name: tasks/images/task-memory-new.gif
+SHA-256-Digest: +nLdViWZEBjjqSGwcsXci7T3H+VgpKI4mTaUnSQxObg=
+
+Name: gettingStarted/qs-EditorTemplates.htm
+SHA-256-Digest: g/cP40MlpfCTswnYVnuE6R0sbzoHi5gLai2XOkh5Nv4=
+
+Name: reference/preferences/java/debug/ref-detail_formatters.htm
+SHA-256-Digest: aNIspklcx+BhIZ3mMdaqpKHsEz7gRjMYFTv9q/XWXhY=
+
+Name: tasks/tasks-76.htm
+SHA-256-Digest: AFerfGmJGeoZSlBGwoiLpL2A81Bx5+9U+/3VG0w2RLQ=
+
+Name: tips/images/template-for-iter.png
+SHA-256-Digest: M+Fh1NU6idGrcibAyMsNOMGurIKSQkrU01UHP6bQtqk=
+
+Name: gettingStarted/images/open_run_dialog.png
+SHA-256-Digest: n3XoPJRxpIpWdr8uW6ZZS6d7A8+8/KRYWFhco+XNMb4=
+
+Name: tasks/tasks-33.htm
+SHA-256-Digest: bfveTNurZ25+BOVeAIQEejX2dZKRya7lvMKxbBTq22Q=
+
+Name: tips/images/cleanupprofiles.png
+SHA-256-Digest: fJzaZ5oJsb4d6VJjxgXZcFSuqpaxqN7yNEFfBw7wTjo=
+

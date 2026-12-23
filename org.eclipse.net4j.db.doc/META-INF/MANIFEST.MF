@@ -1,0 +1,917 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.2
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.net4j.db.doc; singleton:=true
+Bundle-Version: 4.3.5.v20250901-1302
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-ClassPath: .
+Require-Bundle: org.eclipse.help;bundle-version="[3.3.0,4.0.0)",org.ecli
+ pse.net4j.util.doc;bundle-version="[4.0.0,5.0.0)";resolution:=optional;
+ visibility:=reexport,org.eclipse.net4j.db;bundle-version="[4.0.0,5.0.0)
+ ";resolution:=optional;visibility:=reexport,org.eclipse.net4j.db.derby;
+ bundle-version="[4.0.0,5.0.0)";resolution:=optional;visibility:=reexpor
+ t,org.eclipse.net4j.db.h2;bundle-version="[4.0.0,5.0.0)";resolution:=op
+ tional;visibility:=reexport,org.eclipse.net4j.db.hsqldb;bundle-version=
+ "[4.0.0,5.0.0)";resolution:=optional;visibility:=reexport,org.eclipse.n
+ et4j.db.mysql;bundle-version="[4.0.0,5.0.0)";resolution:=optional;visib
+ ility:=reexport,org.eclipse.net4j.db.postgresql;bundle-version="[4.0.0,
+ 5.0.0)";resolution:=optional;visibility:=reexport
+Export-Package: org.eclipse.net4j.db.doc;version="4.3.5",org.eclipse.net
+ 4j.db.doc.online;version="4.3.5",org.eclipse.net4j.db.doc.reference;ver
+ sion="4.3.5",org.eclipse.net4j.db.doc.reference.api;version="4.3.5",org
+ .eclipse.net4j.db.doc.reference.schema;version="4.3.5"
+Automatic-Module-Name: org.eclipse.net4j.db.doc
+Eclipse-SourceReferences: scm:git:https://git.eclipse.org/r/p/cdo/cdo.gi
+ t;path="plugins/org.eclipse.net4j.db.doc";commitId=fafe2916547597768b22
+ d1d8da7af68d14230a30
+
+Name: plugin.xml
+SHA-256-Digest: Cov8FAmJNClhsGI0joTSqChq0IZFzv+hM+vEiqt16B4=
+
+Name: images/editor-bottom.png
+SHA-256-Digest: XZbs17G9yXHztnBiOTl70kT1uLxRIqVpReAYexNBeVs=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBType.html
+SHA-256-Digest: t7l0183RJbHMkwDZyqw/vz9UXMdL9Q5g8WwJB1M9ZJU=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBElement.h
+ tml
+SHA-256-Digest: YmBBklLgZiRpJ+U3cNBc1wfhm1O8Jmdkg1N71j9PFk0=
+
+Name: images/formatter-tree-properties.gif
+SHA-256-Digest: bMYkavZR3mQJofvnpNdpMmDCzP3gruV/KmzXVNDcZ/M=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBNamedElement.html
+SHA-256-Digest: ZtmhtoOpLlCe7HpeeBRMvKOKkw1h60BUHTwFal0JShw=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBIndex.Type.html
+SHA-256-Digest: cCkYxZQpOqcqDNhI0jrhD+/PkA1+PFuu/mv/Vrx8xtQ=
+
+Name: javadoc/org/eclipse/net4j/db/h2/package-use.html
+SHA-256-Digest: iFycAIbPuAUWgEaSFwDOjbO7Z0ikpJWBBo1HM+6PI3w=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.F
+ ilter.html
+SHA-256-Digest: OAAMiIaphsL7PEsgVsO96e0AJWRUfXwLY4wv4MpjQcs=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/HSQLDBDataSource.html
+SHA-256-Digest: m3RiOHFtKUv5iSDSPBPdeCwUvLyx455QU98/yekQnqA=
+
+Name: about.ini
+SHA-256-Digest: eHHHTqN7Y2eiBZGYdFDZeacrMj29Mm7niUh+P3i42Ao=
+
+Name: images/editor-top1.png
+SHA-256-Digest: LsAS0nk0PPKVVhkt55nHEtEe7nGN6pQsWsYkZf3vuhA=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaWithPrope
+ rties.html
+SHA-256-Digest: f9i7EAqIchgdIwh30yEh2IVkoKkEqoXwl2yELJEodUM=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.F
+ ilter.Policy.html
+SHA-256-Digest: idRMu+ZGfxG9ZcaB6lFKLWN5De+qN/4J/heNYH7iyuA=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBUtil.SerializeRowHandler.
+ html
+SHA-256-Digest: lFIqDmUcsd9zoUVFalJk8rGOx+skSNhSYL4KZEMlOZI=
+
+Name: images/callout-7.png
+SHA-256-Digest: 5LKy771kabe/nNIa0jRq0g+OtqXaBBv53zBKAPbLUJI=
+
+Name: javadoc/org/eclipse/net4j/db/derby/package-summary.html
+SHA-256-Digest: I75v1PKQknC5mrhQO8yIxOTQn/VA+buBUygnJI3V7ZE=
+
+Name: javadoc/org/eclipse/net4j/spi/db/class-use/DBAdapter.html
+SHA-256-Digest: 8BgoTOQhBKulKqkxhigfNIES+hD00b6OM//ACxtraOE=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBTable.htm
+ l
+SHA-256-Digest: cxvjzBV93oF9Lavw9pDQ0xbpx4oplcPEFtRSnJ9YLko=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/package-use.html
+SHA-256-Digest: 31+Ub6wCsEclkclusE55Rd4CDFAmv2/fLPXIAe8QsHQ=
+
+Name: javadoc/org/eclipse/net4j/db/postgresql/class-use/PostgreSQLAdapte
+ r.html
+SHA-256-Digest: QH2Q8/9BjGuai2ooHBTvNqI57+lMCfQOZOCLj3S0FYw=
+
+Name: javadoc/org/eclipse/net4j/db/DBType.html
+SHA-256-Digest: y/XNDYtRC5YsZck8QE5xwmdEJYOfre7UYrB2r2spU18=
+
+Name: images/editor-max-hover.png
+SHA-256-Digest: 3NhxGkmBil8CggIK8btPEZrTgiNF3BiJxm93ALa8R2s=
+
+Name: javadoc/org/eclipse/net4j/db/postgresql/package-summary.html
+SHA-256-Digest: Dl/FbF9cBUIMEe5r1NQsv5LoWQY+/U0SFQNOk0jOUfA=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.D
+ efault.html
+SHA-256-Digest: jmVt5IKEKrMzHM5f7cATeQp5A3vsw15rBUQOhnKZL7s=
+
+Name: javadoc/package-search-index.js
+SHA-256-Digest: bL5DLV93pYLYYyEYasvHTumdoRHWUyC5kH+VvPpkZWM=
+
+Name: javadoc/index.html
+SHA-256-Digest: 6Rvxm4Gte9OnnU3/+FO4DnyUg/lQXC7SzMRfGI2GmvI=
+
+Name: javadoc/tag-search-index.js
+SHA-256-Digest: zza8c/rQ10ti0fuoSaK3IMcLp1+tnT1uYlu/5om9aFw=
+
+Name: javadoc/org/eclipse/net4j/db/package-use.html
+SHA-256-Digest: BOFQWXcFd6DMiLWI8jMjI5DivFaIgnxWs6iDBSCany0=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Copier.html
+SHA-256-Digest: 1cr0jLn/5T7omQPhFgYG0PzufRupqu4QEQMeWRTn9XI=
+
+Name: images/callout-4.png
+SHA-256-Digest: i7Za/Q3WIfFAvGYpMZfPgoFtN5BgFSjngjlhQ+pHvls=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/package-summary.html
+SHA-256-Digest: 9eWppP6ekKWZvM080mgpHVRO7rcpOgiiRH0AE7IxQsE=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/class-use/DelegatingConnection.D
+ efault.html
+SHA-256-Digest: WWL1x8um8zfmjhwNB4r+zd29FAmktjKQhnZI4muqW28=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBUtil.RowHandler.html
+SHA-256-Digest: xYRkf6dO1RLUGnSFdnK6jZ4dVIl14E+5SwBhc9q34oo=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/DelegatingPreparedStatement.html
+SHA-256-Digest: g6pjorwhFaWOckPAKyearVSyEd8wJJ4ms5ShCFI2jNs=
+
+Name: javadoc/org/eclipse/net4j/spi/db/DBAdapter.FieldInfo.html
+SHA-256-Digest: 8iqNZ69KU4RCk3lfnXCVaPqfTgOoXunLcV3wdbJIuhk=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBUtil.html
+SHA-256-Digest: T8vAzquOkPCtxkDYx5iyozvmh2KQcugnAzS/gZP5KVE=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBPreparedStatement.html
+SHA-256-Digest: uY+NGbzETDlcqMbMtRhJaY0Gw9QEUy94nJlBcKd083Y=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.ChangeKind.html
+SHA-256-Digest: AII100CACsfmgO1NaTk6M2USu1A6689ppQH9zW/hMd8=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.StopRecursion.ht
+ ml
+SHA-256-Digest: GGbPFyp2QAbZCCFHm96xAsJhnVf3p8ObnF4ui3XZz8E=
+
+Name: javadoc/org/eclipse/net4j/db/DBUtil.RunnableWithConnection.html
+SHA-256-Digest: OOHXpWYZCmWGQwpBa+fZ/cDbHlwzoG5kBVtjAj/CGOU=
+
+Name: javadoc/allclasses-index.html
+SHA-256-Digest: 8R/DU2UIonbx6y8cQOC+Y6SrPSzCWC+4uowz76FftR0=
+
+Name: about.mappings
+SHA-256-Digest: fc94IjsVXImyVcyRdwoBMrdx7j0GP7xAWA9m+gEdgqM=
+
+Name: images/editor-close.png
+SHA-256-Digest: iOgMM2r8lCk2UBDaz+KNFNqvzUK+1c1OrRTfO+UgFx4=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBIndex.html
+SHA-256-Digest: 6qatWSs7lHUIqHIb2LZ+TsFiWFltyInPWP/S+EYtahs=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchemaElement.Schema
+ ElementType.html
+SHA-256-Digest: HGggD5bEmqKEpBWOHqq1EOd092hWJWUjaeq9YUMjZTk=
+
+Name: javadoc/org/eclipse/net4j/db/IDBPreparedStatement.html
+SHA-256-Digest: PRv5nhce/Nj6ndohWj3GA1VFfUWTc3BSbG9NBHg+eV0=
+
+Name: images/background-1.gif
+SHA-256-Digest: 0JNVqqFa4wQsCV3dTczjHOUdpn4ePEHfS97qc37joW0=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchemaVisitor.StopRe
+ cursion.html
+SHA-256-Digest: d0J6CW3xGlMznwINS68E87Ud3iTTYHSWoHUO87U8SVc=
+
+Name: images/formatter-xml.gif
+SHA-256-Digest: 9M/U7mn24+olvbiAdaiS3aJo6iHZ/l8E9GIiTy+hm5o=
+
+Name: html/schema/index.html
+SHA-256-Digest: xYW0jsxl0mM8oF3JXqA+MiV7eiP1fNBv/4Gsu80Dwpk=
+
+Name: schemadoc/org_eclipse_net4j_db_dbAdapters.html
+SHA-256-Digest: 3LdaJebfQj4zyyA3w4hDw8QPPtPSuO4TtbglYPpzdmc=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchemaElement.html
+SHA-256-Digest: /b94giNoOkEdrtUosma7QWhC83sPzBv0R6WzfgbV0l0=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/package-use.html
+SHA-256-Digest: 8XySf4zbnWjrIJJtoheYzxhNK434yLdHUGyTWHmMB6Y=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBSchemaDelta.html
+SHA-256-Digest: anJHDpOnTmfS1PUaivWJDv3aNoR8/ZL5ft68LGvGncI=
+
+Name: javadoc/index-all.html
+SHA-256-Digest: mjjGX8pNPHu44hL7KFttYmRY1LXcF3al1QPV+P4/q80=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/DelegatingConnection.Default.htm
+ l
+SHA-256-Digest: 9lWwh0W3u3Bz0fwauBGFVy3FrbV7wplASp/nsBqRYB4=
+
+Name: javadoc/org/eclipse/net4j/db/IDBConnectionProvider.html
+SHA-256-Digest: C89rbOyqoLGA5ancTZ+6Y8YCkrNmBdPaA4TJ49HccKw=
+
+Name: images/editor-top-left-xml.png
+SHA-256-Digest: lXTpf9ZTGCk+Ue5C0RK+R2Ylw4NRazLqEed5SZhjCDw=
+
+Name: javadoc/org/eclipse/net4j/db/h2/H2Adapter.html
+SHA-256-Digest: ASoi7Ypg/N1T8VwkToJ0YjiF+n/+6Xy8qZgvf5P3bcE=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/BatchedStatement.html
+SHA-256-Digest: DELQwffPZr4uZ8cCoc7fHw/x6aKKg/B5Ie/aRWs6sko=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBSchemaTransaction.html
+SHA-256-Digest: Bt0tc2N7gJIr/cbSr35nyLw7m3S7C8/owTq/q4n6gy8=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBSchema.ht
+ ml
+SHA-256-Digest: BMVd/+QL+XwCt+FR3bBB0ukqQ14sxebfuEIleTRXNS8=
+
+Name: images/editor-3.png
+SHA-256-Digest: iOgMM2r8lCk2UBDaz+KNFNqvzUK+1c1OrRTfO+UgFx4=
+
+Name: javadoc/org/eclipse/net4j/db/BatchedStatement.html
+SHA-256-Digest: UCSsRSq8JQTLtlEAMkoXEm1s1ngjJAyE5fT7xeX5cb4=
+
+Name: javadoc/org/eclipse/net4j/spi/db/class-use/DBSchema.html
+SHA-256-Digest: CVW/JB0gfOPNd15cawl5tswQrVNizOGy0156TjlL5l8=
+
+Name: images/editor-bottom-right.png
+SHA-256-Digest: pY4sB+DHXmeaUlf8LeldyqlFH2nV9Tbyem2m4Cre7pk=
+
+Name: images/editor-bottom-left.png
+SHA-256-Digest: kJ18GfGUNogVgxdCS78Rz/Jgg1r6cFhCYea2+b/C4gA=
+
+Name: javadoc/org/eclipse/net4j/db/mysql/MYSQLAdapter.html
+SHA-256-Digest: NIlvMRpQ8OAPsOqeaFc0tIkk87FQ0khX70uHS8R/IQk=
+
+Name: javadoc/org/eclipse/net4j/db/IDBDatabase.RunnableWithSchema.html
+SHA-256-Digest: NxJvuXNGKManrEnLSc2i6rtSmoBt1QrQBmZsNDmUGQY=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBPreparedStatement.ReuseP
+ robability.html
+SHA-256-Digest: xfwNK3iLPFkZvhZCxfhoRF/cTsdoPXj8i4L1tLhTN/A=
+
+Name: images/editor-4.png
+SHA-256-Digest: avRb7VaJJWwGEuvSi/gNdh/ZLNS8T+loarbat5egHa0=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchemaVisitor.Defaul
+ t.html
+SHA-256-Digest: x5LR1nOef4+9j78TDaNjB5vPH/0cRu9oM9CiPpMcMOE=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.F
+ ilter.ForbiddenChangeException.html
+SHA-256-Digest: kXhqbI3g4RdQYV07ERxbovFiFMwZCEQ6QBaLVqJO6EQ=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBDatabase.SchemaChangedEv
+ ent.html
+SHA-256-Digest: 7Ib+QXvwMsM5kB2L9LRwGcQad/n80N+TgtCN3f+xFdI=
+
+Name: javadoc/org/eclipse/net4j/db/postgresql/package-use.html
+SHA-256-Digest: bE6B6n6XZC/K03NSkooaLqO/No4g10VGeDJe9r8aIWo=
+
+Name: images/callout-8.png
+SHA-256-Digest: aL4Y4Q5fnwSM02fZ4dInsaGrn/BrxIj/MzclzHR4sTE=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDelta.html
+SHA-256-Digest: 2VXuKVM9JPQ1swXVipK2wsMpWaa9b/pf8hH089+ObU4=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBIndex.Type.html
+SHA-256-Digest: ALG1Ppub/im0uWjhfowuIp4sRVq1T4U0OTz/gPlmjiY=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBField.htm
+ l
+SHA-256-Digest: xb/fPBwwVG2ERaW7VW+x0250h8Tl0WfbfzLFxuUxgr0=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/package-use.html
+SHA-256-Digest: lZaWm20Yn7Zb+ODfF/PYwLYU9IJSShmn9tiDsmJAh54=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBPropertyDelta.html
+SHA-256-Digest: 9kddPCkSJpdWGWk1qPxUDLnqwkFzkiB6hUJFlSt5hOo=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.S
+ topRecursion.html
+SHA-256-Digest: VwusrFx0DI/gLMMZ7o6r577XFOsQ624LaGOhlJmLI48=
+
+Name: javadoc/script.js
+SHA-256-Digest: S/2IS+9Jpp5oQOQomow/O5rTQMR0cXx0bzjUCei+HEg=
+
+Name: javadoc/org/eclipse/net4j/db/derby/DerbyAdapter.html
+SHA-256-Digest: GFKj2wwoK2CGH2ZmZT8lFMUj0Q0aq3IgB+z0f02mPEQ=
+
+Name: META-INF/maven/org.eclipse.emf.cdo/org.eclipse.net4j.db.doc/pom.xm
+ l
+SHA-256-Digest: pMw7lpf9zwjmDknM9cz9tedju8j7cTo5QieseCc9LYU=
+
+Name: javadoc/stylesheet.css
+SHA-256-Digest: hAGe/fyUOLnu8sGR08aJwYQRRhIOyOu4uuBV5WyzVm0=
+
+Name: javadoc/org/eclipse/net4j/db/IDBSchemaTransaction.html
+SHA-256-Digest: JuwDID1kJdXL48mhE1blWjEG6j08+36LbA/9JpBp0ZE=
+
+Name: html/tree.css
+SHA-256-Digest: 11wh+F/Rq/+KMgGN6JXP2HJW7LmtmS55/dTWFjM1UcY=
+
+Name: images/editor-left.png
+SHA-256-Digest: xLb0O6ah96fc2pB28JD2FXXoxkERMjATxgekc7tca3k=
+
+Name: images/editor-top2.png
+SHA-256-Digest: avRb7VaJJWwGEuvSi/gNdh/ZLNS8T+loarbat5egHa0=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.DeltaType.html
+SHA-256-Digest: haJTvXQ4VK65U8cj8pxRbhCTVspuMK8jtvo5RcSaUjY=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchemaVisitor.html
+SHA-256-Digest: 6ku9FJs6dvZ8bXhK5XRXItSjSt69v5w9yPBYRnn3NJ4=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBIndexFieldDelta.html
+SHA-256-Digest: mBlY/N21eVHl7Zn6WBZSCQ8wPLNIAV8cNsH0U3VEuls=
+
+Name: javadoc/type-search-index.js
+SHA-256-Digest: UiQDyMeTiIBHAoR22LO9iZAIaegJb3WHdf/xDxy5iLo=
+
+Name: javadoc/org/eclipse/net4j/db/derby/package-use.html
+SHA-256-Digest: A90t0Jj+zP+ZubvMuyoVM/b6NPzGB8ZUnooe0FqfxYU=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDelta.DeltaTyp
+ e.html
+SHA-256-Digest: 2PMn9pY5nMyY9IrjSm4QY+OKGrqNoACc8GQlZDjf43k=
+
+Name: images/editor-top-left-java.png
+SHA-256-Digest: BDNBGoBDL9EyoDc/ZY6N3GI52ap0H5v/KORO1w9L24Y=
+
+Name: javadoc/org/eclipse/net4j/spi/db/DBSchema.html
+SHA-256-Digest: QsBh0sqEjRp+3/gyLVnjrvLz2XSL4h0AqTp9vSGLPMs=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/package-summary.html
+SHA-256-Digest: KmwVam9LmZ7H9O0L2nNpIKB5Fk0cAYsBzl8ZW2/Z9u0=
+
+Name: javadoc/overview-summary.html
+SHA-256-Digest: yDlf8A2ZIZuhgB+goIClIy/iml6b3AyEj37B1+i+5o0=
+
+Name: javadoc/org/eclipse/net4j/db/Batch.html
+SHA-256-Digest: MF/nT5VK+qbOxpmD2PwNA6dqawU76NtV970HGwdn+LQ=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaWithPosit
+ ion.html
+SHA-256-Digest: u3nkpTmAVbIaFQhwg9sqE7Q17uWyK7gvrYQq04Umv88=
+
+Name: images/editor-max.png
+SHA-256-Digest: eLXvGObAjd8H13dIj7DWMdpxBh6OMvUXmxf+6hDYzhQ=
+
+Name: images/editor-right.png
+SHA-256-Digest: FO5JL1S/FnKvd+uCOBCOayLnG24fqdoB7YCGf+Kqf+s=
+
+Name: javadoc/org/eclipse/net4j/db/postgresql/PostgreSQLAdapter.html
+SHA-256-Digest: stFkpUtEuTmBwGLbW5QWgDVh20d0VLLD4wcuY7/RnKg=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBField.html
+SHA-256-Digest: lqb5A6vCqho/YVX2N0mSXofKJRhLgjU3zC2CDchvcr4=
+
+Name: javadoc/resources/background.gif
+SHA-256-Digest: tB7Yzvm2yPD5JDE1TIFOk9FIVBx/K3XBfKms42P9ZwA=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBElement.html
+SHA-256-Digest: zaQ3y2a3tSzoyRnHuHL+17JRjckvKMJ6huVj9eD7HFk=
+
+Name: images/callout-3.png
+SHA-256-Digest: L3+QCHYtQoveNV+0YCAOnqdb38xIisbJOPVTacTcT+M=
+
+Name: javadoc/org/eclipse/net4j/spi/db/DBAdapter.html
+SHA-256-Digest: dsvk3r5y5amvcD5lmg1RQEaSLqGMmTiPHa24QWSRMlM=
+
+Name: javadoc/serialized-form.html
+SHA-256-Digest: iFvkesCUg2PBqUNJvQQ3Fs2LLdtp3Edw+wfmt3uHjBk=
+
+Name: images/article.gif
+SHA-256-Digest: W1SXQdPwwTrdZA2VuRK90U8mIMhms8qKfBoDSXocMpI=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/package-use.html
+SHA-256-Digest: npb4asfXb9GR9ov0/wuGgfm5nETHr/+VTnlPzEOToxA=
+
+Name: javadoc/org/eclipse/net4j/db/IDBAdapter.html
+SHA-256-Digest: 3UgVG70iYCX9j/49skkAxWT7mkvG/njiIuvnTDhy7iE=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.html
+SHA-256-Digest: /219PzwcQRqHPa6Pn1Yc1zDsiatSieU70HjP6EU0ils=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBNamedElem
+ ent.html
+SHA-256-Digest: uADx6X1meMvytN5BMyTNBhIvg9gkUXCI+0WAcHRU820=
+
+Name: javadoc/org/eclipse/net4j/db/DBUtil.RowHandler.html
+SHA-256-Digest: aIkav2ySv6MsbcthNL1OwyPsjfuzCl83AAY7/RRFypY=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/DelegatingConnection.html
+SHA-256-Digest: kl2MskV68TMwK6nJZ22RGtNX/y5oZLifbI0SOfenot8=
+
+Name: images/editor-top-right.png
+SHA-256-Digest: 63u59qmagN0OMzc3dyquN7g4zJdUn1NSWNr6KCl+yhY=
+
+Name: META-INF/eclipse.inf
+SHA-256-Digest: Rr5LcOp+oA1o+OBG8dKE1JkMSO9EcD9X+5TLiaC/4Sg=
+
+Name: images/background-2.gif
+SHA-256-Digest: yGmeX/sPBzkwV9gqpAByEKT+tUZhKRa8XXPzGu4uR0c=
+
+Name: javadoc/legal/jquery.md
+SHA-256-Digest: BxaUNoLGJP0vSbOnGKLtTWOG6HL+dB8cdZVzriRQnT4=
+
+Name: images/formatter-tree.gif
+SHA-256-Digest: YbEKYq1OM2+ZJ6fY86vbVGYRWUJmh7lD0vdRbbe+G+A=
+
+Name: javadoc/org/eclipse/net4j/db/IDBRowHandler.html
+SHA-256-Digest: SYrwsTYEC7YIKHGuKAqasn30QT8d5XkC4w9TrVidMXI=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBConnectionProvider.html
+SHA-256-Digest: IyW9byyLafWFj3WbitqZxMh9WXuMHZ6xn7D+F/gnUxs=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchema.html
+SHA-256-Digest: Kxmlaswux64gfiSC2GievqKfFHbBks27CjQGVUK41uk=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/DelegatingResultSet.html
+SHA-256-Digest: Gix9PxnxvpNozdmnh1i7TVEGA5F9OdbWdL9Z6y8x7aA=
+
+Name: javadoc/resources/glass.png
+SHA-256-Digest: YNXwWfEcX2H3f2EqLILSqJ628lsZ1oxRrj4dROrXwco=
+
+Name: images/plugin.gif
+SHA-256-Digest: ZsOwYc4ZMigs5KViOkp50rrZ53fxeEmt0UDx86Pc/rk=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBPropertyDelta.
+ Type.html
+SHA-256-Digest: COawRNQW/UBxm81vmofikcKto24no2f/1u+yHB0MvNk=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.html
+SHA-256-Digest: j4PC6EPlK5NArSRL3xVifU/9CYnUXf55QutBKaN36ck=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/HSQLDBAdapter.html
+SHA-256-Digest: IiW1ypsT9633U5LA7W3vn7dcuOUmza2B3pLrzzokQZw=
+
+Name: javadoc/org/eclipse/net4j/db/derby/class-use/EmbeddedDerbyAdapter.
+ html
+SHA-256-Digest: S6eAMXJkmgMPcHID6V3pSFNfNKatlIGoy6hPaCD4Vvs=
+
+Name: images/editor-5.png
+SHA-256-Digest: 6qUQIAkwwgsVgS5TVBobK9AuDOf95NDJxdkOhYLQjKU=
+
+Name: javadoc/allpackages-index.html
+SHA-256-Digest: HwN9HtG491/ucUmTm/Kn5WnZjb5p2LpfF7EGIBYpf+E=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.h
+ tml
+SHA-256-Digest: SGI7rmOFX4cpa467PIUbAGnnKAXY5waIoE17ZwrQPlQ=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/Batch.html
+SHA-256-Digest: WMzGUu+C4f1o2lgvUTe0HauEJe3IGx+qZdKFS4egZfE=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchemaElement.SchemaElementTyp
+ e.html
+SHA-256-Digest: PTi7e8JzSJO792huFoAsB7JcXRdaLB7xRNxQMZ0FLhY=
+
+Name: javadoc/search-page.js
+SHA-256-Digest: w/x8l0uBb2v5uuYFAZkG1xY1R313ZBjOESY5IwjXrgw=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.Default.html
+SHA-256-Digest: iJoEwwruYaV7fEKdEI/eH92KvjFXm2xEd8fYxpnVUwA=
+
+Name: javadoc/org/eclipse/net4j/db/IDBConnectionProvider2.html
+SHA-256-Digest: vkY8oUO1HqMEAF+jQCfD9NOlV0Rm4ofu6tileEQegjE=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/class-use/DelegatingResultSet.ht
+ ml
+SHA-256-Digest: XgS+ZfxTshO1PT6QP36wHEkro4HKoyFjAeFCR4wA3/c=
+
+Name: javadoc/script-dir/jquery-ui.min.css
+SHA-256-Digest: osOjZL0tvwubBUT0GJGJmd4Et25AOcEvfUj+l60k4dg=
+
+Name: html/Overview.html
+SHA-256-Digest: z2+XilOPAezbY62ETq+J2S0VbVP4L7qp4t4Pcp8NqjI=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBException.html
+SHA-256-Digest: d7pWvnj/42cR9hfxzRkkQAI/x3HfM0UzqK+jG+PzgiE=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBIndexFieldDelt
+ a.html
+SHA-256-Digest: fEO6a8v88Ma1ZR/Oimbaq+MIXASus1pISiSURsPZ8gQ=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBConnection.html
+SHA-256-Digest: 1LiONc4tqabyMQsPiRaAwIr51IrV0a/n4/eeku6SMCI=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/class-use/DelegatingPreparedStat
+ ement.html
+SHA-256-Digest: E2DE/B3PgT+Xn0J7YrVw0fakEndqyoLApnVJxbHuO7Q=
+
+Name: javadoc/org/eclipse/net4j/db/derby/class-use/DerbyAdapter.html
+SHA-256-Digest: R/kUq5vl9ARSRHBTqTKC+ES/+Ke4oFgSe3VsyV848RY=
+
+Name: javadoc/org/eclipse/net4j/db/derby/EmbeddedDerbyAdapter.html
+SHA-256-Digest: WniCCYvU4EeRPuiy16VxbmgwfZCQjlIptBOq1oX39sY=
+
+Name: toc.xmi
+SHA-256-Digest: mhTlBZJheF9vbS2KWrCPGLJOF1BG+GAxV1ULIYjR0rs=
+
+Name: javadoc/legal/jqueryUI.md
+SHA-256-Digest: uwoOievYJN9xRRa/ZLkQHGIIHks3bwD5KaWMCVVb8RE=
+
+Name: images/editor-rst.png
+SHA-256-Digest: KQoq2T8nwvtxk8DQxypPajOfoK+IoeWR4xKtwAu0hs0=
+
+Name: images/plus.gif
+SHA-256-Digest: aMqc9gCyGSQduf3Fcqdvo/cpMuSW5m3CG9enX5YEAnQ=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDelta.ChangeKi
+ nd.html
+SHA-256-Digest: XwsNuj6QaaNcJfWKyYic5Pg2RhUq+3k24xHpX0kmhh8=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBIndex.html
+SHA-256-Digest: TBdSWsF+TU58MGwWKHH3YB+7Vq90+oDBhNmEYMg2lOE=
+
+Name: javadoc/copy.svg
+SHA-256-Digest: mA07pcqmPCEmWKKZb0Ko5RF0vE5bdYtbfYRO0xa+1yQ=
+
+Name: toc.xml
+SHA-256-Digest: 9kZBi7c5/u8N5yFAJ5BU04ByIPhVeKJq5Gm9ZfnXMLU=
+
+Name: images/callout-5.png
+SHA-256-Digest: +Dr1+W0AOlIYXNEtPgXIOlOIGimUni0z/gPd8XWu/Wg=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/class-use/HSQLDBAdapter.html
+SHA-256-Digest: aLa4JOY8/EYvQgT2H8IG5f1zvqx7LpHvMgOO7W/Prps=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.StopRecursi
+ on.html
+SHA-256-Digest: dFQOsWVm0vbAwIvODUn+kMzjZRXwjI5VhNr0UHQfdWU=
+
+Name: schemadoc/schema.css
+SHA-256-Digest: /xmuvByh8wAp2rv9Ll3zO3lXVukPUUYBgG5fGG4DosA=
+
+Name: images/formatter-java.gif
+SHA-256-Digest: KioimDI1U/sEwXmyAdefUYJcXu/RHvTj1QEQCLTjjYw=
+
+Name: javadoc/org/eclipse/net4j/db/mysql/class-use/MYSQLAdapter.html
+SHA-256-Digest: piHdZDReP4UOm1E42nQKsQslWNNuKZMkYcFvYGjHJvw=
+
+Name: javadoc/help-doc.html
+SHA-256-Digest: qDvDNSQFlVERPGCQp1QV0HWZ4pV5v9gekTKC4HR5MMw=
+
+Name: images/forward.png
+SHA-256-Digest: AnofoDiwybpiqWiqOezG7UiNm10k4zZOTQ14zbBMlVM=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBIndexDelta.htm
+ l
+SHA-256-Digest: dYg/mCKd4mt5n4ndyIC5yb+PSM6sor03rrCqs4JQHgs=
+
+Name: javadoc/org/eclipse/net4j/db/IDBDatabase.html
+SHA-256-Digest: hF0Wn0Pq8/a0q9x4CR01JDsF/tjKlzW6dhIH1ux3Exs=
+
+Name: javadoc/element-list
+SHA-256-Digest: t3sClPWw9vOfbd6nRr8TH6N/LkVFqYwXYrdciMEaU6s=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/package-summary.html
+SHA-256-Digest: YBSLbOfiJj0/eYgaRVnl39EotBtNtALNqyxKjfOdvSo=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBSchemaDelta.ht
+ ml
+SHA-256-Digest: xlj6cqNuTZIx4UGAi0hk/+csLRVT5aQhfOzP9mNU3uo=
+
+Name: javadoc/org/eclipse/net4j/db/mysql/package-summary.html
+SHA-256-Digest: Gq1ZxR7IqgegowRjJ2D6Tc6WjCRF2TWm6qS+s5iroyc=
+
+Name: javadoc/resources/x.png
+SHA-256-Digest: An8O0oMpY0vmRZMuGrfDIb8nuM+vmu0w8sv17kR4lSs=
+
+Name: javadoc/org/eclipse/net4j/db/DBUtil.DeserializeRowHandler.html
+SHA-256-Digest: TDeedVBD5SetsbGBgOjU6evVtqTY1yKsur0ufwbLEFs=
+
+Name: javadoc/org/eclipse/net4j/spi/db/package-summary.html
+SHA-256-Digest: JWsMe3Y27zdpyB/Nsg5P5IuX6jD74E7N/P4FOnjYylo=
+
+Name: javadoc/script-dir/jquery-3.6.1.min.js
+SHA-256-Digest: o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=
+
+Name: images/editor-1.png
+SHA-256-Digest: HKwkBvMJShE117GDda9XV2fglUEBggkGSVUkHVaQdvM=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBIndexField.html
+SHA-256-Digest: Z/9UYO5f0QcQuZ6+RC3KIeFTwGJaHbFjU6ymswo1Ezk=
+
+Name: images/empty.gif
+SHA-256-Digest: FcT/0p3f6VA4/9MuAZrSnCXRaClTF2lRJY6kGzQSC68=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBTableDelta.htm
+ l
+SHA-256-Digest: cOYbxso6cPKfOMWu9xypCs3iJzWLV20LimuS9MxgU7w=
+
+Name: html/online/index.html
+SHA-256-Digest: +yH/VkB9faFiWlDicKTxnZzE4EfomFWkNZz9Nadsm4A=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+
+Name: html/editor.css
+SHA-256-Digest: ufH2Z3UXkQN0wRP52V69ohzPkONPSkkN8KLjCOTIZ54=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBAdapter.html
+SHA-256-Digest: XMd+tgUm7UEBOyekjoCnWZBlVn6qIPMfr3Oom1RWZ64=
+
+Name: images/callout-2.png
+SHA-256-Digest: ZU2/i6WCXoBnzUcDs3WygObDmV9fX3iWrDrfIiRF0wQ=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBResultSet.html
+SHA-256-Digest: q33W3BwtI0HBnPpjoiBiYyTfPSPt2xkVH/VEzUyC3hs=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/package-summary.html
+SHA-256-Digest: Skw8y5lwjHZZ+PK0cpS8gXCkczUqRnS3VFLKOpmleGA=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBDatabase.RunnableWithSch
+ ema.html
+SHA-256-Digest: x8TaOULQI2PGmc7/q1hAZZZF/bKRnzjGZI9w3+aIc6c=
+
+Name: html/book.css
+SHA-256-Digest: J3+csJkTn2zNq1ObDjYFEdwe5W4BuuZjtYcWSsHekpg=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBElement.html
+SHA-256-Digest: Y8Yg8768rRSkpMinqHAgRIGp1OQ/AQdfIlV+WsIab3o=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBSchemaElement.html
+SHA-256-Digest: 20EyWFfjNFiT4aUo6oxyXoBzCzghrbVVoK839RpcxJQ=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBTableDelta.html
+SHA-256-Digest: qmff7rAlxQwmQQtvREEmfImWynfvDDKuEE/EPRbzbEc=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBIndexDelta.html
+SHA-256-Digest: cX2wMijCkOoavPjZ0qTvcPOo8M0jAK+XMOaE4XxpDDA=
+
+Name: javadoc/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: YZop2qtKWeYGwx1Du9PIDa6MxJZVmzU7dNhb6pHxNLo=
+
+Name: images/callout-9.png
+SHA-256-Digest: g2edO+vgiG0Ywwj0RLS8tNpFb2T1Y2Ac0hwhDUhSiPo=
+
+Name: about.properties
+SHA-256-Digest: +xBKgXWlj+RZhXe0S18rTwSx9oDt8pdhxWJntulLyVg=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBUtil.RunnableWithConnecti
+ on.html
+SHA-256-Digest: pmGkaQMA6WhsY9Wf1jcvmv1LJRecMCJXHv04VbuT79g=
+
+Name: javadoc/link.svg
+SHA-256-Digest: /rwLDgX3lR+DL3vMhAv/SNcsOaxLGu+DaJKuLda15bs=
+
+Name: javadoc/org/eclipse/net4j/db/mysql/package-use.html
+SHA-256-Digest: otMjHGSTyPJWjo/zJa9/gXkCoZ430tyAOwoZ7dRNPKg=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBIndexFiel
+ d.html
+SHA-256-Digest: 2zLFuG0Ch4tPkIx/tFdyWxhu8aVw3UUIY+iw0dLPWYI=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBDeltaVisitor.C
+ opier.html
+SHA-256-Digest: UlO7bsYlQ4eob6zkWNxGvoKuhq7jGyjlHPa1p6K8XNc=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.html
+SHA-256-Digest: +RnEcMlo3LnUiDpOq42JenNmVGH2u6WQZKeEl6JRy3g=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBTable.html
+SHA-256-Digest: 9qfitKx4109VDqGJJ9amDCBCZWV2l/Am9ohQoRMiYos=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBSchemaElement.html
+SHA-256-Digest: xzq29WSd1eiF5yHB+lkWjEdqQIuSy3DS2ZPWUed9OUY=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.html
+SHA-256-Digest: r03uZmaqDhs/8CnKBzaQVQiI6HCHWHl2ljFs3w/EGOM=
+
+Name: images/extpoint.gif
+SHA-256-Digest: iat6lRiGVTvoNzT6BewepyrD6l3BKHp6kT4RQolfC70=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBPropertyDelta.Type.html
+SHA-256-Digest: P4eEsJWF8YxwlxL7W7w2PP5Cb3r0qsUYXgDVcLYzRWU=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBTable.html
+SHA-256-Digest: 97O3VXd8tsXzU0Pbhw2vJSKrH0e27E6DDtLOb7iG/Wc=
+
+Name: javadoc/legal/LICENSE
+SHA-256-Digest: nk/8GGEhU0lyr5voYy5XsrLzzyA6EPIgXlgUEg8rW/s=
+
+Name: plugin.properties
+SHA-256-Digest: j+l0NSNL36fg16lbm0UYJJKcwTaZnVYimUdPn1v8zoM=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBTable.html
+SHA-256-Digest: m0Xhn+k3fUYxWWOB2BKJuINCMWIbrkBvQi6GFfVsJ/8=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBIndex.htm
+ l
+SHA-256-Digest: 4znKDvyArP0p7lS/S8sf3Df+YJDhq8sfViKiDEpcAiY=
+
+Name: javadoc/org/eclipse/net4j/spi/db/package-use.html
+SHA-256-Digest: UJg1Z96V0roF9+k4b98+YbQE+MGPPRo2/d/AMCmfvY8=
+
+Name: javadoc/module-search-index.js
+SHA-256-Digest: gUoFmD4yZ9WRx+YrMU646wUE7uhEyKcNSU9u26oPTxg=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/class-use/DelegatingConnection.h
+ tml
+SHA-256-Digest: W0J6ElJ1/+OLeDXuA1lM9mua/e9fPLZk8/3YQufs93A=
+
+Name: images/minus.gif
+SHA-256-Digest: 3U7eC1Ec14pGX1LUpNcohKyL3/UReobaQaaUQKllSn4=
+
+Name: javadoc/org/eclipse/net4j/db/DBUtil.SerializeRowHandler.html
+SHA-256-Digest: C0GUS2c3WixqOY2Cfv4HxaD2FK71tu9JMtUJGezUBdA=
+
+Name: images/callout-6.png
+SHA-256-Digest: LjNc5Pu0gQs1V8wyc8KupCdChZ7EMEgcsbG4NjL0mMY=
+
+Name: images/category.gif
+SHA-256-Digest: cBt5h1QpT3QywZmZrBzxdRRPzCGBQsD8pGWQYE7DItg=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaWithPosition.html
+SHA-256-Digest: EukDGFM+jellZp51Nkt2uHz5Vw8CfS1L7mC/VSwhiuU=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBField.html
+SHA-256-Digest: u6r3aajrrlm+ptcyZIht07ejN4PoYJaYu2AvOiWQ9wU=
+
+Name: javadoc/search.js
+SHA-256-Digest: xspjNwelIRL1s6Oh8pN9ZjmjAlkhKjAEfRQGy+iAg3o=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBElement.html
+SHA-256-Digest: 1/kW1AbJ8N44R8RxYcgcmn5t1r8kQFNdJlyIsvlEaww=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBRowHandler.html
+SHA-256-Digest: 1BfrLLJ9RtYgXAAxwEdAjkATlZpCN//feCbQC6KTOWw=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBFieldDelta.html
+SHA-256-Digest: 1c3JYFzbPaZjNm9ZaA17VjCI4r0ZHBRHlYGQ8oj4yGA=
+
+Name: META-INF/maven/org.eclipse.emf.cdo/org.eclipse.net4j.db.doc/pom.pr
+ operties
+SHA-256-Digest: gGAMgxcULXCgkEGY+Hl5cRwOYXZIbfCxrprVNPg3mwc=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.Poli
+ cy.html
+SHA-256-Digest: sn40ezO/q0189crrxZdAIdTgv3bujUkklJkP7zrXFSA=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/class-use/JDBCUtil.html
+SHA-256-Digest: AdkWWJXeoA/9dtVUayLucIXvB5pJalZ5phn34MC2q2I=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/package-use.html
+SHA-256-Digest: 6WkzTLbUKTL0MXSvy1t1/E5X5mvtfTEc1aPuqXecwHU=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaWithProperties.html
+SHA-256-Digest: JGBhLvqhngjlKk5uPKDi2fSjVcNw4NsSib10uSCGzII=
+
+Name: javadoc/org/eclipse/net4j/db/package-summary.html
+SHA-256-Digest: lgssbifNCysZRDWQblztclLiCznHJ3zeYSiGE16ZqNY=
+
+Name: javadoc/org/eclipse/net4j/db/DBException.html
+SHA-256-Digest: JoWrWV/RRn+tgQPqFA5DyTa5DJmMNXve9bP/TXrolU0=
+
+Name: javadoc/org/eclipse/net4j/db/IDBPreparedStatement.ReuseProbability
+ .html
+SHA-256-Digest: JJ7YegJycb4XMfFD7Y7PPXqd4u9O9pPAfI+Dl6MHVnM=
+
+Name: javadoc/org/eclipse/net4j/spi/db/class-use/DBAdapter.FieldInfo.htm
+ l
+SHA-256-Digest: jLk1YGSsILIOi7abEBlZ39XU54ynZ7KyuprVy3Yfnbg=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBIndex.html
+SHA-256-Digest: T/YXLLp3SjD3SHwaGE+6d5709a5CAGPYcI52TmkeFdg=
+
+Name: images/empty-icon.gif
+SHA-256-Digest: nZm2rEx8czvQ/LHIXLYIMRS6ZpTkiuoXwqmPQhVSE7k=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/package-summary.html
+SHA-256-Digest: KkbS+N2K0440vN9uEO/QohW9xWWtBB5s6CHSk6h/53U=
+
+Name: images/package.gif
+SHA-256-Digest: EZPZadqTzMYVqSnpvt1ksENpA6RZ+UefMr7MiGwUO2c=
+
+Name: javadoc/search.html
+SHA-256-Digest: Up9mm3Bzj5g9bt6NmJvtLNZnizIbDkvI8juvMv/6vOo=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBPropertyDelta.
+ html
+SHA-256-Digest: KAi05k2HAVGuNp8wdv5ey7QBxr+8QEvlQfGF+XnmOb8=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/SchemaElementNotFoundException.ht
+ ml
+SHA-256-Digest: hvQTT+cV6XNun/yj3gqPvq0HNkHtQVHBW2ccAjjbrmY=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBNamedElement.html
+SHA-256-Digest: fAyiQiwJFbRzDxENJSxE9ER0QB6c1htMqBmXvPW6Shk=
+
+Name: javadoc/org/eclipse/net4j/db/IDBResultSet.html
+SHA-256-Digest: evYylq7g2QdvuL1lfPLP8K2tdoqK9NSk5LxMTIEw88s=
+
+Name: javadoc/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: Mc+daOkfADsdMy8qdRfDQ54aZXH/ncS3QBIqU83NT10=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBField.html
+SHA-256-Digest: zkm08QEYL+oEwypEFEhnmBVuN9dcZsSCMLrJWRlB/UU=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/class-use/IDBFieldDelta.htm
+ l
+SHA-256-Digest: feTBxNTPCmP4fi8ZcJ5G8ALOxn4DQpoXXMu9HCNpt+4=
+
+Name: images/backward.png
+SHA-256-Digest: rZGGYCmb0kjy1mX4xvs2zXHFHErxkADBMMQFdaKb8Fc=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBIndexField.html
+SHA-256-Digest: 3LBTRRzwTL6a5Bbb19i7M5BF3JS0ynGlJZiZSZdDDm4=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/IDBSchema.html
+SHA-256-Digest: 9LDb1Qx43+yUGElV1P4Hj5XlfhPGU4agu+SDc2W9+dM=
+
+Name: javadoc/org/eclipse/net4j/db/h2/package-summary.html
+SHA-256-Digest: VjUMwinOvxjcG40BeZgOL8DfvQ8Fmrnyirne/tAIlZg=
+
+Name: javadoc/script-dir/jquery-ui.min.js
+SHA-256-Digest: psCQRJnx7+7wVkG9KP18c3heYPac6caZ2vZa+LNyBwM=
+
+Name: images/editor-rst-hover.png
+SHA-256-Digest: GLmuxrwlSDL0KE0QQDk1ollHbixHgUX6grAHyQFbyas=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.Forb
+ iddenChangeException.html
+SHA-256-Digest: xQKr5lcKyFqUn+TfVu9CZuTHTd3vdVRRMVPxsiL49gg=
+
+Name: images/productgroup.gif
+SHA-256-Digest: KDLv+35XOFrEtS9vDZPLlhNderRfCrrk8nF3ucOpwwo=
+
+Name: images/editor-2.png
+SHA-256-Digest: LsAS0nk0PPKVVhkt55nHEtEe7nGN6pQsWsYkZf3vuhA=
+
+Name: about.html
+SHA-256-Digest: ZYczHLHHJbJ2GSLe/MBOpU/zRznwNG9X6G0P5BecAYs=
+
+Name: javadoc/org/eclipse/net4j/db/IDBDatabase.SchemaChangedEvent.html
+SHA-256-Digest: yPWQaPRcS8se3QBBlBQ7UKzyHOrVKAqd5dczpO8jqMs=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBIndexField.html
+SHA-256-Digest: 00TsW5mXpACTGEuc0IhUj2+OZQIWjrCNTMFaAa4a20w=
+
+Name: javadoc/member-search-index.js
+SHA-256-Digest: vsFi8hgtslIBy/B1py9Wy8zdJNRG9+TA3GfcOUshczI=
+
+Name: javadoc/org/eclipse/net4j/db/IDBConnection.html
+SHA-256-Digest: VtPrOQJRi8f9em/lF3NDuuDuQu4zlgd75K+UqozZ/3c=
+
+Name: javadoc/constant-values.html
+SHA-256-Digest: ujczuha07z3UnqysLkqrOs5sXJ8mBq47T5DeE9U0/Tw=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBSchema.html
+SHA-256-Digest: aTQtrWZ5jmOyZlPDIQvAHGH7DPi9ifyFZYn+xzd+zS8=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Default.htm
+ l
+SHA-256-Digest: bNLxs/i+zByfUuvu/THNKwqBTpdPtUwmGESrVy1ABsY=
+
+Name: javadoc/org/eclipse/net4j/spi/db/ddl/class-use/InternalDBSchemaEle
+ ment.html
+SHA-256-Digest: rrd0WAfG+W77XvpbgJW+kv1hca+yExuagl8zDOriTKg=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/SchemaElementNotFoundEx
+ ception.html
+SHA-256-Digest: 2o9zVUYQ7w67WDbQH25LVWvgi3q64+gGxiFRqTtOkbk=
+
+Name: javadoc/org/eclipse/net4j/db/h2/class-use/H2Adapter.html
+SHA-256-Digest: ltIAq0AoWsQjqwsX7yP7e8U/MzTK39jgLVHE2XCknmo=
+
+Name: javadoc/org/eclipse/net4j/db/jdbc/JDBCUtil.html
+SHA-256-Digest: Ecx+69lqJHMUgprEGLdEqSbvUdgYGEtw+0zPr5FfyRU=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBDatabase.html
+SHA-256-Digest: sNujW2DpmeC8vO27WIdAyMYpumPqzCcieIeA1tPbgws=
+
+Name: javadoc/org/eclipse/net4j/db/ddl/class-use/IDBNamedElement.html
+SHA-256-Digest: cg7p/j1O+BrZ/V7Cq7HMk88VMStQkxm9BVwY57tFGrs=
+
+Name: images/callout-1.png
+SHA-256-Digest: 0OgclcWdH4ZLUWc+PbzFfWgJ/Y0HowjIGqO2EHUTgTw=
+
+Name: javadoc/org/eclipse/net4j/db/hsqldb/class-use/HSQLDBDataSource.htm
+ l
+SHA-256-Digest: H7TzUlKitlpDQnnHxs6SQpHHUofM2e/i88IC7RhLWE4=
+
+Name: images/external.gif
+SHA-256-Digest: dOBdLrZafBGpu/MMX/LLlLLCpIpqIlhp3p2yyY8gACg=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/DBUtil.DeserializeRowHandle
+ r.html
+SHA-256-Digest: rtRDMgOkNXJNtsmOgogrvDVTQ76Xj2rwTVb7hmK5Xlk=
+
+Name: javadoc/org/eclipse/net4j/db/class-use/IDBConnectionProvider2.html
+SHA-256-Digest: chycau9IhPiu2Q5SfPeBj49KvadTGKwxLJOCgDJCnOE=
+
+Name: javadoc/org/eclipse/net4j/db/DBUtil.html
+SHA-256-Digest: y5LCc6ZsfQkGCVMqvIBaNSmH/3Kd0F1iMbNgR3Rg25I=
+
+Name: javadoc/deprecated-list.html
+SHA-256-Digest: K4XX4+7IdlePq5FN62Boqcwxt7IuriVCJImXFzB66Gc=
+
